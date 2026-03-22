@@ -3,3 +3,5 @@ uvicorn
 pandas
 faker
 python-multipart
+groq
+pydantic
