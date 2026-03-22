@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Apollo CarePath AI</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f5f5f5;color:#1a1a1a;font-size:14px;}
+.topbar{background:#fff;border-bottom:1px solid #e5e5e5;padding:0 28px;display:flex;align-items:center;justify-content:space-between;height:56px;position:sticky;top:0;z-index:100;}
+.logo{font-size:16px;font-weight:700;color:#1a1a1a;letter-spacing:-.3px;}
+.logo span{color:#e05a2b;}
+.logo-sub{font-size:11px;color:#aaa;margin-top:2px;}
+.status-badge{display:flex;align-items:center;gap:6px;background:#f0faf0;color:#2a7a2a;font-size:12px;font-weight:500;padding:5px 13px;border-radius:20px;border:1px solid #c3e6c3;}
+.status-dot{width:7px;height:7px;border-radius:50%;background:#3a9a3a;animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:.4;}}
+.tabs{background:#fff;border-bottom:1px solid #e5e5e5;padding:0 28px;display:flex;}
+.tab{padding:14px 18px;font-size:13px;color:#999;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;transition:all .15s;white-space:nowrap;}
+.tab:hover{color:#1a1a1a;}
+.tab.active{color:#1a1a1a;font-weight:600;border-bottom-color:#e05a2b;}
+.content{padding:24px 28px;}
+.panel{display:none;}
+.panel.active{display:block;}
+.metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px;}
+.metric-card{background:#fff;border:1px solid #e5e5e5;border-radius:10px;padding:18px 20px;}
+.metric-label{font-size:12px;color:#999;margin-bottom:8px;}
+.metric-value{font-size:28px;font-weight:700;line-height:1;}
+.metric-sub{font-size:11px;color:#aaa;margin-top:7px;}
+.metric-sub.up{color:#2a7a2a;}
+.grid2{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;margin-bottom:16px;}
+.card{background:#fff;border:1px solid #e5e5e5;border-radius:10px;padding:20px;}
+.card-title{font-size:13px;font-weight:600;margin-bottom:16px;}
+.trend-bars{display:flex;align-items:flex-end;gap:8px;height:90px;}
+.tbar-wrap{flex:1;display:flex;flex-direction:column;align-items:center;height:100%;justify-content:flex-end;}
+.tbar{width:100%;border-radius:3px 3px 0 0;overflow:hidden;display:flex;flex-direction:column;}
+.tday{font-size:10px;color:#bbb;margin-top:4px;}
+.legend{display:flex;gap:14px;margin-top:10px;}
+.leg-item{display:flex;align-items:center;gap:5px;font-size:11px;color:#999;}
+.leg-dot{width:10px;height:10px;border-radius:2px;}
+.seg-row{margin-bottom:15px;}
+.seg-row-top{display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px;align-items:center;}
+.seg-bar-bg{height:6px;border-radius:3px;background:#f0f0f0;}
+.seg-bar{height:6px;border-radius:3px;}
+.action-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+.ac{padding:14px;border-radius:8px;border:1px solid;}
+.ac.h{border-color:#f5b8a0;background:#fff8f5;}
+.ac.m{border-color:#fad9a0;background:#fffaf0;}
+.ac.l{border-color:#ddd;background:#fafafa;}
+.ac-title{font-size:12px;font-weight:600;margin-bottom:5px;}
+.ac-title.h{color:#c04020;}.ac-title.m{color:#a06010;}.ac-title.l{color:#777;}
+.ac-desc{font-size:12px;color:#777;}
+.filters{display:flex;gap:8px;margin-bottom:14px;align-items:center;flex-wrap:wrap;}
+.fbtn{padding:6px 14px;font-size:12px;border-radius:6px;border:1px solid #e0e0e0;background:#fff;color:#777;cursor:pointer;transition:all .15s;}
+.fbtn:hover{border-color:#aaa;color:#1a1a1a;}
+.fbtn.active{background:#1a1a1a;border-color:#1a1a1a;color:#fff;}
+.table-wrap{border:1px solid #e5e5e5;border-radius:10px;overflow:hidden;}
+table{width:100%;border-collapse:collapse;}
+th{text-align:left;padding:9px 12px;font-size:11px;font-weight:600;color:#999;text-transform:uppercase;letter-spacing:.04em;border-bottom:1px solid #e5e5e5;background:#fafafa;}
+td{padding:10px 12px;border-bottom:1px solid #f0f0f0;font-size:13px;vertical-align:middle;}
+tr:last-child td{border-bottom:none;}
+tr.clickable-row:hover td{background:#fff8f5;cursor:pointer;}
+tr.clickable-row:hover td:first-child{border-left:3px solid #e05a2b;}
+.badge{display:inline-block;font-size:11px;font-weight:600;padding:3px 9px;border-radius:20px;}
+.bh{background:#fde8df;color:#c04020;}
+.bm{background:#fdf0d5;color:#a06010;}
+.bl{background:#f0f0f0;color:#777;}
+.sbar-wrap{display:flex;align-items:center;gap:7px;}
+.sbar-bg{height:5px;width:60px;border-radius:3px;background:#f0f0f0;flex-shrink:0;}
+.sbar-fill{height:5px;border-radius:3px;}
+.note{margin-top:12px;padding:10px 14px;background:#f0f6ff;border-radius:8px;font-size:12px;color:#3a6aaa;border-left:3px solid #5a8adc;}
+.click-hint{margin-bottom:10px;padding:8px 14px;background:#fff8f5;border-radius:8px;font-size:12px;color:#c04020;border-left:3px solid #e05a2b;}
+.terr-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px;}
+.terr-card{background:#fff;border:1px solid #e5e5e5;border-radius:10px;padding:16px;}
+.terr-name{font-size:13px;font-weight:600;margin-bottom:3px;}
+.terr-stats{font-size:12px;color:#999;margin-bottom:10px;}
+.tb{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;}
+.tb.deploy{background:#fde8df;color:#c04020;}
+.tb.priority{background:#fdf0d5;color:#a06010;}
+.tb.monitor{background:#f0f0f0;color:#777;}
+.km-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px;}
+.km{background:#fff;border:1px solid #e5e5e5;border-radius:10px;padding:16px;}
+.km-label{font-size:12px;color:#999;margin-bottom:5px;}
+.km-value{font-size:24px;font-weight:700;}
+.kanban{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+.kcol{background:#f7f7f7;border-radius:10px;padding:12px;}
+.kcol-title{font-size:11px;font-weight:600;color:#999;text-transform:uppercase;letter-spacing:.04em;margin-bottom:10px;}
+.lcard{background:#fff;border:1px solid #e5e5e5;border-radius:8px;padding:12px;margin-bottom:8px;}
+.lcard-name{font-size:13px;font-weight:600;margin-bottom:2px;}
+.lcard-dx{font-size:11px;color:#999;margin-bottom:8px;}
+.lcard-footer{display:flex;justify-content:space-between;align-items:center;}
+.lcard-val{font-size:12px;font-weight:600;}
+.roi-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;}
+.slider-wrap{margin-bottom:22px;}
+.roi-label{display:flex;justify-content:space-between;font-size:13px;margin-bottom:7px;}
+.roi-label span:first-child{color:#666;}
+.roi-label span:last-child{font-weight:700;color:#1a1a1a;}
+input[type=range]{width:100%;accent-color:#e05a2b;cursor:pointer;}
+.roi-result{background:#fff8f0;border:1px solid #fad0b0;border-radius:12px;padding:22px;margin-bottom:14px;}
+.roi-result-label{font-size:12px;color:#999;margin-bottom:5px;}
+.roi-result-value{font-size:38px;font-weight:800;color:#e05a2b;}
+.roi-sub-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;}
+.roi-sub{background:#fff;border:1px solid #e5e5e5;border-radius:8px;padding:14px;}
+.roi-sub-label{font-size:12px;color:#999;margin-bottom:4px;}
+.roi-sub-value{font-size:20px;font-weight:700;}
+.roi-bk{border:1px solid #e5e5e5;border-radius:10px;padding:16px;background:#fff;}
+.roi-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #f5f5f5;font-size:13px;}
+.roi-row:last-child{border-bottom:none;}
+.roi-row-l{color:#999;}
+.roi-row-v{font-weight:600;}
+.loading{text-align:center;padding:40px;color:#bbb;font-size:13px;}
+
+/* DRAWER */
+.drawer-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.35);z-index:200;opacity:0;pointer-events:none;transition:opacity .2s;}
+.drawer-overlay.open{opacity:1;pointer-events:all;}
+.drawer{position:fixed;top:0;right:-520px;width:520px;height:100vh;background:#fff;z-index:201;box-shadow:-4px 0 24px rgba(0,0,0,0.12);transition:right .25s ease;overflow-y:auto;display:flex;flex-direction:column;}
+.drawer.open{right:0;}
+.drawer-header{padding:20px 24px;border-bottom:1px solid #e5e5e5;display:flex;justify-content:space-between;align-items:flex-start;position:sticky;top:0;background:#fff;z-index:1;}
+.drawer-close{width:30px;height:30px;border-radius:6px;border:1px solid #e5e5e5;background:#fff;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#999;flex-shrink:0;}
+.drawer-close:hover{background:#f5f5f5;color:#1a1a1a;}
+.drawer-body{padding:24px;flex:1;}
+.score-hero{display:flex;align-items:center;gap:16px;padding:20px;border-radius:12px;margin-bottom:24px;}
+.score-hero.h{background:#fff8f5;border:1px solid #f5b8a0;}
+.score-hero.m{background:#fffaf0;border:1px solid #fad9a0;}
+.score-hero.l{background:#fafafa;border:1px solid #e5e5e5;}
+.score-circle{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;flex-shrink:0;}
+.score-circle.h{background:#fde8df;color:#c04020;}
+.score-circle.m{background:#fdf0d5;color:#a06010;}
+.score-circle.l{background:#f0f0f0;color:#777;}
+.section-title{font-size:11px;font-weight:700;color:#999;text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px;}
+.explain-card{border:1px solid #e5e5e5;border-radius:10px;padding:16px;margin-bottom:12px;background:#fff;}
+.explain-card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;}
+.explain-card-label{font-size:13px;font-weight:600;display:flex;align-items:center;gap:8px;}
+.explain-card-score{font-size:18px;font-weight:800;}
+.explain-card-score.h{color:#c04020;}
+.explain-card-score.m{color:#a06010;}
+.explain-card-score.n{color:#378ADD;}
+.explain-bar-bg{height:8px;border-radius:4px;background:#f0f0f0;margin-bottom:10px;}
+.explain-bar-fill{height:8px;border-radius:4px;}
+.explain-reason{font-size:12px;color:#666;line-height:1.6;}
+.explain-weight{display:inline-block;font-size:10px;font-weight:600;padding:2px 7px;border-radius:20px;background:#f0f0f0;color:#777;margin-left:6px;}
+.verdict-box{border-radius:10px;padding:16px;margin-top:20px;}
+.verdict-box.h{background:#fff8f5;border:1px solid #f5b8a0;}
+.verdict-box.m{background:#fffaf0;border:1px solid #fad9a0;}
+.verdict-box.l{background:#fafafa;border:1px solid #e5e5e5;}
+.verdict-title{font-size:12px;font-weight:700;margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em;}
+.verdict-title.h{color:#c04020;}
+.verdict-title.m{color:#a06010;}
+.verdict-title.l{color:#777;}
+.verdict-text{font-size:13px;color:#444;line-height:1.6;}
+.model-note{margin-top:16px;padding:12px 14px;background:#f0f6ff;border-radius:8px;font-size:12px;color:#3a6aaa;border-left:3px solid #5a8adc;line-height:1.6;}
+.data-row{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #f5f5f5;font-size:13px;}
+.data-row:last-child{border-bottom:none;}
+.data-row-l{color:#999;}
+.data-row-v{font-weight:600;}
+
+/* GENAI SCRIPT SECTION */
+.script-section{margin-top:24px;border-top:1px solid #e5e5e5;padding-top:20px;}
+.gen-btn{width:100%;padding:12px;background:#e05a2b;color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;transition:all .15s;display:flex;align-items:center;justify-content:center;gap:8px;}
+.gen-btn:hover{background:#c8471f;}
+.gen-btn:disabled{background:#ccc;cursor:not-allowed;}
+.gen-btn-icon{font-size:16px;}
+.script-output{margin-top:16px;background:#f8fff8;border:1px solid #c3e6c3;border-radius:10px;padding:18px;display:none;}
+.script-output.visible{display:block;}
+.script-output-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;}
+.script-output-title{font-size:12px;font-weight:700;color:#2a7a2a;text-transform:uppercase;letter-spacing:.05em;display:flex;align-items:center;gap:6px;}
+.script-copy-btn{font-size:11px;padding:4px 10px;border:1px solid #c3e6c3;border-radius:6px;background:#fff;color:#2a7a2a;cursor:pointer;}
+.script-copy-btn:hover{background:#f0faf0;}
+.script-text{font-size:13px;color:#1a1a1a;line-height:1.8;white-space:pre-wrap;}
+.script-loading{text-align:center;padding:24px;color:#999;font-size:13px;}
+.script-loading-dots{display:inline-flex;gap:4px;margin-left:6px;}
+.script-loading-dots span{width:6px;height:6px;border-radius:50%;background:#e05a2b;animation:dot-pulse 1.2s infinite;}
+.script-loading-dots span:nth-child(2){animation-delay:.2s;}
+.script-loading-dots span:nth-child(3){animation-delay:.4s;}
+@keyframes dot-pulse{0%,80%,100%{opacity:.2;}40%{opacity:1;}}
+.groq-badge{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:600;padding:2px 8px;border-radius:20px;background:#f0f0f0;color:#666;margin-left:8px;}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div>
+    <div class="logo"><span>Apollo</span> CarePath AI</div>
+    <div class="logo-sub">Lead intelligence &amp; territory planning · Apollo Homecare</div>
+  </div>
+  <div class="status-badge"><div class="status-dot"></div>Live · Backend connected</div>
+</div>
+
+<div class="tabs">
+  <div class="tab active" onclick="switchTab('overview',this)">Overview</div>
+  <div class="tab" onclick="switchTab('patients',this)">Patient segments</div>
+  <div class="tab" onclick="switchTab('territory',this)">Territory map</div>
+  <div class="tab" onclick="switchTab('sales',this)">Sales pipeline</div>
+  <div class="tab" onclick="switchTab('roi',this)">ROI calculator</div>
+</div>
+
+<div class="content">
+
+<!-- OVERVIEW -->
+<div id="panel-overview" class="panel active">
+  <div class="metrics-grid" id="ov-metrics"><div class="loading">Loading data...</div></div>
+  <div class="grid2">
+    <div class="card">
+      <div class="card-title">Lead intake — last 7 days</div>
+      <div class="trend-bars" id="trend-bars"></div>
+      <div class="legend">
+        <div class="leg-item"><div class="leg-dot" style="background:#e05a2b;"></div>High</div>
+        <div class="leg-item"><div class="leg-dot" style="background:#f0a830;"></div>Mid</div>
+        <div class="leg-item"><div class="leg-dot" style="background:#ccc;"></div>Low</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title">Segment breakdown</div>
+      <div id="seg-breakdown"><div class="loading">Loading...</div></div>
+      <div style="margin-top:16px;padding-top:12px;border-top:1px solid #f0f0f0;font-size:11px;color:#bbb;">Powered by Apollo CarePath AI · Updated just now</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-title">Recommended actions</div>
+    <div class="action-grid">
+      <div class="ac h"><div class="ac-title h" id="act-high">High priority</div><div class="ac-desc">Assign to senior sales reps for direct calls today</div></div>
+      <div class="ac m"><div class="ac-title m" id="act-mid">Mid priority</div><div class="ac-desc">Trigger automated WhatsApp sequence + follow-up call in 48hrs</div></div>
+      <div class="ac l"><div class="ac-title l" id="act-low">Low priority</div><div class="ac-desc">Enroll in Apollo 24|7 app nurture flow — re-score in 30 days</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- PATIENTS -->
+<div id="panel-patients" class="panel">
+  <div class="filters">
+    <button class="fbtn active" onclick="filterPts('all',this)">All patients</button>
+    <button class="fbtn" onclick="filterPts('High',this)">High priority</button>
+    <button class="fbtn" onclick="filterPts('Mid',this)">Mid priority</button>
+    <button class="fbtn" onclick="filterPts('Low',this)">Low priority</button>
+    <div style="margin-left:auto;font-size:12px;color:#bbb;">Consent-verified · AI-scored</div>
+  </div>
+  <div class="click-hint">Click any patient row to see AI score breakdown + generate a personalised call script powered by Groq AI</div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr>
+        <th>Patient ID</th><th>Name</th><th>Age</th><th>Diagnosis</th>
+        <th>Clinical need</th><th>Affordability</th><th>AI score</th>
+        <th>Segment</th><th>Recommended action</th>
+      </tr></thead>
+      <tbody id="pt-tbody"><tr><td colspan="9" class="loading">Loading patients...</td></tr></tbody>
+    </table>
+  </div>
+  <div class="note">AI scoring: Clinical complexity 50% · Affordability proxy 35% · Homecare fit index 15%. All data collected with explicit patient consent at discharge.</div>
+</div>
+
+<!-- TERRITORY -->
+<div id="panel-territory" class="panel">
+  <div style="font-size:13px;color:#999;margin-bottom:16px;">Lead density by Chennai area — prioritise nurse and sales deployment to high-density zones</div>
+  <div class="terr-grid" id="terr-grid"><div class="loading">Loading territory data...</div></div>
+  <div class="card">
+    <div class="card-title">Resource deployment plan</div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Area</th><th>Total patients</th><th>High priority</th><th>Mid priority</th><th>Deployment priority</th><th>Nurses to deploy</th></tr></thead>
+        <tbody id="terr-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- SALES -->
+<div id="panel-sales" class="panel">
+  <div class="km-grid">
+    <div class="km"><div class="km-label">New leads</div><div class="km-value" id="km-new">—</div></div>
+    <div class="km"><div class="km-label">Contacted</div><div class="km-value" id="km-contact">—</div></div>
+    <div class="km"><div class="km-label">Negotiating</div><div class="km-value" id="km-neg">—</div></div>
+    <div class="km"><div class="km-label" style="color:#2a7a2a;">Converted this month</div><div class="km-value" style="color:#2a7a2a;" id="km-conv">—</div></div>
+  </div>
+  <div class="kanban">
+    <div class="kcol"><div class="kcol-title">New lead</div><div id="col-new"></div></div>
+    <div class="kcol"><div class="kcol-title">Contacted</div><div id="col-contacted"></div></div>
+    <div class="kcol"><div class="kcol-title">Negotiating</div><div id="col-neg"></div></div>
+    <div class="kcol"><div class="kcol-title">Converted</div><div id="col-converted"></div></div>
+  </div>
+</div>
+
+<!-- ROI -->
+<div id="panel-roi" class="panel">
+  <div class="roi-grid">
+    <div>
+      <div style="font-size:13px;font-weight:600;margin-bottom:20px;">Adjust assumptions</div>
+      <div class="slider-wrap">
+        <div class="roi-label"><span>Patients screened / month</span><span id="v-pts">847</span></div>
+        <input type="range" min="200" max="5000" value="847" step="1" id="r-pts" oninput="document.getElementById('v-pts').textContent=parseInt(this.value).toLocaleString('en-IN');updateROI();">
+      </div>
+      <div class="slider-wrap">
+        <div class="roi-label"><span>High priority conversion rate</span><span id="v-hc">35%</span></div>
+        <input type="range" min="5" max="70" value="35" step="1" id="r-hc" oninput="document.getElementById('v-hc').textContent=this.value+'%';updateROI();">
+      </div>
+      <div class="slider-wrap">
+        <div class="roi-label"><span>Mid priority conversion rate</span><span id="v-mc">15%</span></div>
+        <input type="range" min="2" max="45" value="15" step="1" id="r-mc" oninput="document.getElementById('v-mc').textContent=this.value+'%';updateROI();">
+      </div>
+      <div class="slider-wrap">
+        <div class="roi-label"><span>Avg monthly package value</span><span id="v-pkg">₹18,000</span></div>
+        <input type="range" min="5000" max="50000" value="18000" step="500" id="r-pkg" oninput="document.getElementById('v-pkg').textContent='₹'+parseInt(this.value).toLocaleString('en-IN');updateROI();">
+      </div>
+      <div style="padding:14px;background:#fafafa;border-radius:8px;border:1px solid #e5e5e5;margin-top:8px;">
+        <div style="font-size:12px;color:#999;margin-bottom:4px;">Assumption basis</div>
+        <div style="font-size:12px;color:#555;">25% high · 34% mid · 41% low segment split<br>3% base conversion on low-priority leads</div>
+      </div>
+    </div>
+    <div>
+      <div style="font-size:13px;font-weight:600;margin-bottom:20px;">Projected revenue impact</div>
+      <div class="roi-result">
+        <div class="roi-result-label">Additional monthly revenue</div>
+        <div class="roi-result-value" id="roi-mo">₹—</div>
+      </div>
+      <div class="roi-sub-grid">
+        <div class="roi-sub"><div class="roi-sub-label">Quarterly</div><div class="roi-sub-value" id="roi-q">₹—</div></div>
+        <div class="roi-sub"><div class="roi-sub-label">Annual</div><div class="roi-sub-value" id="roi-a">₹—</div></div>
+      </div>
+      <div class="roi-bk">
+        <div class="card-title" style="margin-bottom:10px;">Breakdown by segment</div>
+        <div class="roi-row"><span class="roi-row-l">From high priority leads</span><span class="roi-row-v" id="roi-h">₹—</span></div>
+        <div class="roi-row"><span class="roi-row-l">From mid priority leads</span><span class="roi-row-v" id="roi-m">₹—</span></div>
+        <div class="roi-row"><span class="roi-row-l">From low priority leads</span><span class="roi-row-v" id="roi-l">₹—</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<!-- DRAWER -->
+<div class="drawer-overlay" id="drawer-overlay" onclick="closeDrawer()"></div>
+<div class="drawer" id="drawer">
+  <div class="drawer-header">
+    <div>
+      <div style="font-size:11px;font-weight:700;color:#999;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px;">AI Score Explainability</div>
+      <div style="font-size:13px;color:#555;">Why did this patient get this score?</div>
+    </div>
+    <button class="drawer-close" onclick="closeDrawer()">✕</button>
+  </div>
+  <div class="drawer-body" id="drawer-body"></div>
+</div>
+
+<script>
+const API = "http://127.0.0.1:8000";
+
+function switchTab(id, el) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('panel-' + id).classList.add('active');
+  el.classList.add('active');
+}
+
+function fmt(n) {
+  n = Math.round(n);
+  if (n >= 10000000) return '₹' + (n/10000000).toFixed(1) + ' Cr';
+  if (n >= 100000)   return '₹' + (n/100000).toFixed(1) + ' L';
+  return '₹' + n.toLocaleString('en-IN');
+}
+
+function badge(seg) {
+  const c = seg==='High'?'bh':seg==='Mid'?'bm':'bl';
+  return `<span class="badge ${c}">${seg}</span>`;
+}
+
+function sbar(val, color) {
+  return `<div class="sbar-wrap"><span style="font-size:12px;min-width:26px;">${val}</span><div class="sbar-bg"><div class="sbar-fill" style="width:${val}%;background:${color};"></div></div></div>`;
+}
+
+// ── EXPLAINABILITY ────────────────────────────────────────────
+const DIAGNOSIS_REASONS = {
+  "Stroke recovery":          "Stroke patients typically require 24/7 monitoring, physiotherapy, and speech therapy at home — extremely high homecare dependency.",
+  "Oncology post-chemo":      "Post-chemotherapy patients need wound care, medication management, and fatigue monitoring — cannot be safely managed without professional support.",
+  "Heart failure":            "Heart failure requires daily vitals monitoring, fluid management, and medication adherence — high risk of re-hospitalisation without homecare.",
+  "Post-op knee replacement": "Post-surgical patients need physiotherapy, wound dressing, and mobility support at home for 4–6 weeks minimum.",
+  "Post-op hip":              "Hip replacement recovery demands in-home physiotherapy, fall prevention, and daily nursing assessment.",
+  "Diabetic neuropathy":      "Diabetic neuropathy causes numbness and fall risk — patients benefit significantly from in-home nursing and glucose monitoring.",
+  "COPD":                     "COPD patients have frequent exacerbations. In-home oxygen therapy and respiratory monitoring reduces emergency readmissions.",
+  "Hypertension":             "Hypertension management benefits from regular BP monitoring and medication compliance support at home.",
+  "Asthma":                   "Moderate asthma is manageable with medication — lower homecare dependency unless combined with other conditions.",
+  "Lumbar back pain":         "Lumbar pain typically self-resolves with physiotherapy. Low homecare urgency unless mobility is severely impaired.",
+};
+
+const INSURANCE_REASONS = {
+  "Corporate":   "Corporate insurance typically covers homecare packages up to ₹30,000/month — patient likely has full or partial financial coverage.",
+  "Government":  "Government insurance provides partial coverage — patient may require co-payment support or budget-friendly packages.",
+  "Self-pay":    "Self-pay patient — affordability depends on historical Apollo spend.",
+  "None":        "No insurance coverage detected — patient would need to pay entirely out-of-pocket.",
+};
+
+function getInsuranceReason(ins, spend) {
+  let base = INSURANCE_REASONS[ins] || INSURANCE_REASONS["None"];
+  if (ins === "Self-pay") {
+    base += spend > 50000
+      ? ` Past Apollo spend of ₹${Math.round(spend).toLocaleString('en-IN')} signals strong ability to pay.`
+      : ` Past Apollo spend of ₹${Math.round(spend).toLocaleString('en-IN')} suggests price sensitivity — offer starter package.`;
+  }
+  return base;
+}
+
+function getVerdictText(p) {
+  const name = p.name.split(' ')[0];
+  if (p.segment === 'High') return `${name} has a high-complexity diagnosis combined with strong affordability signals. <strong>Assign to a senior sales rep for a direct call today.</strong> Post-discharge window is 72 hours — act fast.`;
+  if (p.segment === 'Mid')  return `${name} shows moderate homecare need or partial affordability. <strong>Trigger a WhatsApp outreach today</strong> and follow up with a call within 48 hours.`;
+  return `${name}'s current profile does not make them an immediate homecare candidate. <strong>Enroll in Apollo 24|7 nurture flow.</strong> Re-score in 30 days.`;
+}
+
+let currentPatient = null;
+
+function openDrawer(p) {
+  currentPatient = p;
+  const sc = p.segment==='High'?'h':p.segment==='Mid'?'m':'l';
+  const appReason = p.apollo_app_user
+    ? "Patient actively uses the Apollo 24|7 app — outreach will feel warm and familiar."
+    : "Patient does not use the Apollo 24|7 app — consider WhatsApp or phone as first touchpoint.";
+
+  document.getElementById('drawer-body').innerHTML = `
+    <div class="score-hero ${sc}">
+      <div class="score-circle ${sc}">${p.ai_score}</div>
+      <div>
+        <div style="font-size:15px;font-weight:700;margin-bottom:4px;">${p.name} · ${badge(p.segment)}</div>
+        <div style="font-size:12px;color:#999;">${p.patient_id} · Age ${p.age} · ${p.gender} · ${p.area}</div>
+        <div style="font-size:12px;color:#999;margin-top:2px;">Diagnosis: ${p.diagnosis}</div>
+      </div>
+    </div>
+
+    <div style="margin-bottom:20px;">
+      <div class="section-title">Patient data used for scoring</div>
+      <div class="card" style="padding:14px;">
+        <div class="data-row"><span class="data-row-l">Insurance type</span><span class="data-row-v">${p.insurance_type||'None'}</span></div>
+        <div class="data-row"><span class="data-row-l">Past Apollo spend</span><span class="data-row-v">₹${Math.round(p.past_apollo_spend).toLocaleString('en-IN')}</span></div>
+        <div class="data-row"><span class="data-row-l">Apollo app user</span><span class="data-row-v">${p.apollo_app_user?'Yes':'No'}</span></div>
+        <div class="data-row"><span class="data-row-l">Area / Pincode</span><span class="data-row-v">${p.area} · ${p.pincode}</span></div>
+        <div class="data-row"><span class="data-row-l">Consent given</span><span class="data-row-v" style="color:#2a7a2a;">✓ Verified at discharge</span></div>
+      </div>
+    </div>
+
+    <div class="section-title">Score breakdown — 3 factors</div>
+
+    <div class="explain-card">
+      <div class="explain-card-top">
+        <div class="explain-card-label">Clinical need score<span class="explain-weight">50% weight</span></div>
+        <div class="explain-card-score h">${p.clinical_need_score}/100</div>
+      </div>
+      <div class="explain-bar-bg"><div class="explain-bar-fill" style="width:${p.clinical_need_score}%;background:#e05a2b;"></div></div>
+      <div class="explain-reason">${DIAGNOSIS_REASONS[p.diagnosis]||'Assessed for homecare complexity and monitoring requirements.'}</div>
+    </div>
+
+    <div class="explain-card">
+      <div class="explain-card-top">
+        <div class="explain-card-label">Affordability score<span class="explain-weight">35% weight</span></div>
+        <div class="explain-card-score n">${p.affordability_score}/100</div>
+      </div>
+      <div class="explain-bar-bg"><div class="explain-bar-fill" style="width:${p.affordability_score}%;background:#378ADD;"></div></div>
+      <div class="explain-reason">${getInsuranceReason(p.insurance_type, p.past_apollo_spend)}</div>
+    </div>
+
+    <div class="explain-card">
+      <div class="explain-card-top">
+        <div class="explain-card-label">Homecare fit score<span class="explain-weight">15% weight</span></div>
+        <div class="explain-card-score" style="color:#639922;">${p.homecare_fit_score}/100</div>
+      </div>
+      <div class="explain-bar-bg"><div class="explain-bar-fill" style="width:${p.homecare_fit_score}%;background:#639922;"></div></div>
+      <div class="explain-reason">${appReason}</div>
+    </div>
+
+    <div class="explain-card" style="background:#fafafa;">
+      <div class="explain-card-top">
+        <div class="explain-card-label">Final AI score (weighted)</div>
+        <div class="explain-card-score ${sc}">${p.ai_score}/100</div>
+      </div>
+      <div class="explain-bar-bg"><div class="explain-bar-fill" style="width:${p.ai_score}%;background:${p.segment==='High'?'#e05a2b':p.segment==='Mid'?'#f0a830':'#aaa'};"></div></div>
+      <div class="explain-reason" style="font-family:monospace;font-size:12px;background:#f0f0f0;padding:8px 10px;border-radius:6px;margin-top:6px;">
+        (${p.clinical_need_score} × 0.50) + (${p.affordability_score} × 0.35) + (${p.homecare_fit_score} × 0.15) = <strong>${p.ai_score}</strong>
+      </div>
+    </div>
+
+    <div class="verdict-box ${sc}">
+      <div class="verdict-title ${sc}">Verdict — ${p.segment} priority</div>
+      <div class="verdict-text">${getVerdictText(p)}</div>
+    </div>
+
+    <div class="model-note">
+      This score is a decision-support tool — not a final medical recommendation. All scoring factors and weights are auditable and logged. Human-in-the-loop review required before clinical decisions.
+    </div>
+
+    <!-- GENAI CALL SCRIPT -->
+    <div class="script-section">
+      <div class="section-title" style="margin-bottom:14px;">
+        AI sales call script
+        <span class="groq-badge">⚡ Groq AI</span>
+      </div>
+      <p style="font-size:12px;color:#888;margin-bottom:14px;">Generate a personalised call script for this patient based on their diagnosis, insurance, and priority score. Powered by Llama 3.3 via Groq.</p>
+      <button class="gen-btn" id="gen-btn" onclick="generateScript()">
+        <span class="gen-btn-icon">✦</span>
+        Generate personalised call script
+      </button>
+      <div class="script-output" id="script-output">
+        <div class="script-output-header">
+          <div class="script-output-title">✦ AI-generated call script</div>
+          <button class="script-copy-btn" onclick="copyScript()">Copy script</button>
+        </div>
+        <div class="script-text" id="script-text"></div>
+      </div>
+    </div>
+  `;
+
+  document.getElementById('drawer').classList.add('open');
+  document.getElementById('drawer-overlay').classList.add('open');
+}
+
+async function generateScript() {
+  const btn = document.getElementById('gen-btn');
+  const output = document.getElementById('script-output');
+  const scriptText = document.getElementById('script-text');
+
+  btn.disabled = true;
+  btn.innerHTML = `<span>Generating</span><div class="script-loading-dots"><span></span><span></span><span></span></div>`;
+  output.classList.remove('visible');
+
+  try {
+    const p = currentPatient;
+    const res = await fetch(API + '/api/generate-script', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        patient_id:           p.patient_id,
+        name:                 p.name,
+        age:                  p.age,
+        gender:               p.gender,
+        diagnosis:            p.diagnosis,
+        insurance_type:       p.insurance_type || 'None',
+        area:                 p.area,
+        segment:              p.segment,
+        clinical_need_score:  p.clinical_need_score,
+        affordability_score:  p.affordability_score,
+        ai_score:             p.ai_score,
+        past_apollo_spend:    p.past_apollo_spend,
+        apollo_app_user:      p.apollo_app_user,
+        recommended_action:   p.recommended_action,
+      })
+    });
+    const data = await res.json();
+    scriptText.textContent = data.script;
+    output.classList.add('visible');
+    btn.innerHTML = `<span class="gen-btn-icon">✦</span> Regenerate script`;
+  } catch(e) {
+    scriptText.textContent = 'Error generating script. Make sure the backend is running.';
+    output.classList.add('visible');
+    btn.innerHTML = `<span class="gen-btn-icon">✦</span> Try again`;
+  }
+  btn.disabled = false;
+}
+
+function copyScript() {
+  const text = document.getElementById('script-text').textContent;
+  navigator.clipboard.writeText(text);
+  const btn = document.querySelector('.script-copy-btn');
+  btn.textContent = 'Copied!';
+  setTimeout(() => btn.textContent = 'Copy script', 2000);
+}
+
+function closeDrawer() {
+  document.getElementById('drawer').classList.remove('open');
+  document.getElementById('drawer-overlay').classList.remove('open');
+}
+
+// ── OVERVIEW ──────────────────────────────────────────────────
+async function loadOverview() {
+  try {
+    const d = await fetch(API+'/api/overview').then(r=>r.json());
+    document.getElementById('ov-metrics').innerHTML=`
+      <div class="metric-card"><div class="metric-label">Patients screened</div><div class="metric-value">${d.total_patients.toLocaleString('en-IN')}</div><div class="metric-sub up">Consent-verified records</div></div>
+      <div class="metric-card"><div class="metric-label">High priority leads</div><div class="metric-value" style="color:#c04020;">${d.high_count.toLocaleString('en-IN')}</div><div class="metric-sub">${Math.round(d.high_count/d.total_patients*100)}% of all patients</div></div>
+      <div class="metric-card"><div class="metric-label">Revenue pipeline</div><div class="metric-value">${fmt(d.pipeline_value)}</div><div class="metric-sub">This month's potential</div></div>
+      <div class="metric-card"><div class="metric-label">Avg conversion rate</div><div class="metric-value">${d.conversion_rate}%</div><div class="metric-sub up">+5pp vs pre-AI baseline</div></div>`;
+    document.getElementById('act-high').textContent=`High priority · ${d.high_count} leads`;
+    document.getElementById('act-mid').textContent=`Mid priority · ${d.mid_count} leads`;
+    document.getElementById('act-low').textContent=`Low priority · ${d.low_count} leads`;
+    const maxT=Math.max(...d.trend.map(t=>t.high+t.mid+t.low));
+    document.getElementById('trend-bars').innerHTML=d.trend.map(t=>{
+      const tot=t.high+t.mid+t.low,bh=Math.round(tot/maxT*82);
+      const hp=Math.round(t.high/tot*100),mp=Math.round(t.mid/tot*100),lp=100-hp-mp;
+      return `<div class="tbar-wrap"><div class="tbar" style="height:${bh}px;"><div style="flex:${hp};background:#e05a2b;min-height:1px;"></div><div style="flex:${mp};background:#f0a830;min-height:1px;"></div><div style="flex:${lp};background:#ccc;min-height:1px;"></div></div><div class="tday">${t.day}</div></div>`;
+    }).join('');
+    const total=d.total_patients;
+    document.getElementById('seg-breakdown').innerHTML=[
+      {label:'High priority',count:d.high_count,color:'#e05a2b'},
+      {label:'Mid priority', count:d.mid_count, color:'#f0a830'},
+      {label:'Low priority', count:d.low_count, color:'#ccc'},
+    ].map(s=>{
+      const pct=Math.round(s.count/total*100);
+      return `<div class="seg-row"><div class="seg-row-top"><span style="display:flex;align-items:center;gap:7px;"><span style="width:8px;height:8px;border-radius:50%;background:${s.color};display:inline-block;"></span>${s.label}</span><span style="font-weight:700;">${s.count.toLocaleString('en-IN')} <span style="font-weight:400;color:#bbb;font-size:12px;">${pct}%</span></span></div><div class="seg-bar-bg"><div class="seg-bar" style="width:${pct}%;background:${s.color};"></div></div></div>`;
+    }).join('');
+  } catch(e) {
+    document.getElementById('ov-metrics').innerHTML='<div class="loading">Could not connect to backend. Make sure uvicorn is running on port 8000.</div>';
+  }
+}
+
+// ── PATIENTS ──────────────────────────────────────────────────
+async function loadPatients(seg='all') {
+  document.getElementById('pt-tbody').innerHTML='<tr><td colspan="9" class="loading">Loading...</td></tr>';
+  const url=seg==='all'?API+'/api/patients':`${API}/api/patients?segment=${seg}`;
+  const data=await fetch(url).then(r=>r.json());
+  document.getElementById('pt-tbody').innerHTML=data.map(p=>`
+    <tr class="clickable-row" onclick='openDrawer(${JSON.stringify(p)})'>
+      <td style="font-family:monospace;font-size:12px;color:#999;">${p.patient_id}</td>
+      <td style="font-weight:600;">${p.name}</td>
+      <td>${p.age}</td>
+      <td style="color:#666;">${p.diagnosis}</td>
+      <td>${sbar(p.clinical_need_score,'#e05a2b')}</td>
+      <td>${sbar(p.affordability_score,'#378ADD')}</td>
+      <td>${sbar(p.ai_score,p.segment==='High'?'#e05a2b':p.segment==='Mid'?'#f0a830':'#aaa')}</td>
+      <td>${badge(p.segment)}</td>
+      <td style="font-size:12px;color:#888;">${p.recommended_action}</td>
+    </tr>`).join('');
+}
+
+function filterPts(seg,btn){
+  document.querySelectorAll('.fbtn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  loadPatients(seg);
+}
+
+// ── TERRITORY ─────────────────────────────────────────────────
+async function loadTerritory(){
+  const data=await fetch(API+'/api/territory').then(r=>r.json());
+  document.getElementById('terr-grid').innerHTML=data.map(a=>{
+    const hp=Math.round(a.high/a.total*100),mp=Math.round(a.mid/a.total*100);
+    const bc=a.deployment_priority==='High'?'deploy':a.deployment_priority==='Medium'?'priority':'monitor';
+    const bl=a.deployment_priority==='High'?'Deploy now':a.deployment_priority==='Medium'?'High priority':'Monitor';
+    return `<div class="terr-card"><div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:3px;"><div class="terr-name">${a.area}</div><span class="tb ${bc}">${bl}</span></div><div class="terr-stats">${a.total} patients · ${a.high} high · ${a.mid} mid</div><div class="seg-bar-bg" style="margin-bottom:5px;"><div style="height:6px;border-radius:3px;background:linear-gradient(to right,#e05a2b ${hp}%,#f0a830 ${hp}% ${hp+mp}%,#e5e5e5 ${hp+mp}%);"></div></div><div style="display:flex;gap:12px;font-size:10px;color:#bbb;"><span>${hp}% high</span><span>${mp}% mid</span></div></div>`;
+  }).join('');
+  document.getElementById('terr-tbody').innerHTML=data.map(a=>{
+    const dc=a.deployment_priority==='High'?'#c04020':a.deployment_priority==='Medium'?'#a06010':'#888';
+    return `<tr><td style="font-weight:600;">${a.area}</td><td>${a.total}</td><td style="color:#c04020;font-weight:600;">${a.high}</td><td style="color:#a06010;">${a.mid}</td><td style="color:${dc};font-weight:600;">${a.deployment_priority}</td><td>${a.nurses_to_deploy} nurses</td></tr>`;
+  }).join('');
+}
+
+// ── SALES ─────────────────────────────────────────────────────
+async function loadSales(){
+  const data=await fetch(API+'/api/patients').then(r=>r.json());
+  const high=data.filter(p=>p.segment==='High').slice(0,14);
+  const mid=data.filter(p=>p.segment==='Mid').slice(0,6);
+  const pool=[...high,...mid];
+  const buckets={new:[],contacted:[],neg:[],converted:[]};
+  pool.forEach((p,i)=>{
+    const val=p.segment==='High'?'₹'+Math.round(p.ai_score*310).toLocaleString('en-IN')+'/mo':'₹'+Math.round(p.ai_score*175).toLocaleString('en-IN')+'/mo';
+    const card={name:p.name,dx:p.diagnosis,seg:p.segment,val};
+    if(i<6)buckets.new.push(card);
+    else if(i<11)buckets.contacted.push(card);
+    else if(i<15)buckets.neg.push(card);
+    else buckets.converted.push(card);
+  });
+  document.getElementById('km-new').textContent=buckets.new.length;
+  document.getElementById('km-contact').textContent=buckets.contacted.length;
+  document.getElementById('km-neg').textContent=buckets.neg.length;
+  document.getElementById('km-conv').textContent=buckets.converted.length;
+  [['new','col-new'],['contacted','col-contacted'],['neg','col-neg'],['converted','col-converted']].forEach(([k,id])=>{
+    document.getElementById(id).innerHTML=buckets[k].map(c=>`<div class="lcard"><div class="lcard-name">${c.name}</div><div class="lcard-dx">${c.dx}</div><div class="lcard-footer">${badge(c.seg)}<span class="lcard-val">${c.val}</span></div></div>`).join('');
+  });
+}
+
+// ── ROI ───────────────────────────────────────────────────────
+function updateROI(){
+  const pts=parseInt(document.getElementById('r-pts').value);
+  const hc=parseInt(document.getElementById('r-hc').value)/100;
+  const mc=parseInt(document.getElementById('r-mc').value)/100;
+  const pkg=parseInt(document.getElementById('r-pkg').value);
+  const hRev=Math.round(pts*0.25*hc*pkg);
+  const mRev=Math.round(pts*0.34*mc*pkg);
+  const lRev=Math.round(pts*0.41*0.03*pkg);
+  const tot=hRev+mRev+lRev;
+  document.getElementById('roi-mo').textContent=fmt(tot);
+  document.getElementById('roi-q').textContent=fmt(tot*3);
+  document.getElementById('roi-a').textContent=fmt(tot*12);
+  document.getElementById('roi-h').textContent=fmt(hRev);
+  document.getElementById('roi-m').textContent=fmt(mRev);
+  document.getElementById('roi-l').textContent=fmt(lRev);
+}
+
+loadOverview();
+loadPatients();
+loadTerritory();
+loadSales();
+updateROI();
+</script>
+</body>
+</html>

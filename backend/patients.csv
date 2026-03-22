@@ -1,0 +1,2001 @@
+patient_id,name,age,gender,diagnosis,insurance_type,pincode,area,apollo_app_user,past_apollo_spend,consent_given
+PH-001,Owen Mander,38,Male,Lumbar back pain,Self-pay,600020,Adyar,True,63288.27,True
+PH-002,Hemang Goel,31,Male,Lumbar back pain,Corporate,600040,Anna Nagar,True,67381.36,True
+PH-003,Abhimanyu Ganguly,57,Female,Oncology post-chemo,Self-pay,600034,Nungambakkam,True,143581.96,True
+PH-004,Jeevika Raja,84,Female,Heart failure,Corporate,600004,Mylapore,True,6517.57,True
+PH-005,Imaran Dube,65,Female,Heart failure,None,600119,Sholinganallur,False,54245.25,True
+PH-006,Pranit Mangat,48,Male,COPD,Corporate,600042,Velachery,False,57018.93,True
+PH-007,Anusha Uppal,72,Female,Stroke recovery,Corporate,600115,Sholinganallur,False,25670.8,True
+PH-008,Akshay Chacko,70,Male,Hypertension,Government,600042,Velachery,False,116399.99,True
+PH-009,Anjali Deshpande,34,Male,Heart failure,Self-pay,600042,Velachery,False,47201.68,True
+PH-010,Vedika Bhalla,39,Female,Diabetic neuropathy,None,600115,Sholinganallur,True,84205.22,True
+PH-011,Kiaan Palla,44,Male,Lumbar back pain,None,600006,Nungambakkam,True,113367.32,True
+PH-012,Joshua Wali,57,Male,Post-op hip,Self-pay,600020,Adyar,True,149418.21,True
+PH-013,Oviya Taneja,64,Female,Hypertension,Self-pay,600034,Nungambakkam,True,65214.79,True
+PH-014,Charan Talwar,46,Male,Lumbar back pain,None,600119,Sholinganallur,False,130577.79,True
+PH-015,Karan Behl,64,Male,Heart failure,Corporate,600034,Nungambakkam,True,2921.51,True
+PH-016,Gaurang Karpe,66,Male,Stroke recovery,Corporate,600085,Mylapore,False,122403.49,True
+PH-017,Udyati Sethi,40,Female,Lumbar back pain,Self-pay,600017,T Nagar,False,63470.69,False
+PH-018,Theodore Sidhu,72,Female,Asthma,Self-pay,600042,Velachery,False,67722.92,True
+PH-019,Girindra Ramakrishnan,65,Male,Heart failure,Corporate,600042,Velachery,True,10648.96,True
+PH-020,Neha Sawhney,51,Male,Lumbar back pain,Corporate,600040,Anna Nagar,True,100346.67,True
+PH-021,Ekanta Roy,66,Female,COPD,Self-pay,600042,Velachery,False,121124.55,True
+PH-022,Omkaar Balakrishnan,57,Female,Asthma,Corporate,600042,Velachery,False,8125.68,True
+PH-023,Gautam Shetty,85,Male,COPD,Government,600020,Adyar,True,80442.86,True
+PH-024,Kamala Ganesh,85,Male,Asthma,Corporate,600018,T Nagar,False,128395.03,True
+PH-025,Vrinda Ravi,30,Male,COPD,Self-pay,600020,Adyar,True,72846.17,True
+PH-026,Rajeshri Gala,30,Female,Oncology post-chemo,None,600042,Velachery,False,117769.4,True
+PH-027,Amaira Bhardwaj,80,Female,Diabetic neuropathy,Self-pay,600006,Nungambakkam,True,32655.13,True
+PH-028,Advaith Kapoor,50,Male,Post-op knee replacement,Self-pay,600102,Anna Nagar,False,75427.56,True
+PH-029,Nitara Sarna,41,Male,Heart failure,None,600017,T Nagar,True,129272.88,True
+PH-030,Forum Tandon,67,Male,Heart failure,None,600116,Porur,True,98605.97,True
+PH-031,Pahal Gala,45,Female,Post-op hip,Corporate,600085,Mylapore,True,96825.12,True
+PH-032,Oviya Sridhar,30,Female,Heart failure,None,600115,Sholinganallur,False,149414.47,False
+PH-033,Fariq Sankaran,52,Male,COPD,Government,600020,Adyar,True,23662.02,True
+PH-034,Sanya Grover,72,Male,Diabetic neuropathy,Self-pay,600034,Nungambakkam,True,133456.91,True
+PH-035,Advika Sama,51,Male,Oncology post-chemo,Corporate,600018,T Nagar,True,37668.19,True
+PH-036,Forum Walia,32,Male,Hypertension,Self-pay,600040,Anna Nagar,False,95567.01,True
+PH-037,Ishwar Choudhury,57,Male,Stroke recovery,Self-pay,600034,Nungambakkam,True,132465.96,True
+PH-038,Patrick Gade,39,Female,Diabetic neuropathy,Self-pay,600017,T Nagar,True,54697.73,True
+PH-039,Jacob Natt,36,Female,Lumbar back pain,Corporate,600101,Anna Nagar,False,60956.61,True
+PH-040,Pooja Pillai,81,Male,Post-op hip,None,600017,T Nagar,True,110484.67,False
+PH-041,Agastya Bava,81,Male,Oncology post-chemo,Self-pay,600085,Mylapore,True,105191.73,True
+PH-042,Arin Natt,82,Female,Hypertension,None,600116,Porur,True,119301.82,True
+PH-043,Jagdish Rama,51,Female,Stroke recovery,Corporate,600042,Velachery,False,41868.75,True
+PH-044,Damyanti Mandal,46,Male,Heart failure,None,600125,Porur,False,39819.95,True
+PH-045,Janaki Biswas,57,Male,Post-op hip,Corporate,600113,Adyar,False,28511.82,True
+PH-046,Krisha Mukhopadhyay,81,Male,Hypertension,Government,600102,Anna Nagar,True,142331.17,True
+PH-047,Zaid Kaul,49,Female,Post-op hip,Self-pay,600085,Mylapore,True,104581.26,True
+PH-048,Ishani Vaidya,73,Male,Heart failure,Government,600017,T Nagar,False,60911.28,False
+PH-049,Ijaya Kothari,67,Female,Asthma,Corporate,600101,Anna Nagar,True,101344.08,True
+PH-050,Hemang Nagarajan,72,Female,Stroke recovery,Self-pay,600119,Sholinganallur,False,112670.72,True
+PH-051,Kashvi Chandran,32,Male,Asthma,Self-pay,600034,Nungambakkam,False,115273.4,True
+PH-052,Jai Sarraf,75,Female,Asthma,None,600115,Sholinganallur,True,22135.7,True
+PH-053,Nitara Bail,81,Female,Post-op knee replacement,Self-pay,600040,Anna Nagar,False,137620.5,True
+PH-054,Hemangini Sankaran,63,Female,Asthma,Corporate,600113,Adyar,False,107891.09,True
+PH-055,Ayush Narasimhan,60,Female,Oncology post-chemo,None,600125,Porur,False,125979.43,True
+PH-056,Ojas Mutti,34,Female,COPD,Self-pay,600006,Nungambakkam,True,47956.44,True
+PH-057,Anirudh Venkatesh,39,Male,Stroke recovery,Corporate,600020,Adyar,True,49632.21,True
+PH-058,Dominic Sur,54,Male,Heart failure,Corporate,600115,Sholinganallur,True,884.41,True
+PH-059,Anirudh Uppal,83,Female,Lumbar back pain,Self-pay,600085,Mylapore,False,81919.85,True
+PH-060,Fitan Bhandari,31,Female,Hypertension,Corporate,600042,Velachery,False,119721.35,True
+PH-061,Jeremiah Varghese,64,Male,Post-op hip,None,600018,T Nagar,False,99449.96,False
+PH-062,Ati Kakar,33,Female,Post-op hip,Corporate,600113,Adyar,True,68204.9,True
+PH-063,Yoshita Chadha,56,Female,Stroke recovery,Corporate,600085,Mylapore,True,112353.64,False
+PH-064,Chaaya Pandey,71,Male,Post-op knee replacement,Corporate,600101,Anna Nagar,False,29904.1,True
+PH-065,Watika Shroff,72,Male,Heart failure,Corporate,600102,Anna Nagar,False,69755.1,True
+PH-066,Alka Grewal,77,Male,Diabetic neuropathy,Corporate,600006,Nungambakkam,False,16214.81,True
+PH-067,Ronith Sengupta,54,Female,COPD,Government,600101,Anna Nagar,True,103592.16,False
+PH-068,Panini Srinivas,73,Male,Heart failure,Self-pay,600042,Velachery,False,52080.56,True
+PH-069,Riya Prasad,30,Female,Asthma,Corporate,600125,Porur,True,144118.14,True
+PH-070,Yashawini Narayanan,71,Female,Heart failure,Government,600119,Sholinganallur,False,80725.94,True
+PH-071,Gautami Narula,47,Female,COPD,Government,600115,Sholinganallur,False,12999.43,True
+PH-072,William Nagarajan,72,Female,Hypertension,Self-pay,600119,Sholinganallur,True,127642.93,True
+PH-073,Barkha Sachdev,51,Female,Heart failure,Corporate,600018,T Nagar,False,41440.29,True
+PH-074,William Mander,76,Female,Asthma,None,600102,Anna Nagar,False,36048.59,True
+PH-075,Vedika Narayanan,48,Male,Post-op hip,Government,600115,Sholinganallur,False,45930.9,True
+PH-076,Aadi Buch,77,Female,Hypertension,Government,600085,Mylapore,False,40637.46,True
+PH-077,Akshay Barad,37,Male,COPD,Corporate,600034,Nungambakkam,True,72629.79,True
+PH-078,Oviya Kapur,53,Male,Oncology post-chemo,Self-pay,600034,Nungambakkam,True,80120.26,True
+PH-079,Charvi Mishra,74,Male,Asthma,None,600034,Nungambakkam,True,1839.81,True
+PH-080,Dev Zacharia,33,Female,Asthma,Government,600006,Nungambakkam,True,9801.52,True
+PH-081,Ranbir Manda,39,Male,Heart failure,Government,600119,Sholinganallur,False,12777.14,True
+PH-082,Gayathri Basak,68,Male,Lumbar back pain,Government,600042,Velachery,True,136275.66,True
+PH-083,Balveer Tiwari,69,Male,COPD,Corporate,600006,Nungambakkam,False,39696.92,True
+PH-084,Tejas Morar,40,Male,Post-op hip,Corporate,600020,Adyar,True,89071.68,True
+PH-085,Chanakya Bava,74,Female,Stroke recovery,Corporate,600034,Nungambakkam,False,138586.66,True
+PH-086,Anthony Pradhan,39,Female,Diabetic neuropathy,Corporate,600042,Velachery,True,24888.42,True
+PH-087,Widisha Purohit,49,Female,Oncology post-chemo,Government,600006,Nungambakkam,True,74069.28,True
+PH-088,Arya Narang,68,Female,Post-op knee replacement,None,600020,Adyar,True,144286.67,True
+PH-089,Yashica Kumar,78,Male,Asthma,Self-pay,600102,Anna Nagar,True,66334.41,True
+PH-090,Nidhi Vaidya,82,Female,Stroke recovery,None,600034,Nungambakkam,True,61252.21,True
+PH-091,Xalak Hegde,74,Female,Oncology post-chemo,None,600004,Mylapore,False,60067.84,True
+PH-092,Samarth Raval,37,Female,Lumbar back pain,Corporate,600101,Anna Nagar,False,172.66,True
+PH-093,Idika Kaul,69,Female,Asthma,Corporate,600115,Sholinganallur,False,30533.74,True
+PH-094,Yatin Sangha,37,Male,Heart failure,Government,600018,T Nagar,False,106467.42,True
+PH-095,Tanveer Naik,83,Male,Asthma,Government,600034,Nungambakkam,False,97156.45,True
+PH-096,Pranav Shroff,75,Female,Post-op hip,None,600018,T Nagar,False,147036.69,True
+PH-097,Benjamin Narasimhan,68,Male,Stroke recovery,Government,600042,Velachery,True,118500.93,True
+PH-098,Amara Gulati,82,Male,Oncology post-chemo,None,600125,Porur,False,125621.39,True
+PH-099,Chanchal Gill,51,Female,Asthma,Government,600119,Sholinganallur,False,130440.25,True
+PH-100,Benjamin Sethi,32,Female,Asthma,Corporate,600042,Velachery,False,121711.34,True
+PH-101,Pavani Wali,62,Female,Stroke recovery,Government,600116,Porur,False,66045.93,True
+PH-102,Mugdha Tata,71,Male,Stroke recovery,Self-pay,600119,Sholinganallur,True,145380.54,True
+PH-103,Jalsa Das,84,Female,Hypertension,Self-pay,600085,Mylapore,False,133115.8,True
+PH-104,Waida Bedi,73,Female,COPD,Self-pay,600119,Sholinganallur,False,65095.72,True
+PH-105,Rayaan Gokhale,31,Male,Hypertension,Government,600020,Adyar,False,44005.17,True
+PH-106,Ubika Manda,66,Male,Diabetic neuropathy,Corporate,600085,Mylapore,True,91423.77,True
+PH-107,Dhriti Kibe,44,Female,Oncology post-chemo,Government,600116,Porur,True,100026.11,True
+PH-108,Januja Luthra,58,Female,Heart failure,Self-pay,600115,Sholinganallur,True,144304.36,True
+PH-109,Darsh Grewal,54,Female,Stroke recovery,Self-pay,600006,Nungambakkam,True,85788.4,True
+PH-110,Jeevika Pal,55,Female,Post-op knee replacement,Corporate,600006,Nungambakkam,False,102869.92,True
+PH-111,Ganga Venkatesh,48,Male,Heart failure,Self-pay,600102,Anna Nagar,False,32850.68,True
+PH-112,Anvi Guha,72,Male,Stroke recovery,Self-pay,600042,Velachery,False,96951.09,True
+PH-113,Reyansh Garg,38,Male,Oncology post-chemo,Corporate,600006,Nungambakkam,True,62325.46,True
+PH-114,Rajeshri Pillay,53,Female,Diabetic neuropathy,Self-pay,600042,Velachery,True,123703.47,True
+PH-115,Amara Kadakia,37,Female,Stroke recovery,Self-pay,600115,Sholinganallur,True,144975.03,True
+PH-116,Banjeet Narula,46,Male,Asthma,Corporate,600125,Porur,True,112351.74,True
+PH-117,Oscar Bhattacharyya,36,Male,Asthma,Self-pay,600006,Nungambakkam,True,132635.23,False
+PH-118,Brinda Bhandari,59,Female,Post-op hip,Self-pay,600004,Mylapore,True,6802.02,True
+PH-119,Bhavini Bhatt,45,Male,Post-op hip,None,600101,Anna Nagar,True,100572.93,True
+PH-120,Kabir Upadhyay,83,Female,Heart failure,None,600116,Porur,True,142728.23,True
+PH-121,Vansha Bawa,45,Female,Stroke recovery,Government,600102,Anna Nagar,False,55100.24,True
+PH-122,Onveer Gara,37,Female,Stroke recovery,Government,600004,Mylapore,False,96255.67,True
+PH-123,Lopa Nagi,38,Male,Stroke recovery,Self-pay,600040,Anna Nagar,False,83131.17,True
+PH-124,Wridesh Sunder,68,Male,Oncology post-chemo,Corporate,600042,Velachery,False,21703.2,True
+PH-125,Wakeeta Palla,85,Male,Diabetic neuropathy,Self-pay,600018,T Nagar,True,118497.7,True
+PH-126,William Contractor,38,Female,Lumbar back pain,Corporate,600042,Velachery,True,9533.71,True
+PH-127,Amruta Bajwa,62,Male,Heart failure,Government,600115,Sholinganallur,True,117484.05,True
+PH-128,Sanya Rana,60,Female,Post-op hip,Self-pay,600006,Nungambakkam,False,73540.33,True
+PH-129,Jagat Munshi,39,Male,Diabetic neuropathy,None,600119,Sholinganallur,True,94961.51,True
+PH-130,Vihaan Sangha,59,Female,Stroke recovery,None,600085,Mylapore,False,17162.11,True
+PH-131,Abhiram Pau,51,Female,Post-op hip,Government,600042,Velachery,True,14262.88,True
+PH-132,Viraj Wason,39,Female,Stroke recovery,Self-pay,600125,Porur,True,12804.65,True
+PH-133,Zaid Dugar,38,Male,Heart failure,Self-pay,600116,Porur,False,84252.51,True
+PH-134,Chanchal Bhargava,78,Female,Post-op knee replacement,Government,600113,Adyar,False,90061.51,True
+PH-135,Dalbir Dutt,72,Female,COPD,Government,600004,Mylapore,False,52517.1,True
+PH-136,Simon Kothari,81,Female,Lumbar back pain,Self-pay,600004,Mylapore,False,122764.03,True
+PH-137,Niharika Comar,47,Male,Diabetic neuropathy,None,600102,Anna Nagar,True,114361.43,True
+PH-138,Pooja Agarwal,66,Female,Stroke recovery,Corporate,600085,Mylapore,True,94975.8,True
+PH-139,Theodore Murty,56,Female,Hypertension,Self-pay,600040,Anna Nagar,True,46745.61,True
+PH-140,Warda Aurora,78,Male,Stroke recovery,None,600004,Mylapore,True,99290.8,True
+PH-141,Robert Vora,62,Male,Hypertension,Government,600115,Sholinganallur,True,42486.97,True
+PH-142,Raksha Kadakia,68,Male,Post-op knee replacement,Corporate,600115,Sholinganallur,True,141798.61,True
+PH-143,Jhalak Mander,61,Female,Diabetic neuropathy,Corporate,600018,T Nagar,True,79887.35,True
+PH-144,Widisha Jaggi,32,Female,Post-op knee replacement,Corporate,600042,Velachery,True,11679.39,True
+PH-145,Jagdish Devi,56,Female,Stroke recovery,Government,600085,Mylapore,True,144929.95,True
+PH-146,Nikita Dave,35,Female,Stroke recovery,Self-pay,600018,T Nagar,True,88330.69,False
+PH-147,Bishakha Bains,44,Female,Diabetic neuropathy,None,600113,Adyar,True,94983.7,True
+PH-148,Simon Bora,71,Male,COPD,Government,600042,Velachery,True,38395.23,False
+PH-149,Abhiram Khalsa,41,Female,Asthma,Self-pay,600017,T Nagar,False,113981.57,True
+PH-150,Girindra Sami,39,Female,Stroke recovery,None,600115,Sholinganallur,True,94707.77,True
+PH-151,Nirja Chowdhury,59,Female,Post-op knee replacement,Government,600034,Nungambakkam,True,124754.49,True
+PH-152,Shaurya Thaker,59,Male,Asthma,Self-pay,600020,Adyar,False,85748.5,True
+PH-153,Bahadurjit Naik,33,Female,Stroke recovery,Self-pay,600042,Velachery,False,125606.58,True
+PH-154,Maanav Mander,58,Male,Hypertension,Corporate,600020,Adyar,True,42434.04,True
+PH-155,Garima Iyer,70,Female,Stroke recovery,Self-pay,600125,Porur,True,83694.48,True
+PH-156,Hiral Seshadri,68,Male,Hypertension,Corporate,600125,Porur,True,99541.82,True
+PH-157,Januja Mohanty,55,Male,Heart failure,None,600085,Mylapore,False,12707.85,True
+PH-158,Odika Soni,83,Male,Post-op hip,Self-pay,600125,Porur,True,2734.58,True
+PH-159,Ridhi Palla,79,Female,COPD,None,600034,Nungambakkam,True,20634.8,True
+PH-160,Upadhriti Bhatt,79,Male,Hypertension,Self-pay,600113,Adyar,False,92704.72,True
+PH-161,Hemang Pandit,79,Male,Asthma,Corporate,600116,Porur,True,54644.91,True
+PH-162,Pooja Chandra,80,Female,COPD,Self-pay,600042,Velachery,True,46420.18,True
+PH-163,Vansha Yogi,58,Female,Oncology post-chemo,Government,600119,Sholinganallur,False,75436.0,False
+PH-164,Janya Deo,38,Female,Post-op knee replacement,Self-pay,600116,Porur,False,131117.54,True
+PH-165,Kalpit Banerjee,47,Female,Lumbar back pain,Corporate,600020,Adyar,True,65620.88,True
+PH-166,Veer Lad,56,Male,Post-op hip,None,600042,Velachery,True,35366.71,False
+PH-167,Vivaan Date,36,Female,Diabetic neuropathy,Corporate,600113,Adyar,True,43031.91,True
+PH-168,Yoshita Minhas,69,Male,Stroke recovery,Self-pay,600119,Sholinganallur,True,32348.21,True
+PH-169,Qasim Batra,49,Male,Post-op knee replacement,Corporate,600018,T Nagar,True,95842.76,True
+PH-170,Hemangini Dubey,68,Male,Lumbar back pain,Corporate,600119,Sholinganallur,False,107781.65,False
+PH-171,Om Srivastava,66,Female,Diabetic neuropathy,Corporate,600006,Nungambakkam,False,12842.09,True
+PH-172,Wakeeta Rastogi,80,Male,Post-op hip,None,600004,Mylapore,False,6530.16,True
+PH-173,Advay Toor,80,Male,Hypertension,Corporate,600125,Porur,True,98565.66,True
+PH-174,Anusha Sani,51,Male,Asthma,Corporate,600113,Adyar,False,71779.68,True
+PH-175,Girik Prabhakar,59,Male,Oncology post-chemo,Corporate,600017,T Nagar,True,118666.38,True
+PH-176,Advaith Kadakia,82,Female,Oncology post-chemo,None,600101,Anna Nagar,True,97035.07,True
+PH-177,Lila Vala,71,Female,Oncology post-chemo,None,600006,Nungambakkam,True,55202.88,True
+PH-178,Saanvi Manne,41,Female,Asthma,None,600125,Porur,True,119593.63,True
+PH-179,Ishaan Dugar,68,Male,Lumbar back pain,Self-pay,600034,Nungambakkam,True,15389.69,True
+PH-180,Mahika Gour,57,Male,Asthma,Corporate,600085,Mylapore,True,6353.27,True
+PH-181,Samar Raj,33,Male,Post-op hip,Corporate,600085,Mylapore,True,120164.4,False
+PH-182,Yutika Bora,80,Female,Post-op knee replacement,Corporate,600017,T Nagar,True,35399.31,True
+PH-183,Hemal Mistry,68,Male,Asthma,Government,600085,Mylapore,False,55802.01,True
+PH-184,Vidhi Kala,71,Female,COPD,Government,600020,Adyar,False,3887.0,True
+PH-185,Victor Kari,37,Female,Oncology post-chemo,Government,600018,T Nagar,False,32185.56,False
+PH-186,Indira Korpal,34,Female,Diabetic neuropathy,Corporate,600006,Nungambakkam,False,66766.68,True
+PH-187,Girindra Mohanty,65,Female,Oncology post-chemo,Self-pay,600113,Adyar,False,106771.37,True
+PH-188,Matthew Solanki,42,Male,COPD,Government,600018,T Nagar,False,3942.6,True
+PH-189,Champak Ganesan,69,Male,Stroke recovery,Self-pay,600085,Mylapore,True,149939.26,True
+PH-190,Advay Balasubramanian,34,Male,Hypertension,Self-pay,600115,Sholinganallur,False,67496.17,True
+PH-191,Omya Gill,70,Male,Diabetic neuropathy,None,600004,Mylapore,True,136606.84,True
+PH-192,Simon Karpe,40,Female,COPD,Government,600040,Anna Nagar,True,141135.61,True
+PH-193,Vedika Varma,65,Female,Diabetic neuropathy,Corporate,600034,Nungambakkam,False,92164.24,True
+PH-194,Harita Roy,40,Female,Heart failure,Government,600020,Adyar,True,129567.18,True
+PH-195,Simon Suri,46,Male,Heart failure,None,600020,Adyar,True,95848.68,True
+PH-196,Lakshmi Lata,45,Female,Oncology post-chemo,Self-pay,600115,Sholinganallur,True,103292.04,True
+PH-197,Oviya Ratta,51,Male,Hypertension,Government,600018,T Nagar,False,47897.46,True
+PH-198,Nihal Kumar,65,Male,Hypertension,Corporate,600085,Mylapore,True,18378.29,True
+PH-199,Omisha Karnik,54,Female,COPD,Corporate,600119,Sholinganallur,False,135346.62,True
+PH-200,Balhaar Sani,62,Female,Asthma,Corporate,600085,Mylapore,False,74605.54,True
+PH-201,Naveen Rana,43,Female,Post-op knee replacement,Government,600113,Adyar,True,74234.13,False
+PH-202,Yamini Patla,57,Male,Oncology post-chemo,Government,600115,Sholinganallur,False,114578.51,True
+PH-203,Hamsini Bail,42,Female,Lumbar back pain,Government,600004,Mylapore,True,57952.32,True
+PH-204,Wazir Gala,69,Male,Diabetic neuropathy,Self-pay,600115,Sholinganallur,False,59085.56,True
+PH-205,Christopher Chad,62,Female,Lumbar back pain,Self-pay,600085,Mylapore,True,5837.09,True
+PH-206,Zilmil Mangal,62,Male,Hypertension,Government,600085,Mylapore,False,47779.5,True
+PH-207,Faraj Char,62,Female,Heart failure,Government,600125,Porur,True,122362.32,True
+PH-208,Nirja Chadha,67,Female,Post-op knee replacement,Self-pay,600085,Mylapore,False,39829.57,False
+PH-209,Anay Menon,70,Female,Diabetic neuropathy,Government,600042,Velachery,False,36329.48,True
+PH-210,Ishwar Sibal,39,Female,COPD,Corporate,600020,Adyar,True,116245.85,True
+PH-211,Aradhana Batra,65,Female,Asthma,Self-pay,600119,Sholinganallur,True,47062.89,True
+PH-212,Krishna Choudhary,52,Female,Heart failure,None,600018,T Nagar,True,143600.61,True
+PH-213,Chameli Lala,49,Female,COPD,Corporate,600006,Nungambakkam,False,73350.46,False
+PH-214,Dhriti Sandal,76,Female,Oncology post-chemo,Government,600115,Sholinganallur,True,101493.34,False
+PH-215,Amaira Bakshi,81,Male,Oncology post-chemo,Self-pay,600125,Porur,True,143297.06,False
+PH-216,Osha Rana,77,Female,COPD,None,600113,Adyar,True,80786.69,True
+PH-217,Lavanya Mani,45,Male,Post-op knee replacement,Corporate,600034,Nungambakkam,False,79656.22,True
+PH-218,Yahvi Sane,60,Male,Diabetic neuropathy,Corporate,600042,Velachery,True,82552.88,True
+PH-219,Joshua Palla,60,Female,COPD,Self-pay,600018,T Nagar,False,43086.76,True
+PH-220,Yashica Rout,66,Male,Lumbar back pain,None,600034,Nungambakkam,False,127549.97,True
+PH-221,Hema Kashyap,32,Female,Asthma,Government,600040,Anna Nagar,True,112350.48,True
+PH-222,Sai Buch,36,Female,Oncology post-chemo,Corporate,600034,Nungambakkam,True,96196.86,True
+PH-223,Balhaar Dutta,42,Male,Hypertension,None,600119,Sholinganallur,True,68837.17,True
+PH-224,Libni Shah,48,Male,Diabetic neuropathy,Corporate,600034,Nungambakkam,False,95808.87,True
+PH-225,Hemang Hayre,72,Male,Diabetic neuropathy,Government,600125,Porur,False,71618.11,True
+PH-226,Bina Nagy,78,Female,Hypertension,Corporate,600042,Velachery,True,108432.38,True
+PH-227,Oliver Sanghvi,33,Male,Asthma,Self-pay,600101,Anna Nagar,True,60812.49,True
+PH-228,Utkarsh Thaker,53,Male,COPD,Self-pay,600034,Nungambakkam,False,71727.28,False
+PH-229,Dhruv Korpal,60,Male,COPD,Government,600115,Sholinganallur,False,89372.17,True
+PH-230,Harini Mannan,66,Male,Post-op knee replacement,Government,600113,Adyar,False,135433.22,True
+PH-231,Prisha Bala,58,Male,COPD,Corporate,600042,Velachery,False,73324.2,True
+PH-232,Lakshmi Guha,59,Male,Lumbar back pain,Government,600119,Sholinganallur,True,121037.3,True
+PH-233,Ati Kibe,43,Male,Post-op knee replacement,Corporate,600101,Anna Nagar,True,105057.73,True
+PH-234,Triveni Shukla,48,Female,Diabetic neuropathy,None,600040,Anna Nagar,False,114874.15,True
+PH-235,Vedant Sachar,85,Female,Post-op hip,None,600125,Porur,True,144621.66,True
+PH-236,Ishita Sachdeva,55,Male,COPD,Corporate,600018,T Nagar,False,113426.91,False
+PH-237,Aadi Mallick,64,Female,COPD,Self-pay,600006,Nungambakkam,True,51923.96,True
+PH-238,Vedika Hegde,37,Male,Post-op hip,None,600034,Nungambakkam,False,140435.69,True
+PH-239,Chaaya Modi,32,Female,Heart failure,Corporate,600040,Anna Nagar,False,130831.86,True
+PH-240,Jason Srivastava,43,Male,Diabetic neuropathy,Government,600042,Velachery,True,43389.52,True
+PH-241,Thomas Memon,72,Male,Post-op hip,Corporate,600085,Mylapore,True,9143.65,True
+PH-242,Damini Sundaram,52,Female,Lumbar back pain,Government,600018,T Nagar,True,62448.7,True
+PH-243,Hiral Parmar,60,Male,COPD,Government,600018,T Nagar,True,106136.52,True
+PH-244,Urishilla Bhagat,65,Male,Post-op hip,Government,600119,Sholinganallur,True,30500.51,False
+PH-245,Aarna Barman,76,Male,Post-op knee replacement,Self-pay,600113,Adyar,True,101050.79,True
+PH-246,Girik Chanda,76,Male,Asthma,Corporate,600040,Anna Nagar,True,136054.92,True
+PH-247,Harita Shere,77,Male,Asthma,Corporate,600034,Nungambakkam,False,104343.94,True
+PH-248,Wishi Nath,79,Female,Post-op hip,None,600042,Velachery,True,97308.2,True
+PH-249,Umang Radhakrishnan,59,Male,Asthma,Government,600006,Nungambakkam,False,48034.99,True
+PH-250,Charvi Deep,85,Male,Diabetic neuropathy,Corporate,600042,Velachery,True,82996.73,True
+PH-251,Aryan Tailor,54,Male,Asthma,Corporate,600125,Porur,False,141519.68,True
+PH-252,Widisha Mody,76,Female,Asthma,Self-pay,600085,Mylapore,True,119246.33,True
+PH-253,Panini Chokshi,64,Male,Lumbar back pain,Self-pay,600017,T Nagar,True,127004.61,True
+PH-254,Onkar Kumar,44,Male,Diabetic neuropathy,Government,600040,Anna Nagar,True,75859.94,True
+PH-255,Veer Johal,69,Female,Asthma,Self-pay,600004,Mylapore,True,79831.87,True
+PH-256,Bhavani Apte,64,Female,Post-op knee replacement,Corporate,600116,Porur,True,104678.86,True
+PH-257,Abdul Palan,39,Male,COPD,Corporate,600116,Porur,False,37862.73,True
+PH-258,Amrita Desai,55,Female,Heart failure,Self-pay,600085,Mylapore,True,104585.45,True
+PH-259,Hamsini Subramaniam,78,Male,Stroke recovery,Self-pay,600034,Nungambakkam,True,56575.44,True
+PH-260,Indira Bera,35,Female,Post-op hip,Self-pay,600119,Sholinganallur,False,49690.59,True
+PH-261,Forum Parekh,74,Female,Oncology post-chemo,Corporate,600020,Adyar,True,11152.21,False
+PH-262,Lipika Date,31,Male,Heart failure,Corporate,600034,Nungambakkam,True,123103.61,True
+PH-263,Pranit Sarin,66,Female,Lumbar back pain,Corporate,600116,Porur,True,113341.39,True
+PH-264,Ayush Bhagat,33,Male,Post-op hip,Government,600017,T Nagar,True,11402.74,False
+PH-265,Qarin Ramakrishnan,58,Female,COPD,Corporate,600125,Porur,True,141171.43,True
+PH-266,Samesh Kurian,35,Female,COPD,Self-pay,600116,Porur,False,12305.7,True
+PH-267,Ganga Tank,77,Female,Hypertension,Self-pay,600018,T Nagar,True,13728.06,True
+PH-268,Shivansh Deep,38,Male,Diabetic neuropathy,Government,600006,Nungambakkam,True,83547.75,True
+PH-269,Zinal Venkataraman,35,Female,Post-op hip,Corporate,600116,Porur,True,62071.51,True
+PH-270,Noah Lad,54,Male,Diabetic neuropathy,Government,600020,Adyar,True,40261.02,True
+PH-271,Isaac Deo,49,Female,Stroke recovery,Corporate,600017,T Nagar,True,141633.34,True
+PH-272,Dalbir Bala,30,Female,Hypertension,Government,600119,Sholinganallur,False,56983.49,True
+PH-273,Harshil Sampath,85,Male,Oncology post-chemo,Corporate,600085,Mylapore,True,142091.84,True
+PH-274,Daksh Khosla,50,Female,Asthma,Corporate,600042,Velachery,False,117296.16,False
+PH-275,Eesha Saini,53,Male,Heart failure,Corporate,600085,Mylapore,True,149589.74,True
+PH-276,Jonathan Comar,75,Male,Asthma,None,600017,T Nagar,False,124692.27,True
+PH-277,Arjun Vig,49,Male,Oncology post-chemo,Self-pay,600113,Adyar,False,107285.46,True
+PH-278,Divya Agate,67,Female,Lumbar back pain,Government,600116,Porur,True,138058.83,True
+PH-279,Noah Mani,81,Male,Stroke recovery,Self-pay,600116,Porur,False,98640.25,True
+PH-280,Atharv Lala,71,Female,Hypertension,Self-pay,600004,Mylapore,False,64568.33,True
+PH-281,Warjas Char,63,Male,Asthma,Corporate,600040,Anna Nagar,True,69459.48,True
+PH-282,Ishwar Vig,48,Female,Stroke recovery,None,600018,T Nagar,True,141101.42,True
+PH-283,Bimala Datta,43,Female,Hypertension,Corporate,600018,T Nagar,True,65724.89,True
+PH-284,Mason Atwal,75,Male,Post-op knee replacement,Corporate,600115,Sholinganallur,False,97195.49,True
+PH-285,Aarav Kumar,51,Female,Asthma,Government,600017,T Nagar,True,60757.12,True
+PH-286,Yashoda Upadhyay,31,Male,Asthma,Self-pay,600017,T Nagar,False,58325.37,True
+PH-287,Ucchal Mitra,80,Male,Heart failure,Corporate,600042,Velachery,True,130796.9,True
+PH-288,Anita Shenoy,46,Female,Lumbar back pain,Corporate,600018,T Nagar,False,47010.62,True
+PH-289,Harita Chand,84,Female,Heart failure,Government,600125,Porur,True,101038.33,True
+PH-290,Quincy Raghavan,45,Female,Stroke recovery,Self-pay,600034,Nungambakkam,True,104015.48,True
+PH-291,Ishaan Tak,57,Male,Asthma,Government,600125,Porur,False,104014.94,True
+PH-292,Wriddhish Kunda,50,Female,Heart failure,Government,600017,T Nagar,True,53855.88,True
+PH-293,Arya Babu,65,Female,Post-op hip,Corporate,600101,Anna Nagar,False,62344.57,True
+PH-294,Liam Mallick,80,Male,Oncology post-chemo,Corporate,600115,Sholinganallur,True,33726.51,True
+PH-295,Arin Anne,79,Female,Lumbar back pain,Self-pay,600034,Nungambakkam,True,85907.11,True
+PH-296,Abdul Bhandari,78,Female,Lumbar back pain,Government,600006,Nungambakkam,True,63773.2,True
+PH-297,Bhavani Tak,46,Female,Stroke recovery,None,600042,Velachery,True,149093.65,True
+PH-298,Warinder Narasimhan,52,Female,Diabetic neuropathy,Self-pay,600042,Velachery,False,117727.4,True
+PH-299,Darpan Gokhale,68,Male,Hypertension,Government,600042,Velachery,False,43895.2,True
+PH-300,Pallavi Oommen,56,Male,Oncology post-chemo,Corporate,600034,Nungambakkam,False,19033.23,True
+PH-301,Vanya Luthra,45,Female,Asthma,Corporate,600017,T Nagar,True,94860.3,True
+PH-302,Avni Chauhan,79,Male,Post-op hip,Government,600125,Porur,True,41733.85,True
+PH-303,Chasmum Viswanathan,30,Male,Asthma,None,600085,Mylapore,False,104593.35,True
+PH-304,Anirudh Nori,43,Female,Oncology post-chemo,Corporate,600113,Adyar,True,42538.96,True
+PH-305,Leena Nori,78,Male,Post-op knee replacement,Self-pay,600018,T Nagar,True,117583.46,True
+PH-306,Chakradev Pradhan,58,Female,Post-op knee replacement,Corporate,600119,Sholinganallur,False,64169.9,True
+PH-307,Rehaan Mohan,47,Male,Hypertension,Corporate,600018,T Nagar,True,55776.57,False
+PH-308,Suhani Loyal,74,Male,Post-op hip,Government,600017,T Nagar,False,105554.71,True
+PH-309,Dhriti Sen,44,Female,Post-op knee replacement,Government,600040,Anna Nagar,True,51536.12,True
+PH-310,Manbir Ramanathan,44,Female,Stroke recovery,Self-pay,600113,Adyar,False,15364.08,True
+PH-311,Veer Iyer,79,Male,Diabetic neuropathy,None,600085,Mylapore,True,84493.68,True
+PH-312,Warjas Chada,77,Male,Post-op hip,Government,600018,T Nagar,False,66357.58,True
+PH-313,Eiravati Sharma,37,Female,Hypertension,None,600042,Velachery,False,47175.55,True
+PH-314,Zayyan Natarajan,65,Female,Post-op knee replacement,Corporate,600017,T Nagar,False,98760.81,True
+PH-315,Pooja Ray,77,Female,Oncology post-chemo,Government,600034,Nungambakkam,False,117570.24,True
+PH-316,Kalpit Loke,70,Male,Lumbar back pain,Government,600042,Velachery,False,1810.05,True
+PH-317,Vanya Chaudhuri,66,Female,Hypertension,Corporate,600085,Mylapore,True,25915.55,True
+PH-318,Kavya Virk,46,Male,Post-op knee replacement,Corporate,600119,Sholinganallur,False,142302.0,True
+PH-319,Chaitanya Choudhry,56,Female,Post-op hip,Self-pay,600125,Porur,True,80484.72,True
+PH-320,Samesh Gill,43,Male,Lumbar back pain,Corporate,600018,T Nagar,True,87965.57,True
+PH-321,Irya Master,84,Male,Post-op knee replacement,Self-pay,600113,Adyar,True,138694.16,True
+PH-322,Lavanya Cheema,72,Male,Stroke recovery,Self-pay,600113,Adyar,True,20581.77,True
+PH-323,Amol Magar,63,Female,Diabetic neuropathy,Government,600040,Anna Nagar,True,112466.46,True
+PH-324,Balendra Khosla,81,Female,Oncology post-chemo,Self-pay,600034,Nungambakkam,True,39442.45,True
+PH-325,Xalak Bhakta,61,Male,Hypertension,Government,600113,Adyar,True,115999.34,True
+PH-326,Sathvik Roy,84,Male,COPD,Self-pay,600020,Adyar,True,54596.47,True
+PH-327,Leela Grewal,65,Female,COPD,None,600017,T Nagar,True,62438.49,True
+PH-328,Diya Srinivas,37,Male,Diabetic neuropathy,Self-pay,600085,Mylapore,True,77366.12,True
+PH-329,Radhika Toor,48,Female,Hypertension,Corporate,600101,Anna Nagar,True,68511.93,True
+PH-330,Upma Sengupta,77,Male,Asthma,Corporate,600004,Mylapore,True,145778.66,True
+PH-331,Chameli Jhaveri,31,Male,Lumbar back pain,Corporate,600042,Velachery,True,125936.1,False
+PH-332,Meghana Chhabra,84,Female,Stroke recovery,Corporate,600101,Anna Nagar,True,147467.36,True
+PH-333,Frado Lanka,39,Female,Stroke recovery,None,600125,Porur,True,34720.89,False
+PH-334,Warda Kohli,67,Male,Lumbar back pain,Government,600125,Porur,True,122994.43,True
+PH-335,Pranav Srinivasan,45,Female,Oncology post-chemo,Government,600020,Adyar,False,138906.29,False
+PH-336,Alexander Bhatnagar,34,Male,Diabetic neuropathy,Corporate,600125,Porur,False,87706.21,True
+PH-337,Harrison Amble,56,Male,Lumbar back pain,Corporate,600017,T Nagar,True,115550.51,True
+PH-338,Niharika Kalita,35,Male,Oncology post-chemo,Government,600115,Sholinganallur,False,104531.7,True
+PH-339,Idika Chakraborty,35,Male,Hypertension,Self-pay,600040,Anna Nagar,True,7342.59,True
+PH-340,Mohammed Nigam,55,Female,Lumbar back pain,Self-pay,600006,Nungambakkam,False,37477.89,True
+PH-341,Yashodhara Bhargava,30,Male,COPD,Self-pay,600119,Sholinganallur,True,123551.01,True
+PH-342,Isaiah Golla,82,Male,Post-op knee replacement,Government,600004,Mylapore,False,29662.55,True
+PH-343,Avi Bandi,81,Female,Stroke recovery,Corporate,600119,Sholinganallur,True,69149.24,True
+PH-344,Riya Krishna,31,Female,Post-op hip,Self-pay,600018,T Nagar,True,32207.42,True
+PH-345,Manan Raju,32,Male,Oncology post-chemo,Corporate,600018,T Nagar,True,132416.79,True
+PH-346,Aarav Thakur,56,Male,Lumbar back pain,Corporate,600119,Sholinganallur,True,149113.09,True
+PH-347,Nidhi Sarna,64,Female,Hypertension,Self-pay,600101,Anna Nagar,False,75358.99,True
+PH-348,Baljiwan Nazareth,44,Male,Oncology post-chemo,Corporate,600125,Porur,True,148729.7,True
+PH-349,Bhavani Verma,72,Male,Oncology post-chemo,None,600004,Mylapore,True,118685.58,True
+PH-350,Anusha Bahri,54,Female,Diabetic neuropathy,Government,600040,Anna Nagar,True,88877.93,False
+PH-351,Samar Pingle,66,Male,Heart failure,Self-pay,600004,Mylapore,False,125504.53,True
+PH-352,Indira Kuruvilla,33,Male,Heart failure,Corporate,600115,Sholinganallur,True,78967.28,True
+PH-353,Warda Sampath,38,Female,Diabetic neuropathy,None,600101,Anna Nagar,False,126642.61,True
+PH-354,Nathan Gera,39,Male,Lumbar back pain,Corporate,600004,Mylapore,False,144083.81,True
+PH-355,Jasmit Patil,50,Male,Diabetic neuropathy,Government,600085,Mylapore,False,65530.26,True
+PH-356,Chasmum Loke,74,Female,COPD,Corporate,600115,Sholinganallur,False,122168.14,False
+PH-357,Damini Kata,41,Male,Heart failure,Self-pay,600125,Porur,True,149142.47,True
+PH-358,Lavanya Luthra,69,Male,Heart failure,Self-pay,600040,Anna Nagar,True,74427.76,False
+PH-359,Madhav Gulati,40,Male,Hypertension,Corporate,600004,Mylapore,True,39781.87,False
+PH-360,Oviya Srinivasan,76,Male,Post-op knee replacement,Government,600042,Velachery,True,109887.67,True
+PH-361,Vasatika Gade,64,Female,Stroke recovery,Government,600018,T Nagar,False,118309.5,True
+PH-362,Victor Comar,32,Female,Post-op knee replacement,Government,600042,Velachery,True,142749.32,True
+PH-363,Sanya Lala,76,Male,Lumbar back pain,Corporate,600113,Adyar,False,146706.23,True
+PH-364,Amaira Sha,71,Male,Heart failure,Self-pay,600085,Mylapore,False,23565.57,True
+PH-365,Jai Om,74,Female,Oncology post-chemo,Corporate,600113,Adyar,True,14387.39,True
+PH-366,Amaira Upadhyay,57,Male,Oncology post-chemo,Corporate,600125,Porur,False,93763.64,True
+PH-367,Chaitaly Ramesh,70,Female,Stroke recovery,Corporate,600119,Sholinganallur,True,17326.34,True
+PH-368,Michael Ramanathan,35,Female,Diabetic neuropathy,Government,600125,Porur,True,57216.78,True
+PH-369,Deepa Deshpande,46,Male,Oncology post-chemo,Corporate,600018,T Nagar,False,22669.6,True
+PH-370,Kamya Salvi,56,Male,Lumbar back pain,Self-pay,600020,Adyar,True,58065.91,True
+PH-371,Chakradhar Kapoor,49,Male,Post-op hip,Government,600125,Porur,False,107145.85,True
+PH-372,Kevin Venkataraman,40,Male,COPD,None,600017,T Nagar,True,63506.23,True
+PH-373,Suhani Tata,83,Female,Hypertension,None,600116,Porur,False,137126.09,True
+PH-374,Baghyawati Kunda,50,Female,Lumbar back pain,Government,600020,Adyar,True,131019.94,True
+PH-375,Meghana Mittal,67,Male,Stroke recovery,Government,600116,Porur,False,15148.57,True
+PH-376,Bhanumati Narasimhan,71,Female,Heart failure,None,600006,Nungambakkam,False,5619.85,True
+PH-377,Vritti Varma,74,Female,Post-op knee replacement,Corporate,600006,Nungambakkam,True,131843.64,True
+PH-378,Gavin Khosla,53,Male,Hypertension,Self-pay,600042,Velachery,False,45458.24,False
+PH-379,Kamya Viswanathan,85,Male,Diabetic neuropathy,None,600006,Nungambakkam,True,111558.55,True
+PH-380,Aarnav Mital,35,Male,Asthma,Self-pay,600085,Mylapore,True,123595.42,True
+PH-381,Yash Karan,40,Male,Oncology post-chemo,Self-pay,600115,Sholinganallur,False,60507.77,True
+PH-382,Chaitanya Goel,83,Male,COPD,Corporate,600040,Anna Nagar,True,7583.89,True
+PH-383,Raghav Sant,62,Female,Stroke recovery,Corporate,600004,Mylapore,False,36290.71,True
+PH-384,Ishanvi Saran,67,Female,Hypertension,Corporate,600115,Sholinganallur,True,134173.79,True
+PH-385,Lucky Savant,84,Male,COPD,Corporate,600113,Adyar,False,101654.29,True
+PH-386,Utkarsh Dave,79,Male,Asthma,Government,600006,Nungambakkam,False,97105.73,True
+PH-387,Girik Balan,49,Female,Post-op hip,Corporate,600040,Anna Nagar,False,127737.93,True
+PH-388,Chanchal Lala,63,Female,Heart failure,Corporate,600115,Sholinganallur,True,76727.06,True
+PH-389,Ekavir Varughese,34,Female,Oncology post-chemo,Corporate,600085,Mylapore,False,129223.74,True
+PH-390,Champak Varma,45,Male,Heart failure,Corporate,600006,Nungambakkam,True,47937.86,True
+PH-391,Damyanti Raval,46,Female,Post-op hip,Self-pay,600017,T Nagar,True,5297.85,False
+PH-392,Warinder Zacharia,64,Female,Hypertension,Self-pay,600042,Velachery,True,126812.89,True
+PH-393,Osha Thaker,46,Male,Hypertension,Corporate,600018,T Nagar,False,33338.03,True
+PH-394,Finn Iyengar,53,Female,Heart failure,Government,600042,Velachery,True,127682.08,True
+PH-395,Tanveer Swaminathan,69,Male,Asthma,None,600119,Sholinganallur,False,75071.61,True
+PH-396,Tanay Bansal,39,Male,COPD,Government,600125,Porur,True,148078.74,True
+PH-397,Shivani Ray,79,Male,Asthma,Corporate,600119,Sholinganallur,True,147996.06,True
+PH-398,Yashasvi Dani,78,Male,Heart failure,Corporate,600004,Mylapore,False,73436.56,True
+PH-399,Garima Bawa,55,Female,Asthma,Self-pay,600020,Adyar,True,5658.8,True
+PH-400,Jagrati Dutta,78,Male,Post-op knee replacement,None,600042,Velachery,False,94003.04,True
+PH-401,Hemangini Panchal,38,Male,Post-op hip,Self-pay,600042,Velachery,True,45917.26,True
+PH-402,Kevin Magar,76,Female,Post-op hip,Corporate,600020,Adyar,False,149320.86,True
+PH-403,Rishi Bhardwaj,81,Female,Post-op knee replacement,Government,600085,Mylapore,True,109075.32,True
+PH-404,Nisha Ramesh,40,Male,Hypertension,Self-pay,600017,T Nagar,False,118819.07,True
+PH-405,Bahadurjit Shetty,68,Male,Stroke recovery,Self-pay,600125,Porur,False,2961.26,True
+PH-406,Imaran Venkataraman,46,Female,Diabetic neuropathy,Government,600113,Adyar,True,102861.0,True
+PH-407,Vedika Tandon,63,Female,Heart failure,Government,600101,Anna Nagar,False,20574.53,True
+PH-408,Vasana Taneja,61,Male,Heart failure,Corporate,600020,Adyar,True,39449.09,True
+PH-409,Timothy Bal,32,Female,COPD,Self-pay,600042,Velachery,False,72099.59,True
+PH-410,Prisha Samra,37,Female,Diabetic neuropathy,Corporate,600042,Velachery,False,116928.93,True
+PH-411,Gautami Shenoy,59,Female,Oncology post-chemo,None,600020,Adyar,True,14971.34,True
+PH-412,Rajata Nadig,73,Female,Post-op hip,None,600017,T Nagar,False,14249.77,True
+PH-413,Naksh Rana,40,Female,Hypertension,None,600040,Anna Nagar,False,143263.37,True
+PH-414,Ubika Rajan,37,Female,Post-op hip,Government,600034,Nungambakkam,False,40774.96,True
+PH-415,Dhruv Bassi,81,Male,Stroke recovery,Self-pay,600125,Porur,True,108961.67,True
+PH-416,Ikshita Garg,81,Female,Diabetic neuropathy,Government,600017,T Nagar,False,116874.64,True
+PH-417,Harshil Pandey,38,Female,Asthma,None,600102,Anna Nagar,True,61692.64,True
+PH-418,Onveer Bhagat,75,Male,Hypertension,Corporate,600040,Anna Nagar,True,103236.25,True
+PH-419,Umang Badami,52,Female,Diabetic neuropathy,Self-pay,600113,Adyar,False,83751.64,True
+PH-420,Ubika Venkataraman,84,Female,Asthma,Self-pay,600040,Anna Nagar,False,11229.79,True
+PH-421,Aarush Golla,33,Male,Lumbar back pain,Corporate,600115,Sholinganallur,False,60491.55,False
+PH-422,Naksh Dhar,58,Male,Asthma,Government,600042,Velachery,True,17806.03,True
+PH-423,Ayushman Agarwal,65,Male,Stroke recovery,Corporate,600119,Sholinganallur,False,144475.69,True
+PH-424,Elijah Pillai,51,Female,Post-op knee replacement,Self-pay,600034,Nungambakkam,False,126647.62,True
+PH-425,Jai Goswami,58,Male,Stroke recovery,Self-pay,600085,Mylapore,False,33262.07,True
+PH-426,Idika Chana,48,Female,Stroke recovery,Self-pay,600085,Mylapore,True,24623.31,False
+PH-427,Maya Saini,42,Male,Post-op hip,Corporate,600018,T Nagar,True,123683.12,True
+PH-428,Tripti Kalita,70,Male,Asthma,Corporate,600042,Velachery,True,88397.42,True
+PH-429,Baghyawati Vaidya,65,Female,Heart failure,Corporate,600018,T Nagar,True,76249.93,True
+PH-430,Bahadurjit Viswanathan,54,Female,Lumbar back pain,Self-pay,600017,T Nagar,False,62799.71,True
+PH-431,Dhruv Ravel,48,Female,Diabetic neuropathy,Government,600042,Velachery,True,90378.67,True
+PH-432,Timothy Seth,70,Male,COPD,Self-pay,600006,Nungambakkam,True,107157.68,False
+PH-433,George Luthra,41,Female,Stroke recovery,None,600004,Mylapore,False,84342.03,True
+PH-434,Krishna Dhar,30,Male,Post-op knee replacement,None,600125,Porur,True,7959.75,True
+PH-435,Krishna Dayal,48,Female,Diabetic neuropathy,Corporate,600040,Anna Nagar,False,103589.23,True
+PH-436,Xavier Sahota,82,Female,Stroke recovery,Self-pay,600034,Nungambakkam,False,101328.9,True
+PH-437,Wakeeta Wable,81,Female,Post-op knee replacement,Corporate,600042,Velachery,False,58133.2,True
+PH-438,Chaitanya Bath,69,Female,COPD,Corporate,600004,Mylapore,False,105694.36,True
+PH-439,Harinakshi Jani,48,Female,Diabetic neuropathy,Self-pay,600004,Mylapore,False,11170.35,False
+PH-440,Tamanna Ranganathan,65,Female,Diabetic neuropathy,Government,600017,T Nagar,True,126902.13,True
+PH-441,Ekanta Krishna,32,Male,Hypertension,Government,600101,Anna Nagar,False,116049.14,False
+PH-442,Kamala Wagle,34,Female,Lumbar back pain,Self-pay,600006,Nungambakkam,True,27580.36,True
+PH-443,Krisha Sur,35,Female,COPD,Government,600020,Adyar,False,99500.17,True
+PH-444,Chameli Taneja,69,Female,Lumbar back pain,Corporate,600085,Mylapore,False,147169.98,False
+PH-445,Radhika Buch,71,Male,Post-op knee replacement,Self-pay,600040,Anna Nagar,False,48140.55,True
+PH-446,Gaurika Rattan,31,Female,Lumbar back pain,Corporate,600113,Adyar,False,66833.53,True
+PH-447,Ishaan Dar,62,Male,Stroke recovery,None,600101,Anna Nagar,True,143441.43,True
+PH-448,Ladli Biswas,79,Male,Post-op hip,Corporate,600102,Anna Nagar,False,30836.94,True
+PH-449,Yochana Sridhar,59,Female,Post-op knee replacement,Self-pay,600116,Porur,True,8140.21,True
+PH-450,Rishi Batra,46,Female,Post-op hip,Government,600034,Nungambakkam,True,60667.2,True
+PH-451,Theodore Kurian,30,Male,Heart failure,Government,600004,Mylapore,True,127237.69,True
+PH-452,Rishi Keer,68,Male,Oncology post-chemo,Corporate,600004,Mylapore,False,65651.42,True
+PH-453,Isaiah Nanda,38,Female,Lumbar back pain,Government,600116,Porur,True,95106.85,True
+PH-454,Vedika Pillai,85,Male,Stroke recovery,None,600006,Nungambakkam,True,85907.79,True
+PH-455,Chatresh Chaudhry,76,Female,COPD,Corporate,600116,Porur,True,96889.73,True
+PH-456,Jhalak Bandi,46,Male,Stroke recovery,Corporate,600017,T Nagar,True,119949.01,True
+PH-457,Charles Krishnan,48,Male,Oncology post-chemo,Government,600102,Anna Nagar,True,108838.39,True
+PH-458,Ucchal Dubey,45,Male,Oncology post-chemo,Government,600115,Sholinganallur,False,135017.79,True
+PH-459,Arya Bhalla,49,Male,Heart failure,Government,600085,Mylapore,False,121154.96,True
+PH-460,Hemal Padmanabhan,44,Female,Oncology post-chemo,Corporate,600116,Porur,False,20145.87,True
+PH-461,Dayita Pandit,49,Female,Lumbar back pain,Government,600085,Mylapore,True,96832.74,True
+PH-462,Aashi Guha,64,Male,Oncology post-chemo,None,600113,Adyar,False,93992.83,True
+PH-463,Ranbir Chanda,82,Female,Heart failure,Self-pay,600020,Adyar,True,5498.45,True
+PH-464,Aayush Brar,55,Male,Heart failure,Self-pay,600006,Nungambakkam,False,43649.87,True
+PH-465,Ekanta Dube,72,Male,Heart failure,Government,600119,Sholinganallur,False,113580.91,True
+PH-466,Ikshita Sura,66,Male,Asthma,Corporate,600018,T Nagar,False,6062.97,True
+PH-467,Zarna Pall,32,Male,Lumbar back pain,Corporate,600119,Sholinganallur,False,54187.7,True
+PH-468,Noah Sankaran,71,Female,Stroke recovery,None,600115,Sholinganallur,False,78205.94,True
+PH-469,Aryan Johal,54,Female,Hypertension,Government,600006,Nungambakkam,False,134733.99,True
+PH-470,Yahvi Ratti,63,Female,Hypertension,Government,600113,Adyar,False,51754.85,False
+PH-471,Vanya Mander,40,Male,Stroke recovery,Government,600119,Sholinganallur,True,42121.43,True
+PH-472,Anusha Ramachandran,82,Male,COPD,Corporate,600017,T Nagar,True,49533.71,True
+PH-473,Jackson Mander,67,Male,Post-op hip,Self-pay,600113,Adyar,True,6471.65,True
+PH-474,Ayushman Ratti,66,Male,Post-op knee replacement,Self-pay,600017,T Nagar,True,138367.03,True
+PH-475,Azaan Soman,82,Female,Stroke recovery,None,600116,Porur,True,90978.88,True
+PH-476,Bhavna Sundaram,68,Male,Heart failure,Corporate,600115,Sholinganallur,False,27282.62,True
+PH-477,Pooja Murty,59,Male,COPD,Self-pay,600034,Nungambakkam,True,19831.98,True
+PH-478,Finn Grover,73,Female,Diabetic neuropathy,Government,600040,Anna Nagar,False,26613.33,False
+PH-479,Falan Krishnamurthy,60,Male,Heart failure,Government,600102,Anna Nagar,True,180.03,True
+PH-480,Xalak Borde,63,Female,COPD,Government,600125,Porur,False,72318.52,True
+PH-481,Gautam Dube,78,Male,Post-op hip,Government,600125,Porur,True,71571.19,True
+PH-482,Gaurika Gulati,56,Female,COPD,Corporate,600042,Velachery,True,111546.85,True
+PH-483,Aahana Dugal,54,Male,Hypertension,Government,600102,Anna Nagar,True,15987.48,True
+PH-484,Omaja Chaudhuri,66,Female,Heart failure,Corporate,600125,Porur,True,102090.86,True
+PH-485,Utkarsh Bobal,41,Female,Lumbar back pain,Government,600042,Velachery,False,38066.65,True
+PH-486,Yutika Dyal,38,Male,COPD,Self-pay,600006,Nungambakkam,True,104896.72,True
+PH-487,Darika Bali,51,Male,Diabetic neuropathy,Corporate,600017,T Nagar,True,95381.49,True
+PH-488,Bimala Palla,35,Male,Oncology post-chemo,Government,600020,Adyar,True,12005.96,True
+PH-489,Nandini Nayar,69,Female,Heart failure,Government,600102,Anna Nagar,True,116041.27,False
+PH-490,Parth Prabhu,72,Female,COPD,Government,600018,T Nagar,True,89927.24,True
+PH-491,Krishna Korpal,71,Male,Diabetic neuropathy,Self-pay,600042,Velachery,True,41390.53,True
+PH-492,Yashasvi Tak,42,Male,Stroke recovery,Self-pay,600125,Porur,False,82438.9,True
+PH-493,Eesha Sandhu,68,Male,Asthma,None,600085,Mylapore,False,86236.01,True
+PH-494,Damini Butala,34,Female,Hypertension,Government,600034,Nungambakkam,False,120441.34,True
+PH-495,Wridesh Dixit,66,Female,COPD,Self-pay,600006,Nungambakkam,False,144185.81,False
+PH-496,Oviya Kari,60,Male,Oncology post-chemo,None,600115,Sholinganallur,True,95049.27,True
+PH-497,Anmol Srivastava,52,Male,Oncology post-chemo,Self-pay,600042,Velachery,True,13951.41,True
+PH-498,Niharika Bakshi,50,Female,COPD,Government,600004,Mylapore,False,40361.37,True
+PH-499,Faqid Sastry,45,Female,COPD,Self-pay,600042,Velachery,True,125241.07,True
+PH-500,Jacob Joshi,35,Female,Heart failure,Self-pay,600004,Mylapore,True,128563.4,True
+PH-501,Vidhi Nayar,66,Female,Asthma,Government,600101,Anna Nagar,True,114639.35,True
+PH-502,Yamini Dixit,33,Female,Asthma,Corporate,600006,Nungambakkam,False,4884.4,True
+PH-503,Diya Pant,59,Male,Lumbar back pain,None,600085,Mylapore,True,103381.58,True
+PH-504,Adya Tiwari,50,Female,Heart failure,Corporate,600102,Anna Nagar,False,28072.87,True
+PH-505,Sathvik Sekhon,51,Female,Diabetic neuropathy,Corporate,600034,Nungambakkam,True,31579.87,False
+PH-506,Wridesh Gopal,41,Male,Heart failure,None,600085,Mylapore,False,122128.6,True
+PH-507,Vedika Mani,42,Male,Diabetic neuropathy,Government,600034,Nungambakkam,True,1461.34,True
+PH-508,Yauvani Korpal,70,Female,Asthma,Corporate,600125,Porur,True,84320.77,True
+PH-509,Rushil Chauhan,43,Female,Asthma,Corporate,600101,Anna Nagar,False,14445.28,True
+PH-510,Yashawini Iyengar,81,Female,Hypertension,Government,600085,Mylapore,True,18185.62,True
+PH-511,Gayathri Boase,50,Female,Asthma,None,600042,Velachery,False,57160.65,True
+PH-512,Eta Palan,40,Female,Post-op hip,Self-pay,600006,Nungambakkam,False,85745.64,True
+PH-513,Om Chander,50,Female,Oncology post-chemo,Corporate,600020,Adyar,False,59318.3,True
+PH-514,Divya Murthy,58,Female,Diabetic neuropathy,Self-pay,600115,Sholinganallur,True,3465.16,True
+PH-515,Tristan Bajaj,35,Male,Diabetic neuropathy,None,600042,Velachery,True,14333.06,True
+PH-516,Tanvi Mittal,78,Male,Stroke recovery,Corporate,600119,Sholinganallur,True,23291.15,True
+PH-517,Wishi Varkey,58,Male,Diabetic neuropathy,Corporate,600125,Porur,True,25591.2,True
+PH-518,Wishi Wagle,85,Female,Asthma,Government,600102,Anna Nagar,False,81087.62,False
+PH-519,Girindra Devan,64,Male,Heart failure,Corporate,600006,Nungambakkam,False,94657.13,False
+PH-520,Pranav Tailor,44,Male,Asthma,None,600125,Porur,True,61830.57,True
+PH-521,Suhani Chanda,78,Male,Hypertension,Corporate,600018,T Nagar,True,80264.83,True
+PH-522,Megha Bumb,81,Female,Heart failure,Corporate,600115,Sholinganallur,True,1082.7,True
+PH-523,Garima Puri,55,Male,Diabetic neuropathy,Government,600004,Mylapore,False,96898.62,True
+PH-524,Advik Aggarwal,45,Female,Oncology post-chemo,Corporate,600116,Porur,False,79791.64,True
+PH-525,Tanay Yogi,38,Female,Stroke recovery,Corporate,600006,Nungambakkam,False,92659.41,True
+PH-526,Gaurangi Madan,33,Male,Diabetic neuropathy,Corporate,600006,Nungambakkam,False,42317.18,True
+PH-527,Neelima Sodhi,39,Male,Asthma,Self-pay,600018,T Nagar,True,63036.45,True
+PH-528,Theodore Gupta,51,Male,Diabetic neuropathy,Government,600115,Sholinganallur,True,116347.94,True
+PH-529,Yasti Goyal,46,Female,Post-op knee replacement,Corporate,600113,Adyar,True,115221.85,True
+PH-530,Rishi Sanghvi,77,Male,COPD,Self-pay,600042,Velachery,True,115649.4,True
+PH-531,Samuel Luthra,50,Male,Post-op knee replacement,Government,600042,Velachery,False,82436.99,False
+PH-532,Ira Lal,53,Male,COPD,Government,600113,Adyar,False,35394.88,True
+PH-533,Pratyush Sant,67,Male,Post-op hip,Corporate,600125,Porur,False,1339.48,True
+PH-534,Zashil Vala,68,Male,Hypertension,Self-pay,600102,Anna Nagar,False,37308.34,True
+PH-535,Diya Mandal,78,Male,Post-op knee replacement,Self-pay,600119,Sholinganallur,True,23087.77,True
+PH-536,Ansh Halder,65,Female,Asthma,Government,600020,Adyar,False,3202.92,True
+PH-537,Jyoti Bedi,32,Female,Asthma,Self-pay,600125,Porur,False,81410.11,True
+PH-538,Vasudha Mukhopadhyay,50,Female,Oncology post-chemo,Government,600119,Sholinganallur,False,89801.99,True
+PH-539,Qarin Sachdev,82,Female,Lumbar back pain,Government,600017,T Nagar,True,107.97,True
+PH-540,Keya Pandey,53,Male,Hypertension,None,600116,Porur,False,98743.41,True
+PH-541,Dipta Pandit,65,Male,Heart failure,Government,600116,Porur,True,61470.68,True
+PH-542,Triveni Bir,32,Male,Diabetic neuropathy,Corporate,600004,Mylapore,False,30311.85,True
+PH-543,Azaan Mitra,83,Female,Asthma,Corporate,600119,Sholinganallur,True,105197.1,True
+PH-544,Mohammed Pall,34,Male,COPD,Government,600034,Nungambakkam,False,139260.56,True
+PH-545,Ekaja Srinivas,65,Female,Hypertension,Self-pay,600113,Adyar,False,8745.0,True
+PH-546,Hamsini Loyal,34,Male,Lumbar back pain,Self-pay,600034,Nungambakkam,True,108775.79,True
+PH-547,Warda Chander,66,Male,Lumbar back pain,Corporate,600116,Porur,False,62277.69,True
+PH-548,Zaitra Chandra,57,Male,Diabetic neuropathy,Self-pay,600113,Adyar,False,82494.82,True
+PH-549,Dipta Dyal,52,Female,Lumbar back pain,Government,600004,Mylapore,False,48698.12,True
+PH-550,Radha Bala,76,Female,Heart failure,Self-pay,600085,Mylapore,True,81843.94,True
+PH-551,Ekani Deol,55,Male,Post-op knee replacement,Government,600125,Porur,False,89364.42,True
+PH-552,Garima Karpe,43,Female,Post-op knee replacement,Corporate,600018,T Nagar,False,141502.19,False
+PH-553,Balendra Viswanathan,39,Male,Oncology post-chemo,Corporate,600034,Nungambakkam,True,87323.36,True
+PH-554,Ethan Sethi,55,Male,Stroke recovery,Self-pay,600042,Velachery,False,118935.63,True
+PH-555,Om Rau,66,Male,Heart failure,Self-pay,600018,T Nagar,False,5605.74,True
+PH-556,Jason Mannan,51,Female,Post-op hip,Self-pay,600116,Porur,True,130174.66,False
+PH-557,Ati Bail,33,Female,Lumbar back pain,Self-pay,600042,Velachery,True,80989.46,True
+PH-558,Nandini Sandal,33,Female,Asthma,Government,600018,T Nagar,False,86288.23,True
+PH-559,Baghyawati Bahri,39,Male,Hypertension,Government,600020,Adyar,True,85716.09,True
+PH-560,Mahika Bawa,62,Female,Diabetic neuropathy,Government,600102,Anna Nagar,False,72138.38,True
+PH-561,Chandresh Chada,65,Male,COPD,Government,600042,Velachery,True,116515.78,True
+PH-562,Priya Modi,53,Female,COPD,Corporate,600004,Mylapore,True,89081.57,True
+PH-563,Ronith Salvi,82,Female,Heart failure,Corporate,600101,Anna Nagar,True,6731.63,True
+PH-564,Urishilla Kar,76,Male,Stroke recovery,Self-pay,600042,Velachery,False,36457.25,True
+PH-565,Indira Chatterjee,37,Female,Asthma,Corporate,600018,T Nagar,True,49781.51,True
+PH-566,Bhavya Narayan,65,Female,Heart failure,Government,600042,Velachery,False,21202.11,True
+PH-567,Dayita Narang,32,Female,Diabetic neuropathy,Government,600101,Anna Nagar,True,30104.41,True
+PH-568,Jyoti Amble,34,Female,Oncology post-chemo,Government,600034,Nungambakkam,False,136930.32,False
+PH-569,Arya Pall,71,Female,COPD,Corporate,600004,Mylapore,False,76281.05,True
+PH-570,Lajita Majumdar,35,Male,COPD,Government,600113,Adyar,True,68697.94,True
+PH-571,Ishanvi Bala,51,Female,Post-op hip,Corporate,600040,Anna Nagar,False,2755.83,True
+PH-572,Mahika Andra,62,Female,Post-op knee replacement,Self-pay,600085,Mylapore,False,131801.59,True
+PH-573,Tara Kaul,51,Female,Diabetic neuropathy,None,600102,Anna Nagar,True,57331.07,True
+PH-574,Chaitaly Padmanabhan,49,Female,Asthma,Corporate,600042,Velachery,True,31013.59,True
+PH-575,Upadhriti Chauhan,75,Male,Post-op hip,None,600017,T Nagar,False,146366.54,True
+PH-576,Jack Raja,76,Male,Diabetic neuropathy,Corporate,600017,T Nagar,True,131945.72,True
+PH-577,Inaya Patla,56,Female,Asthma,None,600101,Anna Nagar,False,123254.78,True
+PH-578,Ojasvi Zacharia,41,Male,Heart failure,Self-pay,600034,Nungambakkam,False,90840.68,True
+PH-579,Urvashi Puri,35,Female,Diabetic neuropathy,Corporate,600042,Velachery,True,90706.76,True
+PH-580,Jagrati Apte,38,Male,COPD,None,600004,Mylapore,True,61288.37,True
+PH-581,Hemani Buch,72,Male,COPD,None,600101,Anna Nagar,True,139065.48,True
+PH-582,Ladli Balan,45,Female,Post-op hip,Self-pay,600115,Sholinganallur,False,91189.49,True
+PH-583,Laban Raman,66,Male,Lumbar back pain,Government,600125,Porur,True,68535.06,False
+PH-584,Xiti Lanka,77,Male,Lumbar back pain,Government,600040,Anna Nagar,True,114773.98,True
+PH-585,Qadim Mallick,49,Female,Asthma,Corporate,600040,Anna Nagar,True,44162.96,True
+PH-586,Azad Ganguly,83,Female,Stroke recovery,Government,600102,Anna Nagar,False,16975.74,True
+PH-587,William Apte,41,Female,Heart failure,Government,600018,T Nagar,False,134369.24,True
+PH-588,Aarna Bedi,75,Male,Stroke recovery,Corporate,600119,Sholinganallur,True,105934.01,True
+PH-589,Widisha Agrawal,80,Male,Post-op hip,Government,600004,Mylapore,False,6585.91,True
+PH-590,Abeer Nigam,39,Male,Diabetic neuropathy,Government,600018,T Nagar,True,106807.12,True
+PH-591,Chaaya Sangha,58,Female,Diabetic neuropathy,Corporate,600125,Porur,True,19735.65,True
+PH-592,Siya Chandra,59,Female,Asthma,Self-pay,600042,Velachery,True,862.58,True
+PH-593,Matthew Acharya,59,Female,Asthma,Corporate,600119,Sholinganallur,True,90015.32,True
+PH-594,Watika Chand,82,Male,Post-op knee replacement,Self-pay,600042,Velachery,True,8259.59,True
+PH-595,Niharika Khalsa,66,Female,Hypertension,Corporate,600004,Mylapore,False,7354.7,True
+PH-596,Samaksh Loyal,72,Male,Asthma,Corporate,600116,Porur,False,54028.3,True
+PH-597,Hredhaan Madan,54,Male,Post-op hip,Self-pay,600040,Anna Nagar,False,9738.88,True
+PH-598,Indrajit Chowdhury,51,Female,Lumbar back pain,Corporate,600119,Sholinganallur,True,31357.65,True
+PH-599,Sanya Lata,63,Male,Asthma,Government,600040,Anna Nagar,False,90716.7,False
+PH-600,Bhanumati Dar,63,Female,Diabetic neuropathy,Self-pay,600006,Nungambakkam,False,74459.54,True
+PH-601,Omaja Doshi,44,Female,COPD,Self-pay,600115,Sholinganallur,True,3598.02,True
+PH-602,Zehaan Devan,56,Male,Hypertension,Self-pay,600020,Adyar,True,120906.53,False
+PH-603,Bhavika Acharya,46,Male,Oncology post-chemo,Self-pay,600042,Velachery,True,82499.04,True
+PH-604,Yashawini Uppal,76,Male,Diabetic neuropathy,Self-pay,600040,Anna Nagar,True,125073.8,True
+PH-605,Triveni Jayaraman,60,Male,Asthma,Self-pay,600115,Sholinganallur,False,80545.13,True
+PH-606,Meghana Rout,77,Male,Lumbar back pain,Self-pay,600085,Mylapore,True,108744.62,True
+PH-607,Laban Dugal,81,Female,Stroke recovery,Corporate,600004,Mylapore,False,42069.0,True
+PH-608,Kiaan Halder,83,Male,Heart failure,None,600101,Anna Nagar,False,28106.84,True
+PH-609,Yashoda Dhar,32,Female,Post-op hip,Self-pay,600113,Adyar,True,131557.31,True
+PH-610,Yashoda Sawhney,63,Female,Diabetic neuropathy,Self-pay,600085,Mylapore,True,117741.6,True
+PH-611,Neha Dhaliwal,60,Male,COPD,Government,600042,Velachery,True,72520.79,True
+PH-612,Chanchal Vasa,82,Male,COPD,Corporate,600006,Nungambakkam,False,68905.26,True
+PH-613,Owen Mistry,84,Male,Hypertension,Corporate,600020,Adyar,True,6920.97,True
+PH-614,Gautam Pillai,43,Female,COPD,Government,600034,Nungambakkam,True,41497.43,True
+PH-615,Bhavani Amble,40,Female,Stroke recovery,Self-pay,600085,Mylapore,True,93441.74,True
+PH-616,Vincent Bansal,47,Male,Oncology post-chemo,Government,600020,Adyar,False,25691.25,True
+PH-617,Pahal Pradhan,31,Female,Post-op knee replacement,Government,600006,Nungambakkam,True,8069.98,True
+PH-618,Bhavani Munshi,67,Female,Heart failure,Corporate,600125,Porur,True,49849.81,True
+PH-619,Rajeshri Kohli,59,Male,Stroke recovery,None,600042,Velachery,False,137953.36,True
+PH-620,Wyatt Hora,75,Female,Asthma,Government,600119,Sholinganallur,True,33569.17,True
+PH-621,Wakeeta Talwar,72,Female,Hypertension,Government,600006,Nungambakkam,True,4539.62,True
+PH-622,Jhalak Parsa,40,Female,Hypertension,Government,600119,Sholinganallur,False,19109.1,True
+PH-623,Raksha Parmar,50,Male,Oncology post-chemo,Self-pay,600113,Adyar,True,60122.47,True
+PH-624,Rachita Batra,60,Female,Stroke recovery,Self-pay,600116,Porur,True,122087.36,True
+PH-625,Girish Gill,74,Male,Diabetic neuropathy,Government,600125,Porur,False,11684.16,True
+PH-626,Dipta Rana,65,Male,Asthma,Government,600119,Sholinganallur,True,143382.52,True
+PH-627,Faris Tata,82,Female,Hypertension,Self-pay,600020,Adyar,True,99024.71,True
+PH-628,Chandani Radhakrishnan,78,Male,Diabetic neuropathy,Self-pay,600020,Adyar,False,67946.16,True
+PH-629,Gunbir Bhatt,43,Female,Oncology post-chemo,Self-pay,600006,Nungambakkam,False,136980.64,True
+PH-630,Harinakshi Patla,35,Male,Heart failure,Self-pay,600006,Nungambakkam,False,60629.61,False
+PH-631,Harsh Venkataraman,33,Male,Lumbar back pain,Corporate,600018,T Nagar,False,53886.69,False
+PH-632,Watika Sane,55,Female,Post-op hip,Corporate,600034,Nungambakkam,True,65278.51,True
+PH-633,Krisha Sant,54,Female,Post-op hip,Government,600042,Velachery,True,149618.41,True
+PH-634,Upma Raj,39,Female,Post-op hip,Corporate,600017,T Nagar,False,20366.36,True
+PH-635,Chandresh Amble,74,Female,Heart failure,None,600018,T Nagar,True,76412.24,True
+PH-636,Amara Varkey,68,Male,Heart failure,Government,600115,Sholinganallur,True,109637.01,True
+PH-637,Samaksh Bobal,32,Male,Heart failure,None,600006,Nungambakkam,True,55286.79,True
+PH-638,Forum Dhar,84,Female,Asthma,Corporate,600119,Sholinganallur,True,78503.52,True
+PH-639,Indali Kaur,72,Male,Lumbar back pain,Government,600020,Adyar,False,46874.96,True
+PH-640,Eiravati Chander,59,Female,Heart failure,Government,600101,Anna Nagar,False,63152.42,True
+PH-641,Vincent Ghose,68,Female,Heart failure,Corporate,600006,Nungambakkam,True,94395.01,True
+PH-642,Frado Shetty,77,Male,Oncology post-chemo,Self-pay,600017,T Nagar,True,19023.2,True
+PH-643,Fariq Ratta,47,Female,Post-op knee replacement,Corporate,600113,Adyar,False,90573.23,True
+PH-644,Pranit Hans,80,Male,Asthma,Government,600018,T Nagar,True,79108.33,True
+PH-645,Omya Hayre,68,Male,Asthma,None,600101,Anna Nagar,False,61942.18,False
+PH-646,Logan Garde,40,Male,Heart failure,Self-pay,600116,Porur,False,51761.36,True
+PH-647,Shivani Muni,60,Female,Asthma,Corporate,600034,Nungambakkam,False,112864.18,True
+PH-648,Aryan Thaker,46,Male,Lumbar back pain,Self-pay,600042,Velachery,False,1779.46,True
+PH-649,Tara Randhawa,73,Male,Stroke recovery,Self-pay,600115,Sholinganallur,False,95613.62,False
+PH-650,Damyanti Ben,36,Female,Heart failure,Corporate,600125,Porur,True,115972.65,True
+PH-651,Sachi Kunda,41,Female,Lumbar back pain,Government,600042,Velachery,True,1271.42,True
+PH-652,Ikshita Dara,73,Female,Hypertension,Government,600020,Adyar,True,42494.55,True
+PH-653,Ekansh Gaba,68,Male,Heart failure,Corporate,600042,Velachery,False,106211.27,True
+PH-654,Udarsh Roy,72,Male,Stroke recovery,None,600020,Adyar,False,38000.36,True
+PH-655,Jagrati Patla,47,Female,Hypertension,Self-pay,600119,Sholinganallur,True,117109.69,False
+PH-656,Arjun Amble,33,Female,Oncology post-chemo,Government,600034,Nungambakkam,True,10409.77,True
+PH-657,Damyanti Parmer,39,Female,COPD,Corporate,600042,Velachery,False,15937.46,True
+PH-658,Kala Shan,66,Female,Asthma,Corporate,600115,Sholinganallur,True,74655.21,True
+PH-659,Liam Rao,74,Female,Post-op hip,Self-pay,600040,Anna Nagar,False,77307.45,True
+PH-660,Dakshesh Kata,79,Male,Lumbar back pain,Government,600115,Sholinganallur,True,57663.58,True
+PH-661,Zehaan Bhagat,52,Female,Oncology post-chemo,Government,600119,Sholinganallur,True,94840.88,False
+PH-662,Samarth Butala,35,Female,Oncology post-chemo,Government,600113,Adyar,False,26492.75,False
+PH-663,Nathan Aurora,54,Male,Hypertension,Self-pay,600101,Anna Nagar,True,132782.12,True
+PH-664,Max Bhatti,76,Male,Asthma,Corporate,600119,Sholinganallur,True,118910.88,True
+PH-665,Udant Bhargava,58,Male,Post-op knee replacement,Government,600006,Nungambakkam,True,50657.79,True
+PH-666,Yashasvi Ben,72,Female,Lumbar back pain,Corporate,600101,Anna Nagar,True,86901.86,True
+PH-667,Laksh Basu,31,Female,Heart failure,Self-pay,600020,Adyar,True,105194.52,True
+PH-668,Anay Mangal,49,Male,Asthma,Corporate,600017,T Nagar,False,125302.82,True
+PH-669,Pavani Dhar,69,Male,Stroke recovery,Corporate,600020,Adyar,False,63931.72,True
+PH-670,Fariq Bains,64,Male,Hypertension,Corporate,600125,Porur,False,118965.25,True
+PH-671,Ishaan Talwar,47,Male,Post-op hip,Corporate,600102,Anna Nagar,True,55489.1,True
+PH-672,Kalpit Sampath,38,Male,Heart failure,Corporate,600018,T Nagar,True,23663.05,True
+PH-673,Nathan More,35,Female,Post-op hip,Corporate,600119,Sholinganallur,False,118836.11,True
+PH-674,Patrick Nanda,63,Female,Post-op hip,Corporate,600119,Sholinganallur,True,26182.34,True
+PH-675,Darsh Deep,35,Female,Hypertension,Corporate,600102,Anna Nagar,True,83656.56,True
+PH-676,Nitesh Palan,69,Female,Lumbar back pain,None,600042,Velachery,True,69632.4,False
+PH-677,Bishakha Sehgal,39,Female,Asthma,Corporate,600042,Velachery,True,100521.4,True
+PH-678,Harsh Dutt,57,Female,Hypertension,Self-pay,600040,Anna Nagar,False,133511.94,True
+PH-679,Samuel Contractor,64,Male,Diabetic neuropathy,Corporate,600119,Sholinganallur,False,72759.21,True
+PH-680,Upma Pandey,67,Female,Post-op hip,None,600020,Adyar,True,101527.88,True
+PH-681,Triveni Dubey,36,Male,Post-op hip,Self-pay,600004,Mylapore,False,56329.86,True
+PH-682,Diya Mammen,57,Male,COPD,Government,600042,Velachery,False,68248.63,True
+PH-683,Aashi Toor,70,Female,Oncology post-chemo,Corporate,600125,Porur,True,19081.76,True
+PH-684,Chakradhar Pathak,59,Female,Diabetic neuropathy,Corporate,600101,Anna Nagar,False,32978.03,True
+PH-685,Om Sane,69,Male,Heart failure,Self-pay,600034,Nungambakkam,False,128250.6,True
+PH-686,Chatresh Chauhan,43,Female,Asthma,None,600113,Adyar,True,109502.66,True
+PH-687,Sai Ramesh,67,Male,Heart failure,Corporate,600042,Velachery,False,62665.78,True
+PH-688,Abhiram Saran,62,Male,Post-op hip,None,600040,Anna Nagar,True,71890.4,True
+PH-689,Vedant Singh,78,Male,Post-op hip,Government,600113,Adyar,False,19906.8,True
+PH-690,Udant Dhaliwal,60,Female,Diabetic neuropathy,Self-pay,600034,Nungambakkam,False,128688.32,True
+PH-691,Vinaya Kakar,75,Female,Diabetic neuropathy,Government,600101,Anna Nagar,False,55563.07,True
+PH-692,Hema Das,74,Female,Lumbar back pain,None,600119,Sholinganallur,True,63885.34,True
+PH-693,Falan Hora,51,Male,Lumbar back pain,Self-pay,600034,Nungambakkam,False,101197.94,True
+PH-694,Prisha Prakash,32,Female,Hypertension,Government,600040,Anna Nagar,True,83818.57,True
+PH-695,Farhan Varma,64,Male,Asthma,Corporate,600020,Adyar,False,112841.57,True
+PH-696,Ishwar Khanna,62,Female,Oncology post-chemo,Corporate,600042,Velachery,True,55922.07,True
+PH-697,Aarini D’Alia,60,Female,Asthma,Government,600115,Sholinganallur,False,119985.58,True
+PH-698,Thomas Sangha,35,Female,Diabetic neuropathy,None,600020,Adyar,True,143494.04,True
+PH-699,Thomas Dubey,61,Male,COPD,Corporate,600020,Adyar,True,94091.43,True
+PH-700,Vasana Chaudhry,38,Female,Hypertension,None,600006,Nungambakkam,True,110656.39,True
+PH-701,Neha Atwal,81,Male,Lumbar back pain,Corporate,600101,Anna Nagar,False,61753.76,True
+PH-702,Hemani Behl,63,Female,Asthma,Government,600085,Mylapore,True,19793.14,True
+PH-703,Jacob Kulkarni,53,Female,Post-op knee replacement,Self-pay,600034,Nungambakkam,True,42657.31,True
+PH-704,Samarth Sathe,41,Male,Diabetic neuropathy,Self-pay,600017,T Nagar,True,6172.72,True
+PH-705,Abha Dey,43,Male,Hypertension,Government,600004,Mylapore,False,22191.63,True
+PH-706,Tarak Kibe,31,Female,Asthma,Government,600119,Sholinganallur,False,142168.36,True
+PH-707,Prisha Gade,62,Female,Oncology post-chemo,Corporate,600004,Mylapore,True,43474.08,True
+PH-708,Aradhana Sha,60,Male,Diabetic neuropathy,Corporate,600018,T Nagar,False,17531.41,True
+PH-709,Quincy Agate,52,Male,Hypertension,Self-pay,600101,Anna Nagar,True,96196.9,True
+PH-710,Frederick Vig,84,Female,Stroke recovery,Corporate,600042,Velachery,False,59163.54,True
+PH-711,Darsh Kunda,33,Female,Post-op hip,Self-pay,600115,Sholinganallur,True,128070.61,True
+PH-712,Ekaraj Sidhu,52,Female,Asthma,Government,600085,Mylapore,False,13139.79,True
+PH-713,Jagvi Bir,81,Female,Post-op hip,Self-pay,600115,Sholinganallur,True,88077.01,True
+PH-714,Diya Pant,85,Female,Stroke recovery,Corporate,600020,Adyar,False,88601.83,True
+PH-715,Luke Mangal,47,Female,Diabetic neuropathy,Corporate,600116,Porur,False,106537.05,True
+PH-716,Veda Manda,65,Female,Post-op knee replacement,Corporate,600017,T Nagar,False,45298.93,True
+PH-717,Rachit Boase,31,Male,Diabetic neuropathy,Government,600006,Nungambakkam,True,143403.99,True
+PH-718,Chakrika Chakrabarti,56,Male,Asthma,Self-pay,600119,Sholinganallur,False,96717.88,True
+PH-719,Irya Bajaj,34,Female,Heart failure,Self-pay,600040,Anna Nagar,True,65410.28,True
+PH-720,Leena Sarkar,53,Male,Oncology post-chemo,None,600006,Nungambakkam,True,8776.56,True
+PH-721,Mitesh Dada,40,Male,Oncology post-chemo,None,600085,Mylapore,True,95437.07,True
+PH-722,Radha Barad,34,Male,Diabetic neuropathy,Corporate,600004,Mylapore,False,89814.37,True
+PH-723,Jagdish Kamdar,73,Female,Oncology post-chemo,None,600018,T Nagar,False,103252.0,True
+PH-724,Azad Loke,63,Female,Hypertension,Self-pay,600113,Adyar,False,61799.18,True
+PH-725,Imaran Garde,83,Male,Lumbar back pain,Corporate,600017,T Nagar,False,124712.43,True
+PH-726,Dakshesh Gupta,82,Male,Post-op knee replacement,Government,600113,Adyar,True,46736.02,True
+PH-727,Indali Bal,68,Female,Diabetic neuropathy,Self-pay,600004,Mylapore,False,4313.93,True
+PH-728,Eshana Nagarajan,74,Male,Oncology post-chemo,Corporate,600020,Adyar,True,19532.74,True
+PH-729,Ranveer Pathak,34,Male,Asthma,Self-pay,600113,Adyar,False,6377.54,True
+PH-730,Netra Ghose,33,Female,Stroke recovery,Self-pay,600020,Adyar,False,6492.22,True
+PH-731,Abeer Maharaj,68,Male,Heart failure,Self-pay,600034,Nungambakkam,False,27717.27,True
+PH-732,Ekta Sethi,47,Female,Hypertension,Corporate,600004,Mylapore,True,75095.16,True
+PH-733,Jack Kumer,30,Male,COPD,Corporate,600042,Velachery,False,25766.02,True
+PH-734,Urmi Bhatnagar,62,Female,Hypertension,Corporate,600102,Anna Nagar,False,27768.87,True
+PH-735,Omisha Ahuja,57,Male,Lumbar back pain,Self-pay,600020,Adyar,True,16926.82,False
+PH-736,Manan Naik,61,Female,Oncology post-chemo,Government,600004,Mylapore,False,6091.28,True
+PH-737,Jagdish Kuruvilla,68,Female,Asthma,Corporate,600085,Mylapore,True,61092.33,True
+PH-738,Yug Pall,81,Female,Hypertension,None,600116,Porur,True,149808.5,True
+PH-739,Jonathan Pillay,73,Male,Stroke recovery,Government,600119,Sholinganallur,True,60093.64,True
+PH-740,Anamika Batta,51,Male,Heart failure,Corporate,600020,Adyar,False,60643.35,False
+PH-741,Kai Baria,75,Female,Post-op hip,Self-pay,600042,Velachery,True,100001.55,True
+PH-742,Thomas Naik,59,Male,Stroke recovery,Government,600125,Porur,True,74591.07,True
+PH-743,Pavani Varghese,34,Female,Post-op knee replacement,Corporate,600017,T Nagar,False,57394.95,True
+PH-744,Ishita Kadakia,78,Male,Lumbar back pain,Corporate,600004,Mylapore,False,118909.71,True
+PH-745,Mekhala Dalal,46,Female,Lumbar back pain,Self-pay,600042,Velachery,True,142887.07,True
+PH-746,Pushti Viswanathan,58,Female,Post-op hip,None,600101,Anna Nagar,True,5397.17,True
+PH-747,Henry Dass,57,Male,Oncology post-chemo,None,600018,T Nagar,False,73118.24,True
+PH-748,Daksha Chauhan,66,Female,Asthma,Self-pay,600113,Adyar,False,23446.64,True
+PH-749,Abdul Bhagat,54,Female,Oncology post-chemo,Corporate,600101,Anna Nagar,True,4222.05,True
+PH-750,Gagan Ghose,77,Male,Hypertension,Self-pay,600040,Anna Nagar,True,64222.23,True
+PH-751,Alexander D’Alia,45,Male,Oncology post-chemo,Government,600085,Mylapore,False,136558.35,True
+PH-752,Harita Kashyap,64,Female,Post-op knee replacement,Corporate,600113,Adyar,True,129505.28,True
+PH-753,Aarush Puri,31,Female,Post-op hip,Corporate,600125,Porur,False,48363.21,True
+PH-754,Mahika Sabharwal,51,Female,Lumbar back pain,Corporate,600113,Adyar,False,100108.13,True
+PH-755,Fariq Chakraborty,61,Male,Lumbar back pain,Government,600018,T Nagar,True,39773.26,True
+PH-756,Daksha Kapoor,35,Male,Heart failure,Self-pay,600006,Nungambakkam,True,10090.47,True
+PH-757,Azad Chaudhari,71,Female,Lumbar back pain,Corporate,600115,Sholinganallur,False,64936.57,True
+PH-758,Gagan Basak,62,Female,Lumbar back pain,Government,600004,Mylapore,True,2790.5,True
+PH-759,Pushti Koshy,77,Female,Oncology post-chemo,Corporate,600018,T Nagar,False,79907.9,False
+PH-760,Ekantika Ghosh,39,Male,Diabetic neuropathy,Government,600116,Porur,False,114829.51,True
+PH-761,Brijesh Chokshi,34,Male,Post-op hip,Corporate,600125,Porur,True,43056.69,True
+PH-762,Widisha Nagy,45,Male,Diabetic neuropathy,Self-pay,600018,T Nagar,True,36837.99,True
+PH-763,Vedant Palan,57,Male,COPD,Government,600006,Nungambakkam,True,20464.59,False
+PH-764,Chaman Sachdeva,84,Male,Asthma,Self-pay,600006,Nungambakkam,False,8299.09,True
+PH-765,Chakradev Misra,56,Female,Stroke recovery,Self-pay,600113,Adyar,True,125971.57,True
+PH-766,Matthew Behl,37,Female,Asthma,Corporate,600017,T Nagar,False,35711.53,True
+PH-767,Dalaja Mann,54,Male,Post-op hip,Corporate,600113,Adyar,True,16022.1,True
+PH-768,Vrishti Borah,67,Male,Asthma,Government,600042,Velachery,True,104942.66,True
+PH-769,Thomas Muni,45,Female,Diabetic neuropathy,Government,600113,Adyar,True,107350.68,True
+PH-770,Siya Bobal,32,Male,COPD,Self-pay,600034,Nungambakkam,True,57703.53,False
+PH-771,Sachi Sarraf,58,Female,Post-op knee replacement,Government,600004,Mylapore,False,58946.34,True
+PH-772,Manbir Ghose,45,Female,COPD,Corporate,600006,Nungambakkam,False,24034.08,True
+PH-773,Vidhi Raman,56,Male,Oncology post-chemo,None,600115,Sholinganallur,False,123479.67,True
+PH-774,Ethan Rattan,51,Female,Stroke recovery,Self-pay,600115,Sholinganallur,False,104772.33,False
+PH-775,Hredhaan Pandit,65,Female,Asthma,Government,600113,Adyar,False,114296.32,True
+PH-776,Champak Mutti,55,Male,Oncology post-chemo,Self-pay,600018,T Nagar,True,12334.81,True
+PH-777,Jai Nagy,83,Male,Heart failure,Government,600017,T Nagar,False,118896.34,False
+PH-778,Jatin Patla,46,Male,Heart failure,Government,600085,Mylapore,False,119929.3,True
+PH-779,Aarna Chanda,54,Male,Post-op knee replacement,Government,600042,Velachery,False,138466.85,True
+PH-780,Dominic Balan,74,Male,Post-op knee replacement,None,600042,Velachery,True,64335.51,True
+PH-781,Sarthak Cheema,66,Male,Post-op knee replacement,Corporate,600034,Nungambakkam,False,65273.81,True
+PH-782,Finn Pall,42,Female,Oncology post-chemo,Corporate,600115,Sholinganallur,False,57311.03,True
+PH-783,Sara Comar,48,Male,Post-op hip,Self-pay,600116,Porur,True,118869.53,False
+PH-784,Yashica Dhawan,58,Male,Hypertension,None,600101,Anna Nagar,False,97085.34,True
+PH-785,Reva Agate,74,Female,COPD,Government,600020,Adyar,False,106267.97,True
+PH-786,Urmi Sachdeva,51,Male,Asthma,Corporate,600034,Nungambakkam,False,149510.92,True
+PH-787,Rachana Deo,49,Female,Hypertension,Corporate,600040,Anna Nagar,True,133833.89,True
+PH-788,Om Rattan,61,Female,Asthma,Corporate,600102,Anna Nagar,True,47597.61,True
+PH-789,Ayushman Dugal,38,Female,Oncology post-chemo,Corporate,600116,Porur,False,138935.56,True
+PH-790,Pranav Narula,46,Female,Post-op hip,Self-pay,600006,Nungambakkam,False,47331.44,True
+PH-791,Unni Comar,70,Female,Post-op knee replacement,Government,600119,Sholinganallur,True,8185.08,False
+PH-792,Dalaja Nath,59,Female,Stroke recovery,Government,600017,T Nagar,False,139080.95,True
+PH-793,Kalpit Khare,61,Female,Asthma,Government,600101,Anna Nagar,True,107964.59,True
+PH-794,Ayushman Borra,48,Male,Diabetic neuropathy,Corporate,600017,T Nagar,False,123385.76,True
+PH-795,Manthan Gandhi,56,Male,COPD,Government,600042,Velachery,False,101536.28,True
+PH-796,Chakradhar Sane,37,Female,Hypertension,Corporate,600004,Mylapore,False,142682.98,False
+PH-797,Anya Sampath,75,Female,Asthma,Corporate,600004,Mylapore,False,40397.77,True
+PH-798,Nikita Sinha,58,Female,Heart failure,None,600101,Anna Nagar,True,129491.83,True
+PH-799,Ekani Talwar,65,Female,Stroke recovery,Self-pay,600006,Nungambakkam,True,26701.62,True
+PH-800,Ranbir Edwin,54,Female,Oncology post-chemo,Corporate,600116,Porur,False,143164.87,True
+PH-801,Urmi Sheth,77,Female,Heart failure,Corporate,600017,T Nagar,True,99828.04,True
+PH-802,Varsha Jain,60,Female,Heart failure,Government,600004,Mylapore,False,13533.35,True
+PH-803,Isaiah Gandhi,57,Male,Post-op knee replacement,Self-pay,600125,Porur,True,145990.77,True
+PH-804,Vrinda Banik,71,Male,Oncology post-chemo,None,600042,Velachery,True,11877.47,True
+PH-805,Naveen Mukhopadhyay,49,Male,Lumbar back pain,Corporate,600115,Sholinganallur,True,85280.35,True
+PH-806,Bakhshi Bedi,56,Male,Asthma,Government,600020,Adyar,False,85271.73,True
+PH-807,Reyansh Dhawan,62,Male,Stroke recovery,Corporate,600006,Nungambakkam,False,69431.84,True
+PH-808,Gabriel Char,75,Female,Hypertension,Corporate,600018,T Nagar,False,68249.72,True
+PH-809,Kalpit Narayanan,81,Male,COPD,Corporate,600115,Sholinganallur,True,112054.4,False
+PH-810,Vedika Madan,55,Male,Post-op knee replacement,Government,600034,Nungambakkam,True,71567.98,True
+PH-811,Kavya Nagi,69,Female,Post-op hip,Corporate,600125,Porur,False,13145.27,True
+PH-812,Yashoda Sinha,74,Male,Post-op knee replacement,Corporate,600017,T Nagar,True,97293.48,True
+PH-813,Omkaar Gour,64,Male,Stroke recovery,Self-pay,600042,Velachery,True,69513.83,True
+PH-814,Vihaan Sankaran,39,Female,Asthma,Corporate,600115,Sholinganallur,True,128969.47,True
+PH-815,Tamanna Talwar,55,Male,Hypertension,Corporate,600042,Velachery,True,94561.48,True
+PH-816,Pranit Bath,68,Female,Post-op knee replacement,Self-pay,600125,Porur,True,72915.14,True
+PH-817,Vincent Brar,57,Female,Lumbar back pain,Self-pay,600119,Sholinganallur,True,133931.58,True
+PH-818,Champak Wagle,71,Female,Asthma,Corporate,600125,Porur,False,3121.04,True
+PH-819,Yashasvi Sidhu,62,Male,Heart failure,Government,600034,Nungambakkam,False,50872.95,True
+PH-820,Dominic Buch,54,Female,Hypertension,None,600119,Sholinganallur,False,119963.26,True
+PH-821,Sai Shenoy,72,Female,Diabetic neuropathy,Corporate,600017,T Nagar,True,23447.11,True
+PH-822,Bachittar Manne,61,Female,COPD,Self-pay,600119,Sholinganallur,True,7057.4,False
+PH-823,Vinaya Shukla,40,Male,Lumbar back pain,None,600101,Anna Nagar,True,9549.84,True
+PH-824,Liam Krishnan,44,Female,Oncology post-chemo,Self-pay,600116,Porur,False,117732.87,True
+PH-825,Adweta Palan,74,Male,Post-op knee replacement,Corporate,600102,Anna Nagar,False,65674.01,True
+PH-826,Arjun Bhavsar,69,Male,Lumbar back pain,None,600119,Sholinganallur,True,15811.66,True
+PH-827,Gauri Char,48,Female,Lumbar back pain,None,600020,Adyar,True,130573.91,True
+PH-828,Pranav Borde,84,Male,Asthma,Corporate,600018,T Nagar,False,115382.89,True
+PH-829,Yatin Dugar,48,Male,Stroke recovery,Self-pay,600040,Anna Nagar,True,107279.96,True
+PH-830,Jack Rastogi,78,Female,COPD,Self-pay,600125,Porur,True,64323.43,True
+PH-831,Bhavna Aggarwal,73,Female,Post-op knee replacement,None,600125,Porur,True,115522.78,True
+PH-832,Yashodhara Mann,79,Male,Post-op hip,Corporate,600020,Adyar,True,113878.86,True
+PH-833,Amrita Sura,81,Female,Post-op hip,None,600017,T Nagar,True,102130.6,False
+PH-834,Amaira Savant,47,Male,Post-op hip,None,600006,Nungambakkam,True,30770.04,True
+PH-835,Ishanvi Dugar,55,Male,Oncology post-chemo,None,600115,Sholinganallur,True,80615.02,True
+PH-836,Chatura Kata,43,Male,Lumbar back pain,Government,600116,Porur,False,78200.38,True
+PH-837,Damyanti Wagle,67,Female,COPD,Corporate,600017,T Nagar,False,45591.31,True
+PH-838,Zinal Merchant,46,Female,Stroke recovery,Self-pay,600116,Porur,True,97644.36,True
+PH-839,Ria Warrior,59,Female,COPD,Corporate,600113,Adyar,False,148350.01,True
+PH-840,Nathan Chander,82,Male,Post-op hip,Corporate,600042,Velachery,True,37145.0,True
+PH-841,Yauvani Varty,36,Male,Post-op hip,Self-pay,600004,Mylapore,False,12292.07,True
+PH-842,Kritika Chahal,58,Male,Hypertension,None,600101,Anna Nagar,False,60413.06,True
+PH-843,Michael Acharya,58,Female,Post-op hip,Government,600125,Porur,False,21651.93,True
+PH-844,Ladli Chopra,75,Male,COPD,Self-pay,600018,T Nagar,True,4891.11,True
+PH-845,Wridesh Hayer,84,Female,Stroke recovery,None,600018,T Nagar,True,85764.71,True
+PH-846,Charles Yogi,53,Female,Oncology post-chemo,Corporate,600102,Anna Nagar,True,118680.56,True
+PH-847,Veer Varghese,48,Male,Diabetic neuropathy,Corporate,600018,T Nagar,False,73319.05,True
+PH-848,Azad Karnik,60,Female,Heart failure,Corporate,600113,Adyar,True,50673.49,True
+PH-849,Priya Chad,38,Male,Lumbar back pain,Self-pay,600125,Porur,False,114251.82,True
+PH-850,Gautam Sarin,81,Female,Post-op hip,None,600119,Sholinganallur,True,59309.57,True
+PH-851,Urishilla Bhagat,71,Male,Diabetic neuropathy,None,600102,Anna Nagar,False,85799.22,True
+PH-852,Ronith Madan,69,Male,Heart failure,Self-pay,600034,Nungambakkam,True,112583.79,True
+PH-853,Abhimanyu Mukherjee,31,Female,COPD,Self-pay,600040,Anna Nagar,True,105842.66,True
+PH-854,Reyansh Bobal,55,Male,Asthma,Self-pay,600119,Sholinganallur,False,3489.49,True
+PH-855,Faras Merchant,50,Female,Oncology post-chemo,Government,600116,Porur,True,146967.92,True
+PH-856,Dev Cheema,35,Male,Oncology post-chemo,Corporate,600018,T Nagar,False,101791.29,True
+PH-857,Nirja Sengupta,75,Male,Oncology post-chemo,None,600102,Anna Nagar,True,48006.22,True
+PH-858,Qasim Wason,37,Male,COPD,Corporate,600125,Porur,True,89550.69,False
+PH-859,Vaishnavi Toor,37,Female,Post-op knee replacement,Government,600042,Velachery,True,82968.16,True
+PH-860,Mitesh Loyal,31,Female,Lumbar back pain,Corporate,600113,Adyar,False,101264.61,True
+PH-861,Yashodhara Rattan,35,Male,Diabetic neuropathy,Corporate,600042,Velachery,True,147796.31,True
+PH-862,Gabriel Manda,32,Male,Asthma,None,600042,Velachery,False,93109.49,True
+PH-863,William Kale,47,Female,Post-op hip,Corporate,600017,T Nagar,False,126365.8,False
+PH-864,Pratyush Dara,66,Male,Oncology post-chemo,Corporate,600042,Velachery,True,104764.4,True
+PH-865,Falak Anne,62,Female,Hypertension,None,600018,T Nagar,False,146946.05,True
+PH-866,Kalpit Banerjee,51,Male,Asthma,Corporate,600115,Sholinganallur,False,49268.59,False
+PH-867,Nandini Arora,30,Male,Post-op hip,Self-pay,600017,T Nagar,False,104473.49,True
+PH-868,Garima Nagy,71,Male,Lumbar back pain,Government,600115,Sholinganallur,True,124812.58,True
+PH-869,Kavya Narayanan,82,Female,Post-op hip,Government,600119,Sholinganallur,True,115194.88,True
+PH-870,Shivani Krishnamurthy,58,Male,COPD,Government,600040,Anna Nagar,False,113763.15,False
+PH-871,Nidhi Bains,49,Male,COPD,Corporate,600004,Mylapore,False,145094.48,True
+PH-872,Shravya Loyal,68,Male,Post-op knee replacement,Government,600101,Anna Nagar,True,123168.52,True
+PH-873,Tejas Babu,61,Male,Lumbar back pain,None,600116,Porur,True,110822.22,True
+PH-874,Hemangini Khurana,38,Female,Heart failure,Government,600017,T Nagar,False,132150.46,True
+PH-875,Darika Ramanathan,74,Female,Lumbar back pain,Self-pay,600034,Nungambakkam,False,293.24,True
+PH-876,Jeevika Raju,84,Female,Oncology post-chemo,None,600116,Porur,True,77744.29,True
+PH-877,Balvan Vig,76,Male,Post-op knee replacement,Government,600115,Sholinganallur,True,63009.31,True
+PH-878,Jonathan Goda,35,Male,COPD,Corporate,600115,Sholinganallur,False,63573.04,True
+PH-879,Ishita Munshi,34,Male,Post-op knee replacement,Corporate,600020,Adyar,True,121208.86,True
+PH-880,Jagvi Natt,51,Male,Hypertension,Corporate,600085,Mylapore,True,35511.55,True
+PH-881,Aryan Gokhale,67,Male,Stroke recovery,Self-pay,600113,Adyar,False,137507.16,True
+PH-882,Isaac Tella,80,Male,Post-op knee replacement,None,600125,Porur,False,66287.76,True
+PH-883,Ijaya Setty,65,Male,Oncology post-chemo,Corporate,600006,Nungambakkam,False,60252.46,True
+PH-884,Maanas Keer,69,Male,Asthma,None,600116,Porur,True,119274.7,True
+PH-885,Yasti Patel,31,Female,Lumbar back pain,Self-pay,600113,Adyar,True,28872.2,True
+PH-886,Qarin Lall,80,Male,Heart failure,Government,600020,Adyar,True,76334.7,True
+PH-887,Ranveer Yogi,41,Male,Diabetic neuropathy,Government,600085,Mylapore,False,9073.68,True
+PH-888,Jason Acharya,52,Female,Heart failure,Government,600006,Nungambakkam,False,116324.35,True
+PH-889,Dalaja Oommen,53,Male,Lumbar back pain,Corporate,600018,T Nagar,False,101745.06,True
+PH-890,Osha Dayal,84,Male,Post-op hip,Government,600040,Anna Nagar,True,146476.62,True
+PH-891,Omaja Tripathi,74,Female,Heart failure,Corporate,600042,Velachery,False,127801.3,True
+PH-892,Nitesh Pandya,59,Male,Asthma,Government,600085,Mylapore,True,554.56,True
+PH-893,Mason Salvi,60,Female,Post-op hip,Government,600042,Velachery,True,27636.68,True
+PH-894,Bhanumati Bains,65,Male,Diabetic neuropathy,Corporate,600101,Anna Nagar,True,29160.52,True
+PH-895,Gautam Joshi,48,Male,COPD,None,600004,Mylapore,False,107825.5,True
+PH-896,Watika Badal,83,Female,Stroke recovery,Corporate,600004,Mylapore,True,101617.86,True
+PH-897,Yatan Dara,59,Male,Hypertension,Corporate,600116,Porur,False,99136.31,True
+PH-898,Anika Pai,38,Male,COPD,Corporate,600116,Porur,True,104153.08,True
+PH-899,Vamakshi Verma,32,Male,Lumbar back pain,None,600085,Mylapore,True,22285.04,True
+PH-900,Advaith Borah,38,Female,COPD,Self-pay,600042,Velachery,False,117699.78,True
+PH-901,Vaishnavi Sengupta,71,Female,Asthma,Government,600020,Adyar,True,26849.78,True
+PH-902,Urvashi Sandal,47,Female,Heart failure,Self-pay,600085,Mylapore,False,31079.94,True
+PH-903,Yash D’Alia,49,Female,Post-op hip,None,600042,Velachery,False,140324.84,True
+PH-904,Vasana Rau,35,Female,Asthma,Government,600085,Mylapore,True,34526.64,True
+PH-905,Madhavi Rajan,58,Female,Post-op hip,Government,600101,Anna Nagar,True,120675.67,True
+PH-906,Nirja Krishnan,44,Female,Stroke recovery,Government,600085,Mylapore,True,12362.78,True
+PH-907,Karan Chaudhry,34,Female,Post-op knee replacement,None,600113,Adyar,True,50063.68,True
+PH-908,Girish Deep,73,Female,COPD,Corporate,600085,Mylapore,False,149699.36,True
+PH-909,Alka Prakash,52,Female,Post-op hip,Self-pay,600034,Nungambakkam,False,113670.91,True
+PH-910,Falak Parsa,39,Female,COPD,Self-pay,600101,Anna Nagar,True,112370.56,False
+PH-911,Kai Dasgupta,78,Female,Asthma,Government,600119,Sholinganallur,True,12881.38,True
+PH-912,Maya Sibal,43,Female,Asthma,Self-pay,600042,Velachery,False,4515.61,True
+PH-913,Chandresh Buch,61,Female,Hypertension,Corporate,600017,T Nagar,True,63857.9,True
+PH-914,Neel Nori,80,Male,Diabetic neuropathy,Corporate,600125,Porur,True,142895.63,True
+PH-915,Upkaar Walia,55,Male,Lumbar back pain,None,600085,Mylapore,True,71216.65,True
+PH-916,Rachit Dass,40,Male,Lumbar back pain,Self-pay,600085,Mylapore,True,123971.22,True
+PH-917,Panini Manne,54,Female,COPD,Corporate,600119,Sholinganallur,True,98935.48,True
+PH-918,Aashi Atwal,40,Female,Post-op hip,Corporate,600113,Adyar,True,148439.27,True
+PH-919,Radha Ahluwalia,85,Male,Diabetic neuropathy,Government,600018,T Nagar,False,46463.58,True
+PH-920,Madhav Deol,67,Male,Lumbar back pain,Self-pay,600119,Sholinganallur,False,68843.47,False
+PH-921,Jyoti Sem,82,Female,Heart failure,None,600042,Velachery,False,78878.48,True
+PH-922,Avi Keer,35,Female,Asthma,Government,600115,Sholinganallur,True,126395.92,True
+PH-923,Jeevika Gala,41,Female,COPD,Self-pay,600006,Nungambakkam,True,92660.48,True
+PH-924,Pranav Kaur,74,Male,Post-op hip,Government,600125,Porur,False,6549.67,True
+PH-925,Luke Rajagopalan,72,Male,COPD,None,600018,T Nagar,False,61691.72,True
+PH-926,Omya Lad,79,Female,Post-op hip,Corporate,600113,Adyar,True,37914.99,True
+PH-927,Januja Parekh,73,Female,Post-op hip,Corporate,600101,Anna Nagar,True,59901.28,True
+PH-928,Vivaan De,75,Male,Hypertension,Corporate,600042,Velachery,False,69636.83,True
+PH-929,Gaurangi Sidhu,75,Female,Diabetic neuropathy,Corporate,600119,Sholinganallur,True,41871.28,True
+PH-930,Nandini Chawla,41,Female,Stroke recovery,Self-pay,600017,T Nagar,True,58627.43,True
+PH-931,Tanay Subramaniam,52,Male,COPD,Self-pay,600020,Adyar,False,133903.16,True
+PH-932,Harshil Mangal,81,Male,Post-op hip,Self-pay,600042,Velachery,False,66598.0,True
+PH-933,Triya Sama,45,Female,COPD,Self-pay,600040,Anna Nagar,True,2405.77,True
+PH-934,Ishwar Ramachandran,72,Male,COPD,Corporate,600040,Anna Nagar,False,14490.48,True
+PH-935,Rachita Iyer,82,Female,Hypertension,Corporate,600017,T Nagar,False,28432.13,True
+PH-936,Mahika Sagar,43,Male,Hypertension,None,600042,Velachery,True,2249.19,True
+PH-937,Hemani Uppal,34,Female,Heart failure,Government,600004,Mylapore,True,10099.69,True
+PH-938,Elijah Singh,36,Male,Oncology post-chemo,Corporate,600042,Velachery,False,89980.07,True
+PH-939,Anthony Muni,74,Female,Asthma,Corporate,600116,Porur,True,2647.32,True
+PH-940,Hredhaan Gera,62,Male,COPD,Government,600115,Sholinganallur,True,113841.15,True
+PH-941,Chatresh Singhal,45,Male,Post-op knee replacement,Corporate,600113,Adyar,True,74808.97,True
+PH-942,Neel Khosla,45,Female,Hypertension,Government,600042,Velachery,True,47630.8,True
+PH-943,Balhaar Kade,82,Female,Post-op knee replacement,Self-pay,600102,Anna Nagar,True,109930.97,True
+PH-944,Rohan Chauhan,72,Male,COPD,Corporate,600004,Mylapore,False,57222.89,True
+PH-945,Jhalak Pillai,85,Female,Stroke recovery,Government,600004,Mylapore,False,7816.03,True
+PH-946,Falguni Pandit,65,Male,COPD,Corporate,600017,T Nagar,True,63935.97,True
+PH-947,Fiyaz Trivedi,57,Male,Heart failure,Corporate,600115,Sholinganallur,True,42802.93,True
+PH-948,Unnati Wali,35,Female,Post-op hip,Corporate,600119,Sholinganallur,True,70607.02,True
+PH-949,Dominic Krishna,80,Female,Post-op knee replacement,Self-pay,600125,Porur,False,64109.59,True
+PH-950,Ranveer Goyal,76,Male,Oncology post-chemo,Government,600113,Adyar,True,45877.09,True
+PH-951,Wahab Kapoor,51,Male,Asthma,Government,600006,Nungambakkam,True,137419.79,True
+PH-952,Akshay Sandal,53,Female,Post-op hip,None,600040,Anna Nagar,False,141042.75,True
+PH-953,Dominic Mallick,67,Male,Post-op hip,Government,600085,Mylapore,False,148870.87,True
+PH-954,Unnati Desai,78,Female,Oncology post-chemo,None,600113,Adyar,False,112736.61,True
+PH-955,Chaaya Dube,33,Female,Post-op hip,Self-pay,600085,Mylapore,False,36352.93,True
+PH-956,Jai Lad,74,Male,Oncology post-chemo,Self-pay,600101,Anna Nagar,False,141639.78,True
+PH-957,Wakeeta Murty,72,Male,Post-op knee replacement,Corporate,600018,T Nagar,True,13845.87,True
+PH-958,Januja Yohannan,35,Male,Post-op hip,Self-pay,600125,Porur,True,64030.72,False
+PH-959,Christopher Dugar,78,Male,Stroke recovery,Government,600006,Nungambakkam,False,116503.67,True
+PH-960,Barkha Dua,77,Female,Oncology post-chemo,Corporate,600004,Mylapore,True,25259.8,True
+PH-961,Amol Rajagopalan,56,Female,Oncology post-chemo,Corporate,600119,Sholinganallur,False,25595.14,True
+PH-962,Hamsini Pandya,41,Male,Asthma,Self-pay,600004,Mylapore,False,31886.01,True
+PH-963,Kashvi Saha,42,Female,Post-op hip,Self-pay,600042,Velachery,True,136945.71,True
+PH-964,Unnati Nori,37,Female,Stroke recovery,Corporate,600020,Adyar,True,87846.96,True
+PH-965,Lavanya Badal,33,Female,Post-op knee replacement,Self-pay,600115,Sholinganallur,False,118381.08,True
+PH-966,Jeet Arora,54,Female,Asthma,Corporate,600040,Anna Nagar,True,50554.5,True
+PH-967,Jasmit Wadhwa,50,Male,Hypertension,Government,600125,Porur,False,56765.35,True
+PH-968,Aarna Puri,30,Female,Post-op hip,None,600101,Anna Nagar,False,133195.58,True
+PH-969,Girish Zacharia,47,Male,Hypertension,Self-pay,600017,T Nagar,True,102927.73,True
+PH-970,Kevin Chawla,70,Female,Post-op knee replacement,Self-pay,600115,Sholinganallur,False,131015.17,True
+PH-971,Pranav Dalal,77,Male,Hypertension,Corporate,600085,Mylapore,True,139722.52,True
+PH-972,Frederick Mutti,42,Male,Lumbar back pain,Self-pay,600119,Sholinganallur,False,117729.29,True
+PH-973,Amrita Tailor,83,Female,Diabetic neuropathy,Government,600040,Anna Nagar,False,143257.68,True
+PH-974,Damyanti Agate,72,Male,Stroke recovery,Corporate,600119,Sholinganallur,True,107364.77,True
+PH-975,Anamika Sahota,44,Female,Asthma,None,600018,T Nagar,False,100590.19,True
+PH-976,Hema Doshi,85,Male,Heart failure,Corporate,600018,T Nagar,False,90101.91,True
+PH-977,Vamakshi Joshi,76,Female,Lumbar back pain,None,600085,Mylapore,False,65544.34,True
+PH-978,Udant Mangal,37,Male,Hypertension,Corporate,600042,Velachery,False,140581.6,True
+PH-979,Chakradhar Bhat,54,Male,Oncology post-chemo,Corporate,600113,Adyar,True,80340.46,True
+PH-980,Suhani Andra,73,Male,Lumbar back pain,Corporate,600125,Porur,False,88616.4,True
+PH-981,Ekavir Bobal,50,Male,Oncology post-chemo,Corporate,600113,Adyar,False,74974.9,True
+PH-982,Sanya Bobal,72,Male,Heart failure,Self-pay,600119,Sholinganallur,True,75356.7,True
+PH-983,Finn Chandran,60,Male,Asthma,None,600113,Adyar,True,144974.36,True
+PH-984,Nicholas Dalal,84,Male,Post-op knee replacement,Corporate,600101,Anna Nagar,False,116405.81,True
+PH-985,Ria Mitra,84,Male,Post-op knee replacement,Corporate,600115,Sholinganallur,True,50611.52,True
+PH-986,Damini Vala,63,Female,Oncology post-chemo,Self-pay,600115,Sholinganallur,False,29263.83,True
+PH-987,Anya Brar,67,Male,Oncology post-chemo,Corporate,600116,Porur,True,24554.17,True
+PH-988,Ekalinga Devi,39,Male,COPD,Self-pay,600018,T Nagar,False,29348.26,True
+PH-989,Jasmit Merchant,73,Male,Post-op hip,Self-pay,600101,Anna Nagar,False,64066.66,True
+PH-990,Imaran Gole,41,Male,Stroke recovery,Corporate,600017,T Nagar,False,97514.67,False
+PH-991,Krishna Saini,32,Male,COPD,Self-pay,600116,Porur,True,45403.44,True
+PH-992,Rachit Mitter,72,Male,Asthma,Self-pay,600018,T Nagar,False,97546.64,False
+PH-993,Krishna Dey,35,Male,Asthma,Government,600006,Nungambakkam,False,136271.77,True
+PH-994,Brijesh Gera,60,Female,Stroke recovery,Government,600042,Velachery,False,27164.49,False
+PH-995,Ubika Mander,50,Male,Lumbar back pain,Corporate,600115,Sholinganallur,True,121930.19,True
+PH-996,Sara Bir,81,Female,Stroke recovery,Government,600101,Anna Nagar,True,87708.23,True
+PH-997,Chandani Sathe,41,Male,Post-op knee replacement,None,600020,Adyar,False,120076.95,True
+PH-998,Dhriti Dugar,40,Male,Lumbar back pain,Corporate,600020,Adyar,True,112960.31,True
+PH-999,Lopa Din,64,Male,Post-op hip,Government,600020,Adyar,False,98723.91,True
+PH-1000,Triya Minhas,80,Female,Lumbar back pain,Corporate,600042,Velachery,True,86560.72,False
+PH-1001,Baghyawati Yogi,74,Male,Post-op knee replacement,Self-pay,600085,Mylapore,True,28211.05,True
+PH-1002,Harinakshi Nagar,43,Female,Oncology post-chemo,None,600034,Nungambakkam,True,93346.91,True
+PH-1003,Charan Agrawal,40,Female,Asthma,Corporate,600113,Adyar,True,38126.91,True
+PH-1004,Brinda Patel,76,Female,COPD,Government,600116,Porur,False,84546.32,True
+PH-1005,Omkaar Chopra,80,Female,Post-op hip,Self-pay,600018,T Nagar,True,90541.09,True
+PH-1006,Chandani Divan,65,Female,Stroke recovery,Corporate,600113,Adyar,True,13346.12,True
+PH-1007,Aachal Rout,47,Male,Stroke recovery,Corporate,600085,Mylapore,True,145316.02,True
+PH-1008,Akshay Manda,63,Female,Heart failure,Self-pay,600116,Porur,False,73442.79,True
+PH-1009,Nilima Sengupta,33,Male,Hypertension,Government,600085,Mylapore,False,58434.5,True
+PH-1010,Hitesh Nagy,30,Male,Diabetic neuropathy,Government,600085,Mylapore,True,85134.12,True
+PH-1011,Sanaya Murty,53,Male,Heart failure,None,600034,Nungambakkam,True,68667.99,True
+PH-1012,Umang Srinivas,47,Female,Lumbar back pain,Self-pay,600115,Sholinganallur,False,132208.16,True
+PH-1013,Aditya Pathak,49,Female,Hypertension,Self-pay,600042,Velachery,False,95201.5,True
+PH-1014,Charita Wali,33,Male,Oncology post-chemo,None,600020,Adyar,False,73927.58,True
+PH-1015,Panini Majumdar,38,Female,Asthma,Self-pay,600101,Anna Nagar,True,149693.16,False
+PH-1016,Vinaya Bhargava,83,Male,Post-op hip,Corporate,600113,Adyar,False,112450.19,True
+PH-1017,William Mangat,73,Male,Diabetic neuropathy,Self-pay,600042,Velachery,True,125911.34,False
+PH-1018,Aryan Prabhakar,53,Male,Hypertension,Government,600004,Mylapore,False,37464.78,True
+PH-1019,Nisha Mallick,43,Male,Heart failure,Corporate,600113,Adyar,True,138458.45,True
+PH-1020,Matthew Saini,33,Female,Post-op knee replacement,None,600101,Anna Nagar,False,49282.77,True
+PH-1021,Fiyaz Chahal,41,Female,Hypertension,Corporate,600004,Mylapore,True,64620.57,True
+PH-1022,Ekantika Pillay,56,Male,Asthma,Government,600042,Velachery,True,115417.14,True
+PH-1023,Nandini Gandhi,53,Female,Diabetic neuropathy,Government,600034,Nungambakkam,True,40422.25,True
+PH-1024,Jagat Korpal,57,Male,Hypertension,Corporate,600115,Sholinganallur,False,106382.92,True
+PH-1025,Hemani Cheema,56,Female,Post-op knee replacement,Corporate,600020,Adyar,True,29848.79,True
+PH-1026,Xiti Dhawan,61,Male,Hypertension,Corporate,600115,Sholinganallur,False,117050.62,True
+PH-1027,Tanmayi Bansal,80,Male,Diabetic neuropathy,Corporate,600125,Porur,True,75000.14,False
+PH-1028,Hamsini Saran,68,Male,Post-op hip,Self-pay,600042,Velachery,True,42333.51,True
+PH-1029,Geetika Dara,62,Male,COPD,Corporate,600113,Adyar,True,17253.0,True
+PH-1030,Chanchal Kaur,60,Male,Lumbar back pain,Self-pay,600034,Nungambakkam,False,28300.35,True
+PH-1031,Lipika Wable,47,Male,Diabetic neuropathy,Corporate,600017,T Nagar,True,92470.1,True
+PH-1032,Eta Bumb,74,Male,COPD,Government,600020,Adyar,True,71879.29,True
+PH-1033,Warinder Sachar,47,Female,Post-op hip,Corporate,600116,Porur,True,134265.94,True
+PH-1034,Viraj Zachariah,50,Male,Oncology post-chemo,Corporate,600017,T Nagar,True,136272.3,True
+PH-1035,Ishwar Master,53,Female,Oncology post-chemo,Corporate,600113,Adyar,True,100342.13,False
+PH-1036,Yachana Saxena,77,Female,COPD,Government,600018,T Nagar,False,31505.0,True
+PH-1037,Irya Loke,77,Male,Post-op knee replacement,None,600116,Porur,False,136826.52,True
+PH-1038,Ubika Solanki,34,Female,Oncology post-chemo,Self-pay,600042,Velachery,False,148446.69,False
+PH-1039,Sanaya Mittal,65,Female,Lumbar back pain,Corporate,600042,Velachery,False,134236.95,True
+PH-1040,Lopa Baria,56,Male,Diabetic neuropathy,None,600119,Sholinganallur,False,104505.93,True
+PH-1041,George Mallick,80,Male,Post-op hip,Corporate,600018,T Nagar,True,79870.48,True
+PH-1042,Theodore Golla,65,Female,Post-op hip,Government,600020,Adyar,False,31038.69,True
+PH-1043,Logan Bhakta,30,Female,Lumbar back pain,Government,600040,Anna Nagar,False,78760.98,True
+PH-1044,Waida Krishnamurthy,37,Male,COPD,Corporate,600034,Nungambakkam,True,35732.52,True
+PH-1045,Rushil Grover,38,Female,Post-op knee replacement,Corporate,600102,Anna Nagar,False,37351.21,True
+PH-1046,Bhanumati Nayak,68,Female,Hypertension,Corporate,600042,Velachery,True,105819.26,True
+PH-1047,Shivani Cherian,50,Male,Post-op knee replacement,Government,600034,Nungambakkam,False,32891.94,True
+PH-1048,Max Agrawal,72,Male,Post-op hip,Corporate,600034,Nungambakkam,False,38601.78,True
+PH-1049,Zehaan Kohli,67,Female,Diabetic neuropathy,Corporate,600042,Velachery,True,109471.79,True
+PH-1050,Viraj Ranganathan,61,Male,Asthma,Corporate,600125,Porur,True,129352.83,True
+PH-1051,Praneel Sachar,48,Male,Oncology post-chemo,None,600042,Velachery,True,26660.14,True
+PH-1052,Advik Rege,45,Female,Post-op hip,Corporate,600116,Porur,True,79016.78,True
+PH-1053,Victor Halder,37,Male,Post-op knee replacement,Corporate,600102,Anna Nagar,True,115517.64,True
+PH-1054,Falguni Balakrishnan,80,Male,Stroke recovery,None,600034,Nungambakkam,True,122738.3,True
+PH-1055,Ganga Mandal,58,Male,Oncology post-chemo,Corporate,600020,Adyar,True,23177.0,True
+PH-1056,Zarna Pau,37,Male,Post-op knee replacement,Self-pay,600102,Anna Nagar,True,44510.77,True
+PH-1057,Charita Gandhi,44,Female,Post-op hip,Corporate,600116,Porur,True,98304.69,True
+PH-1058,Guneet Pandit,37,Female,Diabetic neuropathy,Self-pay,600042,Velachery,False,33678.37,True
+PH-1059,Noah Jani,53,Male,Post-op knee replacement,Corporate,600006,Nungambakkam,False,26710.17,True
+PH-1060,Amol Varma,72,Female,Heart failure,Self-pay,600004,Mylapore,False,52257.85,True
+PH-1061,Bakhshi Ramaswamy,46,Male,Post-op knee replacement,None,600113,Adyar,False,146707.41,True
+PH-1062,Tara Banerjee,80,Female,Stroke recovery,Corporate,600018,T Nagar,True,64117.97,True
+PH-1063,Devika Pradhan,41,Female,Hypertension,Corporate,600034,Nungambakkam,True,63574.81,False
+PH-1064,Viraj Batra,45,Female,Post-op hip,Corporate,600125,Porur,True,80812.09,False
+PH-1065,Adya Lal,56,Male,Stroke recovery,Government,600119,Sholinganallur,True,429.92,True
+PH-1066,Jack Raju,37,Male,Hypertension,Government,600101,Anna Nagar,True,127399.37,False
+PH-1067,Shivani Mitra,65,Female,COPD,Government,600018,T Nagar,True,33688.08,True
+PH-1068,Charita Dhingra,54,Male,Post-op hip,None,600017,T Nagar,True,105210.26,True
+PH-1069,Keya Purohit,31,Male,Hypertension,Self-pay,600113,Adyar,True,36756.87,True
+PH-1070,Tanmayi Nigam,78,Male,Asthma,Self-pay,600102,Anna Nagar,False,112216.07,True
+PH-1071,Avni Bhavsar,80,Male,Oncology post-chemo,Government,600006,Nungambakkam,True,9000.12,True
+PH-1072,Jhalak Nagy,30,Female,Post-op hip,Self-pay,600102,Anna Nagar,False,131396.48,True
+PH-1073,Faras Nayak,40,Female,Stroke recovery,Self-pay,600006,Nungambakkam,True,146688.94,True
+PH-1074,Ranbir Pau,55,Male,Lumbar back pain,Government,600017,T Nagar,False,11581.39,True
+PH-1075,Aarini Saxena,82,Female,Diabetic neuropathy,Corporate,600115,Sholinganallur,True,55721.72,True
+PH-1076,Kritika Pall,53,Female,Post-op knee replacement,Corporate,600116,Porur,True,24414.06,True
+PH-1077,Harrison Varty,49,Male,Lumbar back pain,Corporate,600020,Adyar,True,139380.29,True
+PH-1078,Aarini Amble,32,Female,Post-op knee replacement,Corporate,600042,Velachery,True,13981.64,True
+PH-1079,Wriddhish Bhatti,55,Male,Hypertension,None,600034,Nungambakkam,False,108853.22,True
+PH-1080,Qushi Uppal,62,Male,Lumbar back pain,Corporate,600017,T Nagar,False,22528.0,True
+PH-1081,Dev Raju,48,Male,Diabetic neuropathy,Government,600125,Porur,False,11812.93,True
+PH-1082,Bahadurjit Sahota,71,Male,Diabetic neuropathy,None,600020,Adyar,False,75242.99,True
+PH-1083,Maanav Mallick,53,Female,Post-op knee replacement,Self-pay,600085,Mylapore,False,116126.25,True
+PH-1084,Advika Suresh,34,Male,Heart failure,Corporate,600116,Porur,False,74628.42,True
+PH-1085,Anya Goel,85,Male,Asthma,Self-pay,600040,Anna Nagar,True,47057.81,True
+PH-1086,Turvi Raman,52,Male,Stroke recovery,Corporate,600034,Nungambakkam,True,115791.08,True
+PH-1087,Hredhaan Tella,58,Male,Stroke recovery,None,600006,Nungambakkam,False,73238.85,True
+PH-1088,Victor Sarkar,73,Male,Asthma,Government,600085,Mylapore,True,126725.35,True
+PH-1089,Finn Kala,58,Female,Post-op knee replacement,Corporate,600085,Mylapore,False,96580.02,True
+PH-1090,Gaurika Dutta,54,Male,Heart failure,Corporate,600042,Velachery,True,10946.8,True
+PH-1091,Thomas Gade,59,Female,Stroke recovery,Self-pay,600125,Porur,True,109766.72,True
+PH-1092,Pushti Sibal,50,Female,Heart failure,Corporate,600125,Porur,True,105343.63,True
+PH-1093,Lajita Ganesh,39,Female,Diabetic neuropathy,Corporate,600119,Sholinganallur,False,48027.99,True
+PH-1094,Daksh Sampath,81,Female,Post-op hip,Self-pay,600102,Anna Nagar,False,32013.12,True
+PH-1095,Jeet Behl,47,Female,Diabetic neuropathy,None,600042,Velachery,True,10388.86,True
+PH-1096,Yagnesh Jha,85,Female,Lumbar back pain,Corporate,600116,Porur,True,133961.01,True
+PH-1097,Zaitra Vaidya,51,Female,Diabetic neuropathy,Corporate,600017,T Nagar,True,141291.25,False
+PH-1098,Gaurav Ganesh,74,Female,Hypertension,Government,600115,Sholinganallur,False,85547.53,True
+PH-1099,Vasatika Bir,34,Male,Hypertension,Self-pay,600102,Anna Nagar,False,123525.57,True
+PH-1100,Vedhika Khare,39,Female,Hypertension,Corporate,600004,Mylapore,True,145496.42,True
+PH-1101,Darpan Gandhi,58,Male,Asthma,Government,600125,Porur,False,86756.55,True
+PH-1102,Rachit Sethi,74,Male,Heart failure,Self-pay,600040,Anna Nagar,True,52212.83,True
+PH-1103,Chanchal Yohannan,49,Female,Lumbar back pain,Government,600042,Velachery,False,18711.8,True
+PH-1104,Adya Shetty,83,Female,Lumbar back pain,Government,600115,Sholinganallur,False,50373.99,True
+PH-1105,Charita Kadakia,68,Male,Lumbar back pain,Government,600018,T Nagar,True,42754.19,True
+PH-1106,Nirja Raghavan,84,Male,Stroke recovery,Self-pay,600125,Porur,False,15571.81,False
+PH-1107,Dalbir Saha,77,Male,Asthma,None,600102,Anna Nagar,True,120880.6,True
+PH-1108,Wazir Lala,65,Female,Stroke recovery,Corporate,600006,Nungambakkam,True,70436.14,True
+PH-1109,Girindra Hayer,56,Female,Post-op knee replacement,None,600113,Adyar,False,117329.41,False
+PH-1110,Frado Rama,83,Female,COPD,None,600006,Nungambakkam,True,136358.86,True
+PH-1111,Veer Ganesh,83,Female,Hypertension,Corporate,600040,Anna Nagar,True,85828.12,True
+PH-1112,Yauvani Pillay,69,Female,Post-op knee replacement,Government,600116,Porur,False,86678.04,True
+PH-1113,Manthan Srinivas,50,Male,Post-op hip,None,600018,T Nagar,True,106503.73,True
+PH-1114,Jagat Kant,83,Female,Lumbar back pain,Self-pay,600017,T Nagar,True,48360.69,True
+PH-1115,Indrajit Ghosh,79,Male,Post-op knee replacement,Corporate,600020,Adyar,False,81550.87,True
+PH-1116,Lakshit Gola,59,Female,Diabetic neuropathy,Corporate,600113,Adyar,True,134686.39,True
+PH-1117,Jatin Deshpande,79,Female,Oncology post-chemo,Government,600034,Nungambakkam,False,41244.72,True
+PH-1118,Ekavir Chacko,36,Male,Asthma,Self-pay,600017,T Nagar,False,18402.65,True
+PH-1119,Lohit Bains,34,Female,Hypertension,Corporate,600018,T Nagar,False,31195.87,True
+PH-1120,Chakradev Sankaran,61,Male,COPD,Self-pay,600113,Adyar,False,56288.16,True
+PH-1121,Zaid Dutta,30,Male,Heart failure,Self-pay,600085,Mylapore,False,128221.34,True
+PH-1122,Bhavya Handa,69,Male,Diabetic neuropathy,None,600113,Adyar,True,38175.15,True
+PH-1123,Isaiah Murthy,63,Male,COPD,Self-pay,600020,Adyar,False,17218.27,True
+PH-1124,Yashasvi Samra,76,Male,Oncology post-chemo,Corporate,600042,Velachery,True,29885.63,True
+PH-1125,Noah Konda,59,Female,Post-op hip,Self-pay,600113,Adyar,True,59991.32,True
+PH-1126,Jonathan Wable,75,Female,Post-op hip,Corporate,600042,Velachery,True,118972.98,True
+PH-1127,Zinal Khurana,61,Female,Asthma,Self-pay,600034,Nungambakkam,True,112061.89,False
+PH-1128,Lipika Thakkar,66,Female,Hypertension,Self-pay,600004,Mylapore,False,122901.25,True
+PH-1129,Chandani Krishnamurthy,46,Female,Oncology post-chemo,None,600119,Sholinganallur,False,131587.81,False
+PH-1130,Arjun Agrawal,50,Female,Diabetic neuropathy,Corporate,600085,Mylapore,True,10896.05,True
+PH-1131,Manthan Ramaswamy,30,Female,Post-op knee replacement,Corporate,600085,Mylapore,False,32065.86,True
+PH-1132,Unnati Thakkar,68,Male,Lumbar back pain,Government,600004,Mylapore,True,84143.81,True
+PH-1133,Varenya Ramesh,82,Female,COPD,Self-pay,600113,Adyar,True,120408.78,True
+PH-1134,Tanmayi Lad,37,Female,Diabetic neuropathy,None,600119,Sholinganallur,False,88675.66,True
+PH-1135,Luke Swaminathan,84,Male,Asthma,Corporate,600042,Velachery,True,126246.43,True
+PH-1136,Bhavani Merchant,32,Female,Post-op knee replacement,None,600116,Porur,True,14267.97,False
+PH-1137,Anirudh Atwal,55,Male,Lumbar back pain,Corporate,600125,Porur,False,74072.79,True
+PH-1138,Chaitanya Buch,61,Male,Hypertension,Corporate,600101,Anna Nagar,False,15411.54,False
+PH-1139,Neel Shankar,50,Female,COPD,Self-pay,600042,Velachery,True,28673.95,True
+PH-1140,Vyanjana Anand,46,Male,Stroke recovery,None,600004,Mylapore,True,45643.51,True
+PH-1141,Inaya Vora,54,Female,Diabetic neuropathy,Self-pay,600006,Nungambakkam,False,87517.98,True
+PH-1142,Siya Dyal,67,Female,Asthma,Corporate,600020,Adyar,False,78264.56,True
+PH-1143,Chameli Rama,50,Female,COPD,Self-pay,600042,Velachery,True,114930.3,False
+PH-1144,Bina Nadkarni,72,Male,Stroke recovery,Government,600113,Adyar,True,74190.86,True
+PH-1145,Urvi Bala,54,Male,Asthma,Self-pay,600042,Velachery,True,31299.22,True
+PH-1146,Theodore Sachar,84,Male,Diabetic neuropathy,Self-pay,600085,Mylapore,True,54546.57,True
+PH-1147,Udarsh Pai,47,Female,Diabetic neuropathy,Self-pay,600119,Sholinganallur,False,142724.19,True
+PH-1148,David Dhingra,37,Male,Post-op knee replacement,Government,600020,Adyar,False,28054.46,True
+PH-1149,Kamala Nadkarni,46,Male,Lumbar back pain,Self-pay,600101,Anna Nagar,True,64721.05,True
+PH-1150,Watika Dhingra,33,Female,Oncology post-chemo,Government,600018,T Nagar,True,7370.16,True
+PH-1151,Aishani Jani,41,Female,Lumbar back pain,Corporate,600125,Porur,False,77792.77,True
+PH-1152,Nidra Khosla,44,Male,Post-op knee replacement,Self-pay,600020,Adyar,False,86284.58,False
+PH-1153,Shivansh Bala,69,Female,Post-op hip,Government,600042,Velachery,True,32983.24,True
+PH-1154,Daniel Vohra,52,Female,Heart failure,Corporate,600006,Nungambakkam,True,466.03,True
+PH-1155,Ganga Peri,74,Male,Diabetic neuropathy,Self-pay,600018,T Nagar,True,10418.2,True
+PH-1156,Balveer Issac,30,Female,Post-op hip,None,600018,T Nagar,True,26627.26,True
+PH-1157,Netra Balakrishnan,30,Female,Asthma,Corporate,600034,Nungambakkam,False,73246.1,True
+PH-1158,Bhavika Yogi,66,Female,COPD,Corporate,600042,Velachery,True,25095.71,True
+PH-1159,Wyatt Patla,51,Female,Asthma,Corporate,600017,T Nagar,False,148468.97,True
+PH-1160,Ekaja Dugar,82,Female,Oncology post-chemo,Corporate,600006,Nungambakkam,False,133705.86,True
+PH-1161,Krish Bhatt,70,Male,Diabetic neuropathy,Corporate,600119,Sholinganallur,False,128439.83,True
+PH-1162,Abha Ratta,77,Female,Hypertension,Government,600018,T Nagar,True,13391.1,True
+PH-1163,Tejas Kaul,73,Female,Lumbar back pain,None,600116,Porur,True,136549.1,True
+PH-1164,Udyati Rao,47,Female,COPD,Government,600085,Mylapore,True,78011.66,True
+PH-1165,Rohan Ghose,80,Female,Oncology post-chemo,Government,600004,Mylapore,True,1250.23,True
+PH-1166,Ekavir Prasad,48,Male,Oncology post-chemo,Self-pay,600018,T Nagar,True,9692.47,True
+PH-1167,Edhitha Krishnamurthy,82,Male,Post-op knee replacement,Government,600034,Nungambakkam,True,763.54,True
+PH-1168,Bhanumati Sharma,48,Male,Stroke recovery,Corporate,600004,Mylapore,False,21396.64,True
+PH-1169,Madhav Chandran,44,Male,Asthma,Government,600042,Velachery,False,37309.28,True
+PH-1170,Ijaya Thaman,46,Female,Heart failure,Government,600125,Porur,True,84586.14,False
+PH-1171,Kritika Swamy,38,Female,Lumbar back pain,Self-pay,600004,Mylapore,True,45749.41,True
+PH-1172,Ekapad Pall,83,Female,Stroke recovery,Government,600006,Nungambakkam,True,66285.2,True
+PH-1173,Ria Sampath,56,Female,Asthma,Government,600085,Mylapore,True,83836.37,True
+PH-1174,Avni Zachariah,49,Male,Heart failure,Self-pay,600116,Porur,True,19091.23,True
+PH-1175,Om Rastogi,55,Male,Asthma,Self-pay,600034,Nungambakkam,False,131236.63,True
+PH-1176,Omisha Shanker,71,Male,Hypertension,Corporate,600119,Sholinganallur,False,123291.02,True
+PH-1177,Nicholas Wali,67,Male,COPD,None,600115,Sholinganallur,True,84307.39,True
+PH-1178,Bishakha Solanki,84,Male,Oncology post-chemo,Corporate,600119,Sholinganallur,False,107871.31,True
+PH-1179,Abha Loke,34,Male,Diabetic neuropathy,Self-pay,600101,Anna Nagar,False,18155.16,True
+PH-1180,Jhalak Batra,83,Female,Post-op hip,Corporate,600020,Adyar,True,18271.71,True
+PH-1181,Tara Nazareth,83,Female,Heart failure,None,600125,Porur,False,128897.08,True
+PH-1182,Logan Krish,39,Male,Diabetic neuropathy,Corporate,600113,Adyar,True,104944.3,True
+PH-1183,Balendra Sagar,36,Female,Hypertension,Government,600042,Velachery,False,58678.38,True
+PH-1184,Tanish Natt,31,Female,Asthma,Government,600113,Adyar,True,58414.41,True
+PH-1185,Unni Gara,69,Female,Post-op knee replacement,Self-pay,600034,Nungambakkam,False,53209.03,True
+PH-1186,Champak Sen,30,Male,Hypertension,None,600018,T Nagar,True,129153.32,True
+PH-1187,Harini Golla,62,Male,Diabetic neuropathy,None,600042,Velachery,False,52780.05,True
+PH-1188,Aayush Kala,47,Female,Post-op hip,Self-pay,600085,Mylapore,True,125898.82,True
+PH-1189,Megha Kanda,41,Female,Diabetic neuropathy,None,600115,Sholinganallur,False,88327.81,True
+PH-1190,Gabriel Dutta,76,Male,COPD,Corporate,600085,Mylapore,True,15933.07,True
+PH-1191,Udarsh Sen,81,Male,Stroke recovery,Self-pay,600115,Sholinganallur,False,26099.69,False
+PH-1192,Lila Shere,46,Male,Post-op knee replacement,None,600125,Porur,False,10932.25,True
+PH-1193,Ridhi Sagar,74,Female,Post-op hip,None,600004,Mylapore,True,95609.37,True
+PH-1194,Megha Choudhry,48,Male,COPD,Corporate,600042,Velachery,False,65109.45,True
+PH-1195,Reyansh Sachdeva,72,Male,COPD,Government,600042,Velachery,True,21084.39,True
+PH-1196,Anay Apte,85,Male,Hypertension,Self-pay,600101,Anna Nagar,True,109496.57,True
+PH-1197,Falan Venkataraman,60,Female,Hypertension,Self-pay,600119,Sholinganallur,False,83804.6,True
+PH-1198,Wridesh Dave,85,Male,Heart failure,Government,600017,T Nagar,True,117358.1,True
+PH-1199,Raghav Rajagopalan,68,Female,Post-op knee replacement,Corporate,600034,Nungambakkam,True,141092.63,True
+PH-1200,Vedika Dani,85,Male,Oncology post-chemo,Self-pay,600006,Nungambakkam,True,86303.38,True
+PH-1201,Gaurang Tella,37,Female,Oncology post-chemo,Self-pay,600006,Nungambakkam,False,4841.21,True
+PH-1202,Lohit Krishna,33,Male,COPD,Corporate,600125,Porur,True,110080.9,True
+PH-1203,Janya Kaur,66,Male,Hypertension,Government,600040,Anna Nagar,False,142486.17,True
+PH-1204,Abeer Roy,32,Male,Post-op knee replacement,None,600113,Adyar,True,33786.76,True
+PH-1205,Wridesh Ramesh,44,Male,Post-op knee replacement,Government,600085,Mylapore,True,117273.38,True
+PH-1206,Girik Sha,65,Female,Post-op knee replacement,Self-pay,600042,Velachery,True,56584.17,True
+PH-1207,Dayita Iyengar,37,Female,Stroke recovery,Self-pay,600018,T Nagar,False,147380.18,True
+PH-1208,Dakshesh Dugal,33,Male,COPD,Corporate,600085,Mylapore,True,1507.45,True
+PH-1209,Nandini Jain,76,Male,Post-op knee replacement,None,600116,Porur,True,19007.38,True
+PH-1210,Chasmum Modi,71,Male,Oncology post-chemo,Corporate,600018,T Nagar,True,59672.8,True
+PH-1211,Chameli Nair,43,Female,Hypertension,Corporate,600020,Adyar,False,128814.02,False
+PH-1212,Mugdha Dada,48,Male,Lumbar back pain,None,600115,Sholinganallur,False,47828.84,True
+PH-1213,Hemal Oommen,69,Female,Oncology post-chemo,Corporate,600020,Adyar,True,136807.38,True
+PH-1214,Bhavani Deshpande,53,Male,Post-op knee replacement,Self-pay,600042,Velachery,False,104751.29,True
+PH-1215,Gautam Kamdar,47,Female,Heart failure,Corporate,600119,Sholinganallur,True,124076.83,True
+PH-1216,Quincy Murthy,61,Male,Post-op hip,Corporate,600020,Adyar,True,6662.33,True
+PH-1217,Vyanjana Minhas,33,Female,Post-op knee replacement,Corporate,600042,Velachery,True,52170.68,True
+PH-1218,Kavya Chaudhry,83,Female,Heart failure,Self-pay,600102,Anna Nagar,True,4101.77,True
+PH-1219,Jalsa Bakshi,78,Male,Stroke recovery,Self-pay,600125,Porur,False,142871.04,False
+PH-1220,Vivaan Bhandari,79,Female,Diabetic neuropathy,Government,600006,Nungambakkam,False,70099.87,True
+PH-1221,Samesh Gara,73,Female,Stroke recovery,None,600042,Velachery,False,115700.88,True
+PH-1222,Barkha Bhatia,47,Female,Oncology post-chemo,Government,600006,Nungambakkam,False,117363.94,True
+PH-1223,Oeshi Mand,83,Female,Diabetic neuropathy,Corporate,600040,Anna Nagar,True,2590.0,True
+PH-1224,Fiyaz Chaudhari,70,Male,Post-op hip,Corporate,600101,Anna Nagar,True,140825.14,True
+PH-1225,Yoshita Wason,46,Female,Oncology post-chemo,None,600006,Nungambakkam,False,19083.37,True
+PH-1226,Riya Kothari,44,Male,Post-op knee replacement,None,600017,T Nagar,True,76007.88,True
+PH-1227,Jason Bhatnagar,33,Female,Oncology post-chemo,Corporate,600115,Sholinganallur,True,126739.64,True
+PH-1228,Utkarsh Kamdar,34,Female,Stroke recovery,Self-pay,600004,Mylapore,True,35546.81,True
+PH-1229,Chaaya Reddy,34,Female,Oncology post-chemo,Self-pay,600085,Mylapore,True,48981.08,True
+PH-1230,Rohan Balakrishnan,53,Female,Oncology post-chemo,None,600085,Mylapore,False,24046.92,True
+PH-1231,Gautami Deo,31,Male,Heart failure,None,600101,Anna Nagar,True,46965.86,False
+PH-1232,Ladli Barad,72,Male,Post-op hip,Government,600004,Mylapore,False,97381.81,True
+PH-1233,Peter Gade,70,Female,Lumbar back pain,Government,600020,Adyar,False,127139.26,False
+PH-1234,Jasmit Badal,58,Female,Oncology post-chemo,Government,600102,Anna Nagar,True,86286.56,True
+PH-1235,Ria Golla,53,Male,Asthma,Corporate,600042,Velachery,True,145859.53,True
+PH-1236,Chaitaly Bhatnagar,53,Male,Hypertension,Self-pay,600042,Velachery,False,11466.57,True
+PH-1237,Vasatika Setty,56,Male,Heart failure,Self-pay,600085,Mylapore,False,148011.75,True
+PH-1238,Simon Karnik,68,Female,Oncology post-chemo,Self-pay,600042,Velachery,True,17694.6,True
+PH-1239,Jyoti Cheema,61,Male,Diabetic neuropathy,Government,600125,Porur,False,2326.84,True
+PH-1240,William Issac,60,Male,Diabetic neuropathy,Corporate,600113,Adyar,False,125078.78,True
+PH-1241,Bhavini Narain,62,Female,Post-op hip,Corporate,600102,Anna Nagar,True,60347.63,True
+PH-1242,Udyati Ahuja,51,Male,Post-op knee replacement,Corporate,600042,Velachery,True,138108.56,True
+PH-1243,Pratyush Bassi,57,Female,Asthma,Self-pay,600115,Sholinganallur,False,110016.47,True
+PH-1244,Harish Dass,53,Female,Post-op hip,None,600020,Adyar,True,26508.34,True
+PH-1245,Reyansh Vig,33,Female,Oncology post-chemo,Corporate,600034,Nungambakkam,True,47786.75,True
+PH-1246,Pavani Gopal,76,Male,Post-op hip,Corporate,600017,T Nagar,True,86270.67,False
+PH-1247,Imaran Varma,48,Female,Asthma,Corporate,600004,Mylapore,True,132802.37,True
+PH-1248,Vrishti Chakraborty,44,Female,Diabetic neuropathy,None,600006,Nungambakkam,True,82824.52,True
+PH-1249,Omaja Sengupta,64,Male,Post-op knee replacement,Government,600017,T Nagar,True,123359.73,True
+PH-1250,Ishwar Walla,57,Female,Lumbar back pain,Corporate,600004,Mylapore,True,68077.41,False
+PH-1251,Farhan Sankar,46,Male,Diabetic neuropathy,Government,600020,Adyar,False,109745.06,True
+PH-1252,Kashvi Mangal,44,Male,Hypertension,Self-pay,600113,Adyar,True,50300.57,True
+PH-1253,Nitesh Sood,32,Female,Stroke recovery,Self-pay,600119,Sholinganallur,False,119129.61,True
+PH-1254,Raghav De,70,Male,Post-op knee replacement,Self-pay,600004,Mylapore,True,87951.51,True
+PH-1255,Anmol Manne,82,Male,Asthma,Corporate,600042,Velachery,True,29785.95,True
+PH-1256,Bimala Brar,65,Male,Diabetic neuropathy,Corporate,600020,Adyar,True,103197.25,True
+PH-1257,Sudiksha Pall,72,Male,Oncology post-chemo,Self-pay,600116,Porur,False,131255.86,True
+PH-1258,Unnati Kar,52,Female,Oncology post-chemo,Self-pay,600115,Sholinganallur,True,16855.11,True
+PH-1259,Chasmum Deo,72,Female,Stroke recovery,None,600006,Nungambakkam,True,143447.33,True
+PH-1260,Kritika Chopra,79,Female,Asthma,Self-pay,600113,Adyar,False,103083.29,True
+PH-1261,Zayan Parmar,84,Female,Post-op knee replacement,Corporate,600101,Anna Nagar,False,48478.8,True
+PH-1262,Pallavi Munshi,55,Female,Post-op knee replacement,Government,600085,Mylapore,True,109228.03,True
+PH-1263,Harshil Maharaj,66,Male,Lumbar back pain,Corporate,600004,Mylapore,True,93792.98,True
+PH-1264,Kritika Mammen,76,Male,Post-op hip,Self-pay,600004,Mylapore,True,105709.58,True
+PH-1265,Vincent Basu,53,Male,Diabetic neuropathy,Self-pay,600004,Mylapore,False,59328.94,True
+PH-1266,Indrajit Goyal,51,Female,COPD,Self-pay,600042,Velachery,False,37305.56,False
+PH-1267,Gaurangi Chaudhary,63,Male,Lumbar back pain,Self-pay,600040,Anna Nagar,True,72734.99,True
+PH-1268,Ethan Hans,79,Male,Post-op knee replacement,Corporate,600018,T Nagar,True,18546.42,True
+PH-1269,Niharika Patla,47,Male,Stroke recovery,Corporate,600125,Porur,True,108316.93,True
+PH-1270,Watika Vora,68,Male,Stroke recovery,Corporate,600116,Porur,False,118893.0,True
+PH-1271,Yahvi Sankar,77,Male,Oncology post-chemo,Self-pay,600042,Velachery,True,30400.0,True
+PH-1272,Aarush Jha,44,Female,Lumbar back pain,Government,600006,Nungambakkam,True,42663.45,True
+PH-1273,Xalak Ram,55,Female,Lumbar back pain,Corporate,600042,Velachery,False,67840.55,True
+PH-1274,Diya Sahni,60,Male,Oncology post-chemo,Self-pay,600101,Anna Nagar,True,121452.12,True
+PH-1275,Yauvani Issac,61,Male,Stroke recovery,Government,600020,Adyar,True,92473.27,True
+PH-1276,Barkha Sagar,56,Female,Hypertension,Corporate,600119,Sholinganallur,False,5476.46,True
+PH-1277,Urvi Choudhury,65,Female,Lumbar back pain,Corporate,600116,Porur,True,143921.29,True
+PH-1278,Ayaan Savant,65,Male,Stroke recovery,Government,600042,Velachery,True,11625.67,True
+PH-1279,Yash Devi,40,Male,Asthma,Corporate,600017,T Nagar,False,17049.69,True
+PH-1280,Yagnesh Bhargava,61,Male,Lumbar back pain,Corporate,600125,Porur,True,1388.78,True
+PH-1281,Fariq Das,73,Female,Lumbar back pain,None,600113,Adyar,True,133431.76,True
+PH-1282,Wishi Shah,81,Female,Lumbar back pain,Corporate,600017,T Nagar,False,70816.51,True
+PH-1283,Saumya Ben,84,Male,Diabetic neuropathy,None,600042,Velachery,True,124411.2,True
+PH-1284,Suhani Puri,34,Male,Oncology post-chemo,Government,600101,Anna Nagar,False,29890.15,True
+PH-1285,Nimrat Kata,59,Male,Stroke recovery,Corporate,600113,Adyar,True,83873.41,True
+PH-1286,Tanay Dube,47,Female,Post-op hip,Self-pay,600042,Velachery,False,45862.55,False
+PH-1287,Onveer Edwin,42,Male,Heart failure,Government,600125,Porur,True,109598.71,True
+PH-1288,Finn Radhakrishnan,81,Female,Hypertension,Corporate,600034,Nungambakkam,False,128010.03,True
+PH-1289,Nilima Gandhi,44,Male,Stroke recovery,Corporate,600006,Nungambakkam,False,92238.55,True
+PH-1290,Gaurav Kamdar,34,Male,Diabetic neuropathy,Government,600017,T Nagar,True,65953.35,True
+PH-1291,Ekaja Balakrishnan,45,Female,Post-op hip,Corporate,600115,Sholinganallur,False,105936.69,True
+PH-1292,Harinakshi Sur,35,Male,Diabetic neuropathy,Self-pay,600085,Mylapore,False,125040.74,True
+PH-1293,Charita Tara,80,Female,Stroke recovery,Government,600018,T Nagar,False,65312.01,True
+PH-1294,Jonathan Sengupta,59,Female,Post-op hip,Corporate,600004,Mylapore,True,83969.1,True
+PH-1295,Yatin Mitter,30,Male,Asthma,Government,600042,Velachery,True,29233.29,False
+PH-1296,Jagvi Yohannan,46,Male,Heart failure,Corporate,600006,Nungambakkam,True,97082.72,True
+PH-1297,Upma Arora,46,Female,Post-op knee replacement,Corporate,600115,Sholinganallur,False,123498.86,True
+PH-1298,Vansha Warrior,85,Male,Post-op knee replacement,Government,600115,Sholinganallur,True,91938.07,True
+PH-1299,Shivani Golla,56,Male,Post-op knee replacement,None,600017,T Nagar,True,106588.63,True
+PH-1300,Mugdha Kata,84,Male,Heart failure,None,600004,Mylapore,False,49899.75,True
+PH-1301,Janani Mander,53,Male,Post-op hip,None,600004,Mylapore,True,100158.37,True
+PH-1302,Balendra Goswami,39,Female,Stroke recovery,Corporate,600040,Anna Nagar,True,6676.26,True
+PH-1303,Tamanna Doctor,83,Male,Oncology post-chemo,Corporate,600042,Velachery,True,52602.72,True
+PH-1304,Pahal Nagy,66,Female,Stroke recovery,Government,600085,Mylapore,True,13584.26,True
+PH-1305,Shaurya Mani,31,Male,Post-op knee replacement,Corporate,600020,Adyar,True,56179.43,True
+PH-1306,Alexander Arora,85,Male,Diabetic neuropathy,Corporate,600020,Adyar,True,56896.57,True
+PH-1307,Lohit Saxena,56,Male,COPD,Corporate,600034,Nungambakkam,True,29883.7,True
+PH-1308,Zinal Baria,61,Female,Heart failure,Self-pay,600006,Nungambakkam,True,115855.58,True
+PH-1309,Megha Yohannan,54,Male,Lumbar back pain,Corporate,600119,Sholinganallur,False,149063.35,True
+PH-1310,Benjamin Tata,48,Male,Hypertension,Self-pay,600125,Porur,False,75564.79,True
+PH-1311,Nitesh Johal,43,Female,Oncology post-chemo,Government,600034,Nungambakkam,True,17294.73,True
+PH-1312,Ridhi Swamy,53,Female,Heart failure,Corporate,600018,T Nagar,False,48355.81,True
+PH-1313,Girik Viswanathan,56,Female,Hypertension,None,600113,Adyar,True,135446.98,True
+PH-1314,Aachal Kapur,41,Male,Asthma,Corporate,600018,T Nagar,False,68466.85,True
+PH-1315,Deepa Nagi,76,Female,Heart failure,Government,600125,Porur,True,101783.38,True
+PH-1316,Yatin Uppal,78,Male,Post-op hip,None,600034,Nungambakkam,True,40404.15,True
+PH-1317,Chasmum Jain,49,Male,Heart failure,Corporate,600116,Porur,False,19483.62,True
+PH-1318,Azaan Gade,79,Male,Hypertension,None,600004,Mylapore,True,24801.31,True
+PH-1319,Aarav Dayal,49,Female,Stroke recovery,Corporate,600102,Anna Nagar,True,128664.33,True
+PH-1320,Ojasvi Ramakrishnan,65,Female,Post-op knee replacement,Self-pay,600116,Porur,True,51706.78,True
+PH-1321,Vansha Lalla,72,Female,Asthma,Self-pay,600115,Sholinganallur,False,114458.43,False
+PH-1322,Wyatt Naik,38,Female,Hypertension,Corporate,600113,Adyar,False,122968.66,True
+PH-1323,Pranav Lad,72,Male,COPD,Government,600125,Porur,False,26724.0,True
+PH-1324,Nakul Sur,30,Female,Stroke recovery,Government,600042,Velachery,False,20711.99,True
+PH-1325,Lakshit Suri,51,Female,Diabetic neuropathy,Corporate,600042,Velachery,True,42744.62,True
+PH-1326,Frado Upadhyay,56,Male,Diabetic neuropathy,Corporate,600125,Porur,True,77602.29,False
+PH-1327,Thomas Bassi,76,Male,Post-op hip,Self-pay,600113,Adyar,False,1833.67,True
+PH-1328,Jalsa Saha,59,Male,Asthma,Government,600004,Mylapore,False,100529.24,True
+PH-1329,Nathan Bassi,70,Male,Heart failure,Corporate,600116,Porur,False,136231.63,True
+PH-1330,Sai Golla,53,Male,Diabetic neuropathy,Self-pay,600085,Mylapore,False,79756.74,True
+PH-1331,Orinder Krishna,75,Female,COPD,Corporate,600116,Porur,True,92178.02,True
+PH-1332,Ikbal Narang,37,Female,Asthma,Corporate,600115,Sholinganallur,True,133374.89,True
+PH-1333,Chandran Parmer,79,Male,Lumbar back pain,Government,600085,Mylapore,True,43985.95,True
+PH-1334,Neelima Trivedi,32,Male,Hypertension,Government,600116,Porur,False,79690.28,True
+PH-1335,Benjamin De,38,Male,Asthma,Corporate,600116,Porur,True,41204.44,True
+PH-1336,Widisha Barad,76,Female,Post-op knee replacement,None,600119,Sholinganallur,True,55919.3,False
+PH-1337,Dipta Barman,35,Female,Oncology post-chemo,Government,600017,T Nagar,True,3357.52,False
+PH-1338,Charan Vasa,37,Male,Heart failure,Self-pay,600034,Nungambakkam,True,45480.21,True
+PH-1339,Aachal Desai,78,Female,Oncology post-chemo,Government,600042,Velachery,False,116746.35,True
+PH-1340,Pahal Krishna,73,Female,Oncology post-chemo,Self-pay,600034,Nungambakkam,True,31070.45,False
+PH-1341,Chandani Dhawan,80,Female,Stroke recovery,Corporate,600116,Porur,True,2710.94,True
+PH-1342,Rachit Dugal,75,Female,Heart failure,Corporate,600004,Mylapore,True,89284.61,True
+PH-1343,Daksh Dhingra,51,Female,Hypertension,None,600125,Porur,False,22766.79,True
+PH-1344,Aahana Sethi,54,Female,Post-op hip,Government,600119,Sholinganallur,True,127843.75,True
+PH-1345,Aadhya Chakrabarti,43,Female,Oncology post-chemo,Government,600113,Adyar,True,47300.71,True
+PH-1346,Warinder Sridhar,69,Female,Heart failure,Corporate,600119,Sholinganallur,True,149373.88,True
+PH-1347,Shivansh Kaur,45,Female,Lumbar back pain,Government,600101,Anna Nagar,True,91068.26,True
+PH-1348,Garima Bhat,37,Female,Diabetic neuropathy,Government,600020,Adyar,False,115031.2,True
+PH-1349,Gaurang Madan,68,Female,Hypertension,Government,600125,Porur,False,94541.35,True
+PH-1350,Owen Mitter,78,Female,Oncology post-chemo,Corporate,600085,Mylapore,False,67418.39,True
+PH-1351,Madhav Patla,51,Female,Diabetic neuropathy,Corporate,600018,T Nagar,False,14748.46,True
+PH-1352,Jairaj Dugar,69,Male,Diabetic neuropathy,Government,600125,Porur,False,75504.19,True
+PH-1353,Gagan Hayer,45,Male,Heart failure,None,600113,Adyar,False,102654.46,True
+PH-1354,Vincent Anand,71,Female,Lumbar back pain,Self-pay,600004,Mylapore,True,28954.74,True
+PH-1355,Aadi Acharya,41,Female,COPD,Government,600018,T Nagar,True,43947.29,True
+PH-1356,Nimrat Bali,73,Female,COPD,Government,600040,Anna Nagar,False,145920.79,True
+PH-1357,Januja Reddy,45,Female,Stroke recovery,None,600113,Adyar,True,4848.39,False
+PH-1358,Nitesh Ahluwalia,56,Female,Lumbar back pain,None,600125,Porur,True,116489.48,True
+PH-1359,Zayan Issac,48,Female,Post-op knee replacement,Government,600101,Anna Nagar,True,107493.69,True
+PH-1360,Avni Baral,84,Female,Heart failure,Self-pay,600115,Sholinganallur,False,16767.56,True
+PH-1361,Janaki Sethi,45,Female,COPD,Government,600018,T Nagar,True,49503.85,True
+PH-1362,Nirja Swamy,45,Female,Hypertension,None,600113,Adyar,True,66700.81,True
+PH-1363,Chaman Memon,78,Male,Diabetic neuropathy,Government,600115,Sholinganallur,True,3891.07,True
+PH-1364,Kashish Bassi,75,Male,Heart failure,Self-pay,600085,Mylapore,False,71292.73,True
+PH-1365,Maya Puri,38,Male,Heart failure,Corporate,600115,Sholinganallur,True,57634.0,True
+PH-1366,Dhruv Shan,39,Male,Oncology post-chemo,None,600042,Velachery,True,76288.73,True
+PH-1367,Urvi Gupta,52,Male,Heart failure,Self-pay,600125,Porur,False,47144.44,True
+PH-1368,Sai Sachdeva,40,Female,Diabetic neuropathy,None,600085,Mylapore,True,56980.86,True
+PH-1369,Quincy Sinha,39,Female,Heart failure,Corporate,600113,Adyar,False,118391.14,True
+PH-1370,Vanya Sule,70,Male,Lumbar back pain,Government,600042,Velachery,False,111206.68,True
+PH-1371,Chaitaly Menon,51,Male,Oncology post-chemo,Government,600004,Mylapore,False,80213.08,True
+PH-1372,Anita Muni,45,Female,Diabetic neuropathy,Government,600020,Adyar,False,97621.08,True
+PH-1373,Warjas Datta,32,Female,Lumbar back pain,Self-pay,600042,Velachery,True,111466.57,True
+PH-1374,Gaurangi Bhavsar,44,Male,Heart failure,Government,600020,Adyar,False,71592.35,True
+PH-1375,Dipta Deep,42,Female,Stroke recovery,Corporate,600020,Adyar,True,71405.37,True
+PH-1376,Tamanna Sandal,30,Female,Stroke recovery,Government,600020,Adyar,False,66396.27,True
+PH-1377,Anusha Mittal,56,Female,Asthma,None,600042,Velachery,False,49295.91,True
+PH-1378,Atharv Toor,85,Male,Hypertension,None,600115,Sholinganallur,True,84189.65,True
+PH-1379,Zaid Bhavsar,41,Female,Post-op knee replacement,Corporate,600006,Nungambakkam,True,146153.16,True
+PH-1380,Onkar Butala,57,Female,Stroke recovery,Corporate,600115,Sholinganallur,False,66479.75,True
+PH-1381,Samarth Suresh,43,Female,Lumbar back pain,Self-pay,600017,T Nagar,True,114963.08,True
+PH-1382,Jeet Joshi,43,Male,Hypertension,Self-pay,600119,Sholinganallur,True,114959.61,False
+PH-1383,Avni Chand,63,Female,Heart failure,Self-pay,600017,T Nagar,False,116963.24,True
+PH-1384,Ikbal Goda,84,Female,Hypertension,None,600034,Nungambakkam,True,50058.32,True
+PH-1385,Warjas Narayanan,55,Female,Post-op knee replacement,Government,600085,Mylapore,False,60612.17,True
+PH-1386,Aarush Borah,59,Female,Post-op knee replacement,Self-pay,600125,Porur,False,30331.96,True
+PH-1387,Bhavya Thakkar,57,Female,Hypertension,Self-pay,600006,Nungambakkam,False,110852.54,True
+PH-1388,Ijaya Goda,45,Male,Hypertension,None,600042,Velachery,False,141224.12,True
+PH-1389,Anya Wagle,75,Female,COPD,Self-pay,600119,Sholinganallur,True,91005.73,True
+PH-1390,Karan Baria,47,Female,Asthma,Corporate,600116,Porur,False,16654.62,True
+PH-1391,Manan Bansal,56,Male,Diabetic neuropathy,Corporate,600017,T Nagar,False,86113.22,True
+PH-1392,Garima Thakkar,78,Female,Lumbar back pain,Corporate,600113,Adyar,True,43712.91,True
+PH-1393,Faraj Sahota,80,Female,Hypertension,Self-pay,600040,Anna Nagar,False,66876.06,True
+PH-1394,Raghav Swamy,53,Female,COPD,Corporate,600042,Velachery,False,105609.05,True
+PH-1395,Sachi Sridhar,57,Female,Asthma,Corporate,600034,Nungambakkam,False,124751.17,True
+PH-1396,Harinakshi Kannan,32,Female,Lumbar back pain,Government,600102,Anna Nagar,True,86222.32,True
+PH-1397,Upadhriti Sinha,79,Male,Lumbar back pain,Government,600020,Adyar,True,77025.05,False
+PH-1398,Omisha Hans,78,Male,Post-op hip,Self-pay,600113,Adyar,False,69857.27,False
+PH-1399,Gautami Krishnamurthy,51,Female,Lumbar back pain,Corporate,600018,T Nagar,False,110918.79,True
+PH-1400,Riya Loyal,69,Female,Post-op knee replacement,Government,600116,Porur,True,48357.65,True
+PH-1401,Samesh Babu,79,Female,Lumbar back pain,None,600018,T Nagar,True,99810.28,True
+PH-1402,Ekapad Sant,49,Male,Stroke recovery,Corporate,600004,Mylapore,True,90288.22,True
+PH-1403,Aadhya Sachdev,50,Female,COPD,Government,600040,Anna Nagar,False,30255.21,False
+PH-1404,Hemangini Murthy,43,Female,Post-op knee replacement,None,600018,T Nagar,True,134831.94,True
+PH-1405,Ekapad Reddy,58,Male,Post-op hip,Self-pay,600119,Sholinganallur,True,65782.03,True
+PH-1406,Nisha Samra,37,Male,Diabetic neuropathy,Self-pay,600042,Velachery,True,86745.53,True
+PH-1407,Priya Arya,61,Female,Hypertension,Self-pay,600020,Adyar,True,31549.12,True
+PH-1408,Sudiksha Buch,59,Male,Post-op knee replacement,Government,600113,Adyar,True,63002.09,True
+PH-1409,Jackson Agrawal,34,Female,Oncology post-chemo,Government,600113,Adyar,True,105182.09,True
+PH-1410,Nirja Patil,76,Female,Post-op knee replacement,Corporate,600125,Porur,True,37349.72,False
+PH-1411,Barkha Baria,60,Male,Post-op knee replacement,Government,600040,Anna Nagar,False,31473.84,True
+PH-1412,Ayush Kale,56,Male,Diabetic neuropathy,Self-pay,600006,Nungambakkam,False,144795.03,True
+PH-1413,Gaurangi Sandal,40,Male,Asthma,None,600018,T Nagar,True,60548.14,True
+PH-1414,Janani Mittal,31,Female,Post-op knee replacement,Self-pay,600085,Mylapore,False,5133.42,True
+PH-1415,Yoshita Divan,68,Male,Diabetic neuropathy,Corporate,600018,T Nagar,True,52299.96,True
+PH-1416,Radha Kothari,60,Female,Post-op hip,Government,600042,Velachery,False,80509.08,True
+PH-1417,Edhitha Acharya,46,Male,Hypertension,Corporate,600017,T Nagar,False,54837.41,True
+PH-1418,Saanvi Vaidya,66,Male,Diabetic neuropathy,Government,600113,Adyar,True,19471.14,True
+PH-1419,Eta Sridhar,75,Female,Oncology post-chemo,Self-pay,600017,T Nagar,False,15784.23,True
+PH-1420,Anthony Dutta,51,Female,Heart failure,Corporate,600042,Velachery,True,86575.07,True
+PH-1421,Abhiram Modi,39,Male,Post-op hip,Corporate,600034,Nungambakkam,False,119129.23,True
+PH-1422,Henry Bhatti,80,Male,Diabetic neuropathy,Corporate,600017,T Nagar,True,1756.88,True
+PH-1423,Guneet Natarajan,85,Female,Asthma,None,600115,Sholinganallur,False,67979.04,True
+PH-1424,Jackson Bhardwaj,79,Female,Hypertension,Corporate,600006,Nungambakkam,False,27947.91,True
+PH-1425,Manan Banerjee,36,Female,Lumbar back pain,Self-pay,600085,Mylapore,True,117293.14,True
+PH-1426,Pratyush Zacharia,44,Female,Stroke recovery,None,600116,Porur,True,106904.3,True
+PH-1427,Ekanta Ram,35,Male,Post-op hip,Corporate,600018,T Nagar,False,132843.64,True
+PH-1428,Frado Wable,31,Male,Hypertension,Self-pay,600042,Velachery,True,116990.65,True
+PH-1429,Madhav Sarraf,63,Male,Hypertension,Government,600102,Anna Nagar,True,102059.54,True
+PH-1430,Gagan Nath,57,Male,Oncology post-chemo,Government,600042,Velachery,True,145371.96,False
+PH-1431,Vedhika Pai,56,Female,Asthma,Government,600125,Porur,True,108232.15,True
+PH-1432,Maanas Ram,72,Female,COPD,Corporate,600034,Nungambakkam,False,91967.59,True
+PH-1433,Wridesh Khalsa,60,Male,COPD,Self-pay,600020,Adyar,True,23916.45,True
+PH-1434,Meghana Dugar,52,Male,COPD,Government,600125,Porur,False,41432.68,True
+PH-1435,Radhika Rai,73,Male,COPD,Self-pay,600116,Porur,True,100835.71,True
+PH-1436,Azad Kala,63,Male,Heart failure,Self-pay,600004,Mylapore,True,99063.22,True
+PH-1437,Balendra Narain,39,Male,Hypertension,Government,600034,Nungambakkam,False,142423.19,True
+PH-1438,Jeet Wable,70,Female,Post-op hip,Self-pay,600101,Anna Nagar,False,131436.35,True
+PH-1439,Ojas Nair,76,Female,COPD,Corporate,600115,Sholinganallur,False,99736.59,True
+PH-1440,Aarna Mallick,79,Female,Oncology post-chemo,Corporate,600125,Porur,False,96039.81,True
+PH-1441,Omya Ratti,52,Male,Post-op knee replacement,Self-pay,600085,Mylapore,True,120898.72,True
+PH-1442,Ekaja Sani,47,Male,Asthma,Corporate,600042,Velachery,False,125611.8,True
+PH-1443,Falak Bahri,83,Male,Heart failure,Corporate,600125,Porur,True,145009.44,True
+PH-1444,Ayushman Soni,68,Female,Post-op hip,Government,600042,Velachery,False,5979.74,True
+PH-1445,Fitan Sibal,55,Female,Post-op knee replacement,Government,600115,Sholinganallur,True,27110.65,True
+PH-1446,Indrajit Mody,31,Female,Oncology post-chemo,Corporate,600004,Mylapore,True,102451.75,True
+PH-1447,Harshil Ahuja,50,Female,Oncology post-chemo,Corporate,600004,Mylapore,False,24088.82,True
+PH-1448,Wridesh Dora,41,Female,Stroke recovery,Self-pay,600085,Mylapore,True,92460.41,True
+PH-1449,Baljiwan Ravi,76,Male,Post-op hip,Self-pay,600042,Velachery,True,74578.9,True
+PH-1450,Priya Prabhu,61,Female,Hypertension,Corporate,600018,T Nagar,False,134367.03,True
+PH-1451,Luke Mukherjee,67,Female,Lumbar back pain,Corporate,600017,T Nagar,False,84072.79,True
+PH-1452,Chaaya Bawa,35,Male,Heart failure,Self-pay,600018,T Nagar,False,99478.53,True
+PH-1453,Rachita Sankar,55,Male,Post-op hip,Self-pay,600034,Nungambakkam,True,143411.24,True
+PH-1454,Divya Deep,82,Male,COPD,Corporate,600034,Nungambakkam,True,100128.2,True
+PH-1455,Krish Nazareth,44,Male,COPD,Government,600034,Nungambakkam,True,121728.8,True
+PH-1456,Aarush Parsa,84,Female,Asthma,Corporate,600017,T Nagar,True,82683.92,False
+PH-1457,Ekalinga Shan,55,Female,Oncology post-chemo,Corporate,600042,Velachery,False,147287.43,True
+PH-1458,Pavani Ranganathan,45,Female,Lumbar back pain,Government,600006,Nungambakkam,True,143713.66,False
+PH-1459,Michael Varma,45,Male,Stroke recovery,None,600018,T Nagar,False,117632.79,False
+PH-1460,Brinda Deep,44,Female,Lumbar back pain,Corporate,600115,Sholinganallur,False,33594.57,True
+PH-1461,Yatan Kari,67,Female,Stroke recovery,Government,600034,Nungambakkam,False,25701.18,True
+PH-1462,Watika Ben,75,Male,Stroke recovery,None,600119,Sholinganallur,False,9811.91,True
+PH-1463,Akshay Mahal,75,Female,Post-op hip,None,600006,Nungambakkam,False,141412.22,True
+PH-1464,Vansha Mallick,74,Female,Hypertension,Self-pay,600116,Porur,True,119762.45,True
+PH-1465,Aryan Balan,67,Female,Post-op knee replacement,Self-pay,600116,Porur,False,7945.64,False
+PH-1466,Yoshita Morar,34,Female,Diabetic neuropathy,Self-pay,600004,Mylapore,False,37319.93,True
+PH-1467,Waida Gopal,76,Male,Hypertension,Corporate,600017,T Nagar,True,141922.07,False
+PH-1468,Triveni Keer,84,Female,Diabetic neuropathy,Government,600125,Porur,True,53273.54,True
+PH-1469,Chanakya Sengupta,55,Male,COPD,Government,600125,Porur,True,97083.79,True
+PH-1470,Libni Bhat,46,Male,Heart failure,Government,600113,Adyar,True,83569.26,True
+PH-1471,Janya Anand,63,Male,Post-op knee replacement,Corporate,600004,Mylapore,True,45939.58,False
+PH-1472,Ayaan Bora,69,Female,Diabetic neuropathy,None,600004,Mylapore,True,146366.16,True
+PH-1473,Lucky Mandal,58,Male,Lumbar back pain,Government,600020,Adyar,True,122849.32,True
+PH-1474,Ranbir Bhat,80,Male,Oncology post-chemo,Corporate,600102,Anna Nagar,False,16166.24,True
+PH-1475,Anthony Aggarwal,68,Male,Heart failure,None,600017,T Nagar,False,140672.74,True
+PH-1476,Neelima Raja,34,Female,COPD,None,600125,Porur,True,35917.7,True
+PH-1477,Zayan Bedi,33,Female,Heart failure,Self-pay,600119,Sholinganallur,True,77976.57,True
+PH-1478,Libni Ratta,48,Female,Diabetic neuropathy,Self-pay,600085,Mylapore,True,29706.23,True
+PH-1479,Kashvi Sura,31,Female,Stroke recovery,Government,600125,Porur,True,72615.67,True
+PH-1480,Jyoti Kumer,48,Male,Lumbar back pain,Government,600125,Porur,False,28211.84,True
+PH-1481,Bachittar Mukherjee,66,Male,Hypertension,None,600113,Adyar,False,80143.82,True
+PH-1482,Champak Oommen,64,Male,Post-op hip,Government,600101,Anna Nagar,False,78597.67,True
+PH-1483,Luke Sem,43,Male,Asthma,Self-pay,600018,T Nagar,False,133853.41,True
+PH-1484,Nachiket Kapur,66,Male,Post-op knee replacement,Self-pay,600004,Mylapore,False,30904.48,True
+PH-1485,Jackson Din,82,Female,Diabetic neuropathy,Corporate,600113,Adyar,False,123985.83,True
+PH-1486,Yadavi Narasimhan,45,Female,Post-op hip,Corporate,600085,Mylapore,False,106525.86,True
+PH-1487,Zaid Kar,47,Female,Post-op knee replacement,None,600034,Nungambakkam,True,62045.98,True
+PH-1488,Shaurya Mann,68,Male,Post-op hip,Self-pay,600034,Nungambakkam,True,115068.99,True
+PH-1489,Ekavir Pillai,40,Female,Stroke recovery,Corporate,600017,T Nagar,True,49106.78,True
+PH-1490,Chanakya Krishna,84,Female,Stroke recovery,Corporate,600006,Nungambakkam,False,59235.94,True
+PH-1491,Harish Chandra,38,Male,Asthma,Government,600042,Velachery,True,16710.99,True
+PH-1492,Orinder Dugar,81,Male,COPD,Corporate,600101,Anna Nagar,True,55635.29,True
+PH-1493,Chasmum Pathak,62,Male,COPD,Government,600018,T Nagar,False,6563.68,True
+PH-1494,Unni Hora,41,Female,Asthma,Corporate,600040,Anna Nagar,True,96620.28,False
+PH-1495,Vivaan Borde,34,Male,Diabetic neuropathy,Corporate,600125,Porur,False,50383.29,True
+PH-1496,David Bajaj,45,Female,Lumbar back pain,None,600119,Sholinganallur,True,82068.5,True
+PH-1497,Ira Kanda,63,Male,Heart failure,Corporate,600004,Mylapore,False,108611.9,True
+PH-1498,Shaurya Rout,73,Male,Post-op knee replacement,Corporate,600085,Mylapore,True,84406.75,False
+PH-1499,Rishi Purohit,32,Male,Post-op knee replacement,None,600116,Porur,False,136621.72,True
+PH-1500,Mahika Dua,77,Male,Asthma,Self-pay,600125,Porur,False,51771.94,True
+PH-1501,Zayyan Rai,64,Female,COPD,None,600115,Sholinganallur,True,95563.98,True
+PH-1502,Praneel Hayer,53,Male,Post-op hip,None,600018,T Nagar,False,21597.57,True
+PH-1503,Vasudha Chopra,44,Female,Diabetic neuropathy,Self-pay,600115,Sholinganallur,False,52941.21,True
+PH-1504,Nidra Sani,58,Female,Post-op hip,None,600125,Porur,True,50670.2,True
+PH-1505,Yochana Uppal,43,Male,Heart failure,Self-pay,600116,Porur,True,131040.92,True
+PH-1506,Logan Bhakta,56,Female,Oncology post-chemo,Government,600085,Mylapore,True,21199.72,True
+PH-1507,Tejas Baria,79,Female,Post-op knee replacement,Corporate,600113,Adyar,True,50652.47,True
+PH-1508,Harshil D’Alia,58,Male,COPD,None,600018,T Nagar,True,100049.03,True
+PH-1509,Girik Bhargava,81,Male,Diabetic neuropathy,Self-pay,600034,Nungambakkam,True,70286.96,True
+PH-1510,Samar Bhatti,69,Male,Stroke recovery,Corporate,600018,T Nagar,False,12862.51,False
+PH-1511,Deepa Pal,52,Male,Diabetic neuropathy,Corporate,600040,Anna Nagar,False,46134.28,True
+PH-1512,Chaitaly Walla,83,Female,Asthma,Self-pay,600113,Adyar,True,26282.7,True
+PH-1513,Praneel Gokhale,39,Male,Post-op hip,Self-pay,600034,Nungambakkam,True,136534.72,True
+PH-1514,Gaurangi Johal,74,Female,COPD,Government,600116,Porur,False,99580.36,True
+PH-1515,Sanya Iyengar,54,Female,Post-op hip,Corporate,600018,T Nagar,True,115070.71,True
+PH-1516,Banjeet Chaudry,31,Female,Heart failure,Government,600085,Mylapore,True,50966.5,True
+PH-1517,Kavya Bhargava,49,Female,Diabetic neuropathy,Corporate,600113,Adyar,True,140254.33,True
+PH-1518,Qushi Manne,80,Male,Hypertension,Corporate,600042,Velachery,False,119897.65,True
+PH-1519,Jai Sane,40,Female,Oncology post-chemo,None,600102,Anna Nagar,True,42036.88,True
+PH-1520,Gaurangi Narayan,71,Male,Oncology post-chemo,Corporate,600101,Anna Nagar,True,149423.09,True
+PH-1521,Chandani Rao,72,Female,Stroke recovery,Corporate,600004,Mylapore,True,4706.07,False
+PH-1522,Madhav Pandit,42,Female,Post-op hip,Government,600102,Anna Nagar,True,104293.24,True
+PH-1523,Nidra Salvi,84,Female,Post-op hip,Corporate,600006,Nungambakkam,False,19851.02,True
+PH-1524,Hardik Dhillon,47,Male,Asthma,Government,600085,Mylapore,False,12719.3,True
+PH-1525,Upadhriti Vasa,78,Male,COPD,Corporate,600004,Mylapore,True,56008.24,True
+PH-1526,Abhimanyu Date,30,Male,Hypertension,Self-pay,600017,T Nagar,False,92619.1,True
+PH-1527,Owen Joshi,72,Male,Heart failure,Self-pay,600018,T Nagar,True,105622.14,True
+PH-1528,Baljiwan Desai,35,Male,Post-op hip,Corporate,600042,Velachery,False,34961.36,True
+PH-1529,Pranav Dave,63,Male,Asthma,Corporate,600102,Anna Nagar,False,106235.64,True
+PH-1530,Ayushman Peri,67,Male,Asthma,Government,600119,Sholinganallur,True,947.01,True
+PH-1531,Jason Sahni,66,Male,Stroke recovery,Corporate,600017,T Nagar,False,11366.96,True
+PH-1532,Rajata Bajwa,55,Female,Heart failure,Self-pay,600018,T Nagar,True,96089.25,True
+PH-1533,Peter Majumdar,45,Male,Oncology post-chemo,Corporate,600042,Velachery,True,24189.63,True
+PH-1534,Fariq Acharya,33,Female,Stroke recovery,Government,600040,Anna Nagar,False,134795.95,False
+PH-1535,Eiravati Bakshi,50,Female,Heart failure,None,600119,Sholinganallur,False,9881.82,True
+PH-1536,Jyoti Bajwa,60,Female,Asthma,Government,600006,Nungambakkam,True,73363.12,True
+PH-1537,Nandini Gala,52,Female,Asthma,Government,600042,Velachery,False,48655.17,True
+PH-1538,Darpan Sen,39,Male,Post-op hip,None,600125,Porur,True,3671.97,True
+PH-1539,Upadhriti Das,39,Female,Hypertension,Government,600018,T Nagar,True,118706.27,True
+PH-1540,Prisha Mukherjee,36,Male,Post-op hip,Government,600017,T Nagar,True,40633.51,True
+PH-1541,Qarin Palan,83,Female,COPD,Government,600042,Velachery,True,91023.75,True
+PH-1542,Azad Sinha,61,Male,Hypertension,Government,600115,Sholinganallur,False,10035.91,True
+PH-1543,Balveer Bhasin,63,Female,COPD,Self-pay,600085,Mylapore,True,1945.14,True
+PH-1544,Daksha Chad,69,Female,Heart failure,Corporate,600034,Nungambakkam,True,19414.21,True
+PH-1545,Lavanya Kata,85,Male,Hypertension,Self-pay,600006,Nungambakkam,False,71028.46,True
+PH-1546,Jagvi Saini,50,Male,Hypertension,Government,600101,Anna Nagar,False,135276.0,True
+PH-1547,Udyati Bhatia,51,Male,Diabetic neuropathy,Government,600115,Sholinganallur,False,117239.27,True
+PH-1548,Akshay Sekhon,66,Female,Post-op knee replacement,Self-pay,600042,Velachery,True,132109.22,True
+PH-1549,Ayaan Butala,61,Female,Heart failure,Self-pay,600116,Porur,False,142071.64,True
+PH-1550,Chaitanya Zachariah,80,Female,Diabetic neuropathy,Government,600034,Nungambakkam,True,116663.89,True
+PH-1551,Sachi Bumb,52,Female,Lumbar back pain,Corporate,600119,Sholinganallur,True,40913.64,True
+PH-1552,Finn Prakash,64,Male,COPD,None,600085,Mylapore,False,89638.08,True
+PH-1553,Daniel Sethi,42,Female,COPD,Self-pay,600113,Adyar,False,63448.7,True
+PH-1554,Waida Kannan,31,Male,Post-op hip,Corporate,600101,Anna Nagar,True,69740.92,True
+PH-1555,Gagan Bath,68,Female,Hypertension,Self-pay,600018,T Nagar,True,41032.81,True
+PH-1556,Janya Mander,40,Male,Hypertension,Self-pay,600034,Nungambakkam,False,18587.24,True
+PH-1557,Aadhya Jha,76,Female,Lumbar back pain,Government,600085,Mylapore,True,65138.94,True
+PH-1558,Jagat Dutt,78,Male,Oncology post-chemo,Corporate,600085,Mylapore,True,113473.71,True
+PH-1559,Adya Comar,38,Female,Stroke recovery,Corporate,600102,Anna Nagar,False,20986.72,True
+PH-1560,Vasudha Boase,78,Female,Hypertension,None,600020,Adyar,True,61896.27,True
+PH-1561,Rajata Murty,56,Female,Diabetic neuropathy,Government,600113,Adyar,True,13421.06,True
+PH-1562,Parth Parmer,85,Female,COPD,Corporate,600042,Velachery,True,96713.79,True
+PH-1563,George Sachdeva,60,Male,Post-op knee replacement,Self-pay,600040,Anna Nagar,True,34899.85,True
+PH-1564,Eta Ranganathan,78,Female,Post-op knee replacement,Government,600017,T Nagar,True,43445.91,True
+PH-1565,Yoshita Sodhi,34,Male,COPD,Self-pay,600102,Anna Nagar,False,31325.49,True
+PH-1566,Jagdish Sami,53,Male,Post-op hip,Corporate,600119,Sholinganallur,True,80434.5,True
+PH-1567,Lila Koshy,40,Male,Heart failure,Government,600006,Nungambakkam,True,29365.87,True
+PH-1568,Wahab Minhas,31,Female,Heart failure,Corporate,600006,Nungambakkam,False,100776.96,True
+PH-1569,Ekta Loke,81,Male,COPD,Corporate,600116,Porur,True,85531.05,True
+PH-1570,Laban Rana,53,Female,Post-op knee replacement,None,600034,Nungambakkam,False,34471.51,True
+PH-1571,Vinaya Bobal,43,Male,Hypertension,Government,600034,Nungambakkam,True,142019.26,True
+PH-1572,Reyansh Mohanty,78,Male,Asthma,Government,600125,Porur,True,89511.06,True
+PH-1573,Umang Chhabra,84,Male,Heart failure,Self-pay,600042,Velachery,True,1681.79,True
+PH-1574,Rohan Char,66,Male,Stroke recovery,Corporate,600034,Nungambakkam,True,32296.3,True
+PH-1575,Saumya Mannan,47,Female,Post-op knee replacement,Self-pay,600042,Velachery,True,5248.91,True
+PH-1576,Nandini Chatterjee,81,Male,Stroke recovery,Corporate,600113,Adyar,False,111639.08,True
+PH-1577,Onveer Chakrabarti,76,Male,Asthma,Corporate,600101,Anna Nagar,False,86966.55,True
+PH-1578,Champak Sethi,34,Male,COPD,Corporate,600006,Nungambakkam,True,101702.89,True
+PH-1579,Lila Yadav,56,Male,Post-op knee replacement,Government,600040,Anna Nagar,False,6605.06,True
+PH-1580,Ikshita Narang,42,Female,Post-op knee replacement,Self-pay,600113,Adyar,False,144478.44,True
+PH-1581,Baghyawati D’Alia,71,Male,Heart failure,Self-pay,600042,Velachery,False,65301.67,True
+PH-1582,Vrishti Pillay,48,Female,Stroke recovery,Self-pay,600119,Sholinganallur,False,68438.62,True
+PH-1583,Ikshita Suresh,76,Male,Hypertension,Government,600119,Sholinganallur,False,52018.16,False
+PH-1584,Shravya Ganesh,79,Female,Diabetic neuropathy,Government,600018,T Nagar,False,112748.88,False
+PH-1585,Bhavika Butala,68,Female,Diabetic neuropathy,Government,600115,Sholinganallur,True,53800.3,True
+PH-1586,Ryan Wadhwa,40,Male,Hypertension,Self-pay,600115,Sholinganallur,True,128956.73,True
+PH-1587,Bachittar Kapadia,40,Male,COPD,Government,600018,T Nagar,False,59452.53,True
+PH-1588,Rayaan Sidhu,63,Male,Heart failure,None,600116,Porur,True,140175.79,True
+PH-1589,Xiti Kunda,61,Male,Hypertension,Self-pay,600017,T Nagar,False,119536.95,True
+PH-1590,Lavanya Saha,56,Male,COPD,Corporate,600125,Porur,False,68048.11,True
+PH-1591,Avni Date,81,Male,Asthma,None,600042,Velachery,True,10831.0,False
+PH-1592,Faras Rajan,43,Male,COPD,Self-pay,600034,Nungambakkam,True,4664.62,True
+PH-1593,Idika Narayanan,34,Male,Oncology post-chemo,Corporate,600020,Adyar,True,17842.94,True
+PH-1594,Aarini Karpe,51,Female,Hypertension,Corporate,600085,Mylapore,True,64278.58,True
+PH-1595,Nidhi Cherian,61,Female,Hypertension,Self-pay,600119,Sholinganallur,True,105094.73,False
+PH-1596,Advay Chada,52,Female,Post-op knee replacement,Government,600116,Porur,True,144415.24,True
+PH-1597,Girish Prakash,45,Male,Asthma,Corporate,600113,Adyar,True,50607.4,True
+PH-1598,Nilima Natarajan,75,Female,COPD,Corporate,600119,Sholinganallur,False,14243.06,True
+PH-1599,Reyansh Dube,62,Male,Asthma,None,600017,T Nagar,True,84757.49,True
+PH-1600,Jason Muni,61,Male,Asthma,Government,600101,Anna Nagar,True,24411.93,True
+PH-1601,Balveer Kaul,83,Male,COPD,Government,600006,Nungambakkam,True,37356.4,True
+PH-1602,Urmi Nagar,41,Male,Hypertension,Self-pay,600116,Porur,False,87535.47,True
+PH-1603,Alexander Bhardwaj,37,Male,Diabetic neuropathy,Self-pay,600119,Sholinganallur,True,111053.46,True
+PH-1604,Waida Sampath,57,Male,Lumbar back pain,Government,600101,Anna Nagar,False,55243.24,True
+PH-1605,Samarth Keer,65,Female,Stroke recovery,Government,600113,Adyar,True,39416.34,True
+PH-1606,Mitali Amble,38,Male,Post-op knee replacement,Government,600085,Mylapore,True,85563.09,False
+PH-1607,Gopal Borah,65,Female,Asthma,Self-pay,600042,Velachery,True,118499.72,True
+PH-1608,Adweta Nadkarni,42,Male,Oncology post-chemo,Corporate,600018,T Nagar,True,105221.09,True
+PH-1609,Radha Bajwa,37,Female,Heart failure,Corporate,600101,Anna Nagar,True,45501.62,True
+PH-1610,Xavier Aurora,81,Male,COPD,None,600018,T Nagar,False,71741.32,True
+PH-1611,Yatin Dash,70,Male,Diabetic neuropathy,Corporate,600042,Velachery,False,128676.84,True
+PH-1612,Vihaan Patel,34,Male,COPD,Government,600017,T Nagar,False,62026.29,False
+PH-1613,Lopa Toor,78,Female,Post-op knee replacement,Self-pay,600004,Mylapore,False,117094.8,True
+PH-1614,Zayan Sarna,55,Female,Heart failure,Self-pay,600040,Anna Nagar,False,33708.16,False
+PH-1615,Nitara Sandal,56,Male,COPD,Self-pay,600018,T Nagar,False,43144.15,True
+PH-1616,Imaran Mahal,65,Male,Diabetic neuropathy,Government,600113,Adyar,False,5992.28,True
+PH-1617,Faqid Sura,51,Female,Lumbar back pain,Corporate,600006,Nungambakkam,False,137899.02,True
+PH-1618,Rehaan Chokshi,74,Male,Asthma,Government,600115,Sholinganallur,True,103713.61,True
+PH-1619,Urvi Madan,47,Female,Heart failure,Corporate,600004,Mylapore,True,46957.74,True
+PH-1620,Henry Babu,49,Male,Hypertension,Government,600004,Mylapore,True,61730.89,True
+PH-1621,Yachana Batta,69,Male,Oncology post-chemo,Self-pay,600006,Nungambakkam,True,102896.95,True
+PH-1622,Udyati Nair,41,Male,Oncology post-chemo,Self-pay,600004,Mylapore,False,30860.07,True
+PH-1623,Chatura Sodhi,53,Male,Post-op hip,None,600004,Mylapore,True,40611.07,True
+PH-1624,Nidra Sane,46,Male,Post-op hip,Corporate,600115,Sholinganallur,False,147580.13,True
+PH-1625,Ati Grewal,61,Female,Lumbar back pain,Corporate,600040,Anna Nagar,False,41563.75,False
+PH-1626,Elijah Gokhale,70,Female,Heart failure,Corporate,600116,Porur,True,65575.83,False
+PH-1627,Vansha Balasubramanian,78,Male,Post-op knee replacement,Corporate,600004,Mylapore,False,41603.4,True
+PH-1628,Nikita Golla,73,Female,COPD,Self-pay,600034,Nungambakkam,True,99044.54,False
+PH-1629,Barkha Doshi,76,Female,Oncology post-chemo,Corporate,600040,Anna Nagar,True,34573.25,False
+PH-1630,Ridhi Lal,65,Female,COPD,Self-pay,600006,Nungambakkam,True,144959.96,True
+PH-1631,Thomas Zachariah,40,Male,Heart failure,Government,600116,Porur,False,146800.87,True
+PH-1632,Yagnesh Sampath,56,Male,COPD,Corporate,600006,Nungambakkam,True,24846.38,True
+PH-1633,Atharv Nagi,72,Female,Post-op hip,Corporate,600017,T Nagar,False,89957.45,True
+PH-1634,Veer Salvi,35,Female,Asthma,Corporate,600125,Porur,True,110874.66,True
+PH-1635,Abeer Roy,43,Female,Post-op hip,Corporate,600125,Porur,False,78590.31,True
+PH-1636,Anmol Dewan,83,Female,Heart failure,Government,600004,Mylapore,True,21677.36,True
+PH-1637,Ekaja Rajagopal,43,Female,Hypertension,Corporate,600113,Adyar,True,37314.85,True
+PH-1638,Zayan Karnik,31,Male,Stroke recovery,Government,600034,Nungambakkam,True,120015.1,True
+PH-1639,Balveer Master,57,Female,Post-op hip,Government,600125,Porur,True,38238.86,True
+PH-1640,Prisha Varty,60,Male,Diabetic neuropathy,Government,600042,Velachery,True,87824.19,False
+PH-1641,Varsha Patla,78,Male,Stroke recovery,None,600042,Velachery,False,23813.05,True
+PH-1642,Pranit Krish,58,Male,Oncology post-chemo,Corporate,600101,Anna Nagar,True,65384.07,False
+PH-1643,Jackson Majumdar,34,Male,Stroke recovery,Government,600017,T Nagar,False,85891.36,True
+PH-1644,Anika Shroff,40,Male,Post-op knee replacement,Government,600018,T Nagar,False,29307.75,False
+PH-1645,Veda Keer,80,Male,Lumbar back pain,Self-pay,600020,Adyar,True,69380.57,True
+PH-1646,Vritti Vasa,45,Male,Hypertension,Corporate,600004,Mylapore,False,114952.44,False
+PH-1647,Mohini Garg,38,Male,Post-op knee replacement,Government,600102,Anna Nagar,True,126980.57,True
+PH-1648,Kamya Apte,45,Female,Diabetic neuropathy,Government,600042,Velachery,False,107014.45,True
+PH-1649,Vedika Dhawan,30,Female,Asthma,Corporate,600017,T Nagar,True,73493.48,True
+PH-1650,Dev Mahajan,71,Female,Heart failure,None,600125,Porur,False,125644.16,True
+PH-1651,Wahab Chahal,62,Female,Diabetic neuropathy,Government,600125,Porur,False,31033.95,True
+PH-1652,Mason Kashyap,54,Female,Oncology post-chemo,Corporate,600085,Mylapore,True,47181.78,False
+PH-1653,Anay Suri,78,Male,Asthma,Corporate,600042,Velachery,False,118578.65,True
+PH-1654,Harita Nigam,44,Female,Oncology post-chemo,Government,600018,T Nagar,True,69952.36,True
+PH-1655,Widisha Dar,56,Male,COPD,None,600115,Sholinganallur,False,134555.83,True
+PH-1656,Abeer Arora,54,Female,Stroke recovery,Government,600113,Adyar,False,53216.16,True
+PH-1657,Hemangini Bajaj,60,Male,Hypertension,None,600119,Sholinganallur,True,46551.27,True
+PH-1658,Ayaan Agarwal,75,Female,Post-op knee replacement,None,600017,T Nagar,True,32804.07,True
+PH-1659,Ubika Trivedi,69,Female,Hypertension,Government,600004,Mylapore,False,42739.08,True
+PH-1660,Brijesh Pradhan,78,Female,Post-op hip,Government,600102,Anna Nagar,False,5423.39,True
+PH-1661,Wridesh Sunder,72,Female,Oncology post-chemo,None,600020,Adyar,True,114316.31,True
+PH-1662,Sai Ramachandran,44,Male,Post-op knee replacement,Self-pay,600042,Velachery,True,143033.95,True
+PH-1663,Forum Savant,82,Male,Post-op hip,Government,600042,Velachery,True,38272.18,True
+PH-1664,Christopher Amble,32,Female,Asthma,None,600042,Velachery,False,32864.17,True
+PH-1665,Barkha Gour,81,Female,Heart failure,Corporate,600018,T Nagar,False,55817.46,True
+PH-1666,Kamala Bhardwaj,82,Female,Hypertension,Government,600115,Sholinganallur,True,100162.78,True
+PH-1667,Karan Bora,60,Female,Hypertension,Corporate,600034,Nungambakkam,False,45085.34,True
+PH-1668,Garima Sandhu,85,Female,Stroke recovery,None,600116,Porur,False,83252.11,True
+PH-1669,Qadim Magar,36,Female,Post-op hip,Government,600042,Velachery,False,62893.73,True
+PH-1670,Laksh Sinha,60,Male,Hypertension,Corporate,600085,Mylapore,False,8535.46,True
+PH-1671,Bahadurjit Edwin,31,Female,Hypertension,Corporate,600125,Porur,True,35352.35,True
+PH-1672,Bhavna Ranganathan,84,Male,Oncology post-chemo,Government,600115,Sholinganallur,True,120679.43,True
+PH-1673,Indali Doshi,84,Male,Stroke recovery,Government,600004,Mylapore,True,119429.14,True
+PH-1674,Ekapad Mody,35,Male,Post-op knee replacement,Government,600040,Anna Nagar,True,26635.96,True
+PH-1675,Lipika Sankar,73,Female,Heart failure,None,600018,T Nagar,True,24783.23,True
+PH-1676,Ijaya Ratta,35,Male,Heart failure,Corporate,600006,Nungambakkam,True,138382.67,False
+PH-1677,Lucky Virk,47,Female,Heart failure,Self-pay,600018,T Nagar,False,10752.5,True
+PH-1678,Nathan Butala,46,Male,Lumbar back pain,Corporate,600034,Nungambakkam,True,90972.54,True
+PH-1679,Ladli Prashad,40,Female,Asthma,Government,600034,Nungambakkam,True,76331.38,True
+PH-1680,Farhan Sawhney,80,Female,Hypertension,Government,600006,Nungambakkam,True,69193.01,False
+PH-1681,Ridhi Cherian,37,Male,Stroke recovery,Corporate,600017,T Nagar,False,18916.46,True
+PH-1682,William Rout,67,Male,Asthma,Self-pay,600113,Adyar,True,18392.78,True
+PH-1683,Falak Desai,53,Male,Post-op hip,None,600034,Nungambakkam,True,9908.3,True
+PH-1684,Faqid Mitra,59,Female,Hypertension,Government,600101,Anna Nagar,True,122367.18,True
+PH-1685,Laksh Mukhopadhyay,85,Male,Post-op knee replacement,None,600125,Porur,False,24626.87,True
+PH-1686,Aayush Raval,51,Male,Post-op knee replacement,Corporate,600006,Nungambakkam,False,36003.51,True
+PH-1687,Lavanya Mittal,56,Male,Post-op knee replacement,None,600115,Sholinganallur,False,106704.78,True
+PH-1688,Nimrat Sastry,82,Male,COPD,Corporate,600085,Mylapore,True,102053.36,True
+PH-1689,Reva Barman,69,Male,Post-op hip,None,600006,Nungambakkam,False,109690.66,False
+PH-1690,Ishani Mukherjee,48,Female,Post-op knee replacement,None,600101,Anna Nagar,True,2687.24,True
+PH-1691,Rachana Taneja,59,Male,Hypertension,Self-pay,600113,Adyar,False,33434.93,True
+PH-1692,Umang Thakkar,82,Male,Heart failure,None,600006,Nungambakkam,True,39804.89,True
+PH-1693,Udarsh Tella,45,Female,Post-op knee replacement,Corporate,600042,Velachery,True,143795.62,True
+PH-1694,Netra Bail,76,Female,Heart failure,Corporate,600006,Nungambakkam,False,74495.34,True
+PH-1695,Yagnesh Setty,54,Female,Diabetic neuropathy,Self-pay,600042,Velachery,True,30038.56,True
+PH-1696,Bishakha Ravel,60,Male,Stroke recovery,Corporate,600116,Porur,True,112411.54,True
+PH-1697,Matthew Ganesh,56,Male,Post-op hip,Self-pay,600034,Nungambakkam,True,24586.09,True
+PH-1698,Warjas Dhawan,65,Male,Stroke recovery,Corporate,600113,Adyar,False,130983.17,True
+PH-1699,Zayan Pall,78,Female,Diabetic neuropathy,Corporate,600040,Anna Nagar,True,67693.74,True
+PH-1700,Yashawini Das,69,Female,Stroke recovery,Government,600113,Adyar,True,13804.52,True
+PH-1701,David Srinivasan,46,Male,Heart failure,Self-pay,600018,T Nagar,False,118996.48,True
+PH-1702,Wishi Goyal,63,Male,Asthma,Corporate,600020,Adyar,False,113597.15,True
+PH-1703,Devansh Barad,78,Female,Stroke recovery,Corporate,600004,Mylapore,False,116379.33,True
+PH-1704,Laban Mann,60,Male,COPD,Corporate,600116,Porur,False,140069.43,True
+PH-1705,Abhimanyu Misra,42,Male,Post-op knee replacement,Government,600115,Sholinganallur,True,558.26,True
+PH-1706,Xalak Krishna,71,Female,Post-op hip,None,600004,Mylapore,False,1115.67,False
+PH-1707,Forum Chaudhuri,68,Male,Heart failure,Corporate,600085,Mylapore,True,74151.81,True
+PH-1708,Falguni Karpe,83,Female,COPD,Self-pay,600004,Mylapore,True,123324.69,True
+PH-1709,Nihal Chakraborty,49,Male,Oncology post-chemo,None,600034,Nungambakkam,False,149892.11,True
+PH-1710,Eiravati Kuruvilla,63,Female,Stroke recovery,Self-pay,600006,Nungambakkam,True,110794.26,False
+PH-1711,Kai Anne,41,Male,Diabetic neuropathy,Corporate,600116,Porur,False,90435.96,True
+PH-1712,Darika Savant,79,Female,Hypertension,Corporate,600113,Adyar,False,27392.84,False
+PH-1713,Dhruv Badal,83,Male,Lumbar back pain,Corporate,600042,Velachery,False,130545.06,True
+PH-1714,Nilima Grover,32,Female,Post-op hip,Corporate,600006,Nungambakkam,True,49989.98,True
+PH-1715,Darika Mane,67,Male,Stroke recovery,Corporate,600040,Anna Nagar,False,6378.73,False
+PH-1716,Michael Pandya,67,Male,Stroke recovery,Government,600085,Mylapore,True,27769.38,True
+PH-1717,Amruta Chaudhuri,38,Male,Lumbar back pain,Government,600020,Adyar,True,61186.57,True
+PH-1718,Aditya Madan,57,Male,Heart failure,Government,600034,Nungambakkam,False,28870.77,True
+PH-1719,Bina Lanka,56,Female,Oncology post-chemo,Corporate,600006,Nungambakkam,True,128421.0,False
+PH-1720,Qarin Soman,30,Male,Post-op hip,Corporate,600113,Adyar,False,112017.85,True
+PH-1721,Gautam Gulati,72,Male,Diabetic neuropathy,Self-pay,600017,T Nagar,False,34628.35,True
+PH-1722,Widisha Jani,38,Male,Oncology post-chemo,Self-pay,600042,Velachery,False,86186.21,True
+PH-1723,Daniel Rama,36,Female,COPD,Self-pay,600042,Velachery,True,22048.13,True
+PH-1724,Aashi Roy,72,Female,Asthma,Corporate,600113,Adyar,False,128663.43,True
+PH-1725,Odika Sibal,72,Male,Asthma,Government,600017,T Nagar,True,41084.62,True
+PH-1726,Isaac Das,33,Male,Asthma,Corporate,600101,Anna Nagar,True,30575.98,True
+PH-1727,Orinder Devi,57,Male,Asthma,Corporate,600113,Adyar,False,79438.85,True
+PH-1728,Triveni Seth,42,Female,Asthma,Corporate,600115,Sholinganallur,False,40445.92,True
+PH-1729,Dakshesh Sandhu,79,Male,Asthma,Government,600119,Sholinganallur,True,147973.97,True
+PH-1730,Niharika Grover,46,Male,Oncology post-chemo,Corporate,600017,T Nagar,False,77472.08,True
+PH-1731,Vritti Prashad,36,Male,Oncology post-chemo,Corporate,600006,Nungambakkam,True,36644.13,True
+PH-1732,Pallavi Saha,31,Female,Lumbar back pain,None,600018,T Nagar,True,51194.44,True
+PH-1733,Vansha Borde,76,Female,Oncology post-chemo,Corporate,600119,Sholinganallur,False,40791.23,True
+PH-1734,Kashish Raman,66,Female,Stroke recovery,Self-pay,600042,Velachery,True,93692.88,False
+PH-1735,Praneel Devan,60,Male,Lumbar back pain,Corporate,600042,Velachery,True,34136.65,True
+PH-1736,Gautami Madan,38,Male,Post-op hip,Corporate,600102,Anna Nagar,False,30743.9,True
+PH-1737,Yadavi Chopra,65,Female,Diabetic neuropathy,Corporate,600116,Porur,True,32180.06,False
+PH-1738,Ijaya Mohanty,67,Female,Stroke recovery,Corporate,600004,Mylapore,False,96452.88,True
+PH-1739,Balendra Amble,69,Male,Stroke recovery,Corporate,600119,Sholinganallur,False,118664.93,False
+PH-1740,Mugdha Sinha,40,Male,Asthma,Government,600042,Velachery,False,32453.78,True
+PH-1741,Aarna Bains,44,Female,Post-op knee replacement,Corporate,600125,Porur,True,52343.82,True
+PH-1742,Barkha Halder,77,Male,Heart failure,Government,600085,Mylapore,True,41288.69,True
+PH-1743,Unni Sen,41,Male,COPD,Corporate,600017,T Nagar,True,44250.0,True
+PH-1744,Aarini Kohli,32,Male,COPD,Government,600102,Anna Nagar,True,113488.41,True
+PH-1745,Theodore Sabharwal,40,Female,Post-op hip,Corporate,600006,Nungambakkam,True,56180.35,True
+PH-1746,Falan Yohannan,43,Male,Diabetic neuropathy,Corporate,600018,T Nagar,True,65192.77,True
+PH-1747,Nandini Devan,73,Female,Asthma,Self-pay,600018,T Nagar,True,149582.65,True
+PH-1748,Aarush Dhar,80,Female,Oncology post-chemo,Government,600042,Velachery,True,90942.2,True
+PH-1749,Zayyan Bajaj,64,Female,Stroke recovery,Government,600040,Anna Nagar,False,17302.13,True
+PH-1750,Vasana Sundaram,84,Male,Lumbar back pain,Corporate,600017,T Nagar,True,136399.95,True
+PH-1751,Ayush Padmanabhan,44,Male,COPD,Government,600017,T Nagar,False,76262.4,True
+PH-1752,Widisha Dass,63,Male,Oncology post-chemo,Government,600020,Adyar,True,82336.11,True
+PH-1753,Veer Narang,43,Male,COPD,Government,600017,T Nagar,False,13407.46,True
+PH-1754,Yochana Mane,64,Male,Hypertension,Corporate,600018,T Nagar,True,102200.84,True
+PH-1755,Qushi Subramanian,31,Male,Post-op knee replacement,Corporate,600004,Mylapore,True,24738.59,True
+PH-1756,Zashil Ray,81,Male,Asthma,Self-pay,600020,Adyar,False,80854.7,True
+PH-1757,Oscar Ahluwalia,68,Male,Diabetic neuropathy,Self-pay,600004,Mylapore,False,46926.6,True
+PH-1758,Vasatika Koshy,35,Male,Heart failure,Self-pay,600113,Adyar,False,81002.0,True
+PH-1759,Qarin Seshadri,39,Male,Oncology post-chemo,Government,600006,Nungambakkam,True,118246.48,True
+PH-1760,Advika Tailor,59,Male,Post-op knee replacement,Government,600085,Mylapore,False,419.34,True
+PH-1761,Wriddhish Palan,35,Female,Lumbar back pain,Government,600034,Nungambakkam,True,22493.79,True
+PH-1762,Gautam Cheema,47,Male,Hypertension,Corporate,600116,Porur,True,7349.69,True
+PH-1763,Champak Dora,32,Male,Asthma,Self-pay,600034,Nungambakkam,True,31187.48,True
+PH-1764,Neel Barad,31,Male,Diabetic neuropathy,Self-pay,600125,Porur,True,40171.6,True
+PH-1765,Widisha Suri,63,Male,Lumbar back pain,None,600040,Anna Nagar,False,110775.93,True
+PH-1766,Jeremiah Lata,65,Female,Asthma,None,600006,Nungambakkam,False,37352.3,True
+PH-1767,Raagini Pradhan,71,Male,Post-op hip,Self-pay,600042,Velachery,True,23229.14,True
+PH-1768,Yasti Narasimhan,48,Male,Lumbar back pain,Self-pay,600020,Adyar,False,100424.28,True
+PH-1769,Faris Bhatti,56,Male,Hypertension,Corporate,600006,Nungambakkam,False,126755.94,True
+PH-1770,Sara Madan,46,Male,Asthma,Corporate,600116,Porur,False,123305.54,False
+PH-1771,Ekansh Palan,53,Female,Post-op knee replacement,Corporate,600006,Nungambakkam,True,118298.85,False
+PH-1772,Charles Joshi,42,Male,Stroke recovery,Government,600085,Mylapore,True,46159.42,True
+PH-1773,Utkarsh Dar,63,Male,COPD,Government,600006,Nungambakkam,False,55255.77,False
+PH-1774,Lakshit Date,59,Male,Hypertension,Corporate,600018,T Nagar,True,103024.12,False
+PH-1775,Wriddhish Yogi,43,Female,COPD,Corporate,600101,Anna Nagar,False,38657.56,False
+PH-1776,Amaira Choudhary,39,Male,Stroke recovery,Government,600004,Mylapore,True,89978.28,True
+PH-1777,Leela Basak,42,Male,Heart failure,Government,600119,Sholinganallur,True,101817.44,True
+PH-1778,Varsha Sule,44,Male,Post-op hip,Corporate,600119,Sholinganallur,False,108504.12,True
+PH-1779,Shaurya Rastogi,54,Male,Asthma,Self-pay,600113,Adyar,False,128756.77,True
+PH-1780,Zaid Tiwari,31,Male,Heart failure,None,600040,Anna Nagar,True,116794.95,True
+PH-1781,Sudiksha Prakash,30,Male,Post-op hip,Self-pay,600020,Adyar,True,95525.02,True
+PH-1782,Zinal Mutti,68,Male,Post-op hip,Self-pay,600115,Sholinganallur,False,132342.19,True
+PH-1783,Sathvik Dey,38,Male,Stroke recovery,Government,600042,Velachery,True,10636.9,True
+PH-1784,Ekansh Kalita,44,Female,Lumbar back pain,Corporate,600113,Adyar,True,125709.78,True
+PH-1785,Ekavir Parekh,40,Male,Heart failure,Corporate,600018,T Nagar,False,22182.35,True
+PH-1786,Kashvi Sama,34,Male,Oncology post-chemo,Corporate,600042,Velachery,False,104312.56,True
+PH-1787,Wyatt Chowdhury,77,Male,Hypertension,Government,600034,Nungambakkam,False,116702.77,True
+PH-1788,Krisha Chowdhury,57,Male,Lumbar back pain,Government,600004,Mylapore,False,17476.9,True
+PH-1789,Samuel Ravel,32,Male,Post-op knee replacement,Self-pay,600018,T Nagar,True,30477.33,True
+PH-1790,Wriddhish Shenoy,85,Male,Post-op hip,None,600125,Porur,True,68344.31,True
+PH-1791,Vaishnavi Kuruvilla,43,Female,Hypertension,Corporate,600004,Mylapore,True,122609.65,True
+PH-1792,Varenya Pandit,84,Female,Post-op hip,Government,600018,T Nagar,False,96622.64,True
+PH-1793,Gabriel Kashyap,48,Male,Stroke recovery,None,600017,T Nagar,True,134454.07,True
+PH-1794,Widisha Dani,51,Female,COPD,None,600102,Anna Nagar,True,100066.02,True
+PH-1795,Chaaya Sengupta,53,Male,Post-op knee replacement,Corporate,600018,T Nagar,True,55584.42,True
+PH-1796,Avi Mistry,66,Male,Oncology post-chemo,Self-pay,600102,Anna Nagar,True,27266.71,True
+PH-1797,Nitesh Karan,67,Male,Post-op hip,None,600102,Anna Nagar,False,105924.25,False
+PH-1798,Saanvi Lala,83,Female,Stroke recovery,None,600125,Porur,False,44332.13,True
+PH-1799,Vedika Zachariah,39,Female,Heart failure,Self-pay,600085,Mylapore,True,3191.0,True
+PH-1800,Ojasvi Nazareth,36,Male,COPD,None,600034,Nungambakkam,True,21193.83,True
+PH-1801,Harshil Banik,33,Female,Heart failure,Government,600125,Porur,False,148503.4,False
+PH-1802,Zarna Khosla,78,Female,Post-op knee replacement,Government,600119,Sholinganallur,False,26087.19,True
+PH-1803,Utkarsh Srivastava,44,Male,Hypertension,Government,600042,Velachery,False,90360.02,False
+PH-1804,Tarak Sarraf,72,Male,Oncology post-chemo,None,600004,Mylapore,False,134587.62,True
+PH-1805,Eshana Suri,66,Female,Hypertension,None,600116,Porur,True,120687.79,False
+PH-1806,Harinakshi Gola,73,Male,Post-op hip,Government,600018,T Nagar,False,14024.61,True
+PH-1807,Rachit Deshmukh,83,Male,Post-op knee replacement,Corporate,600125,Porur,False,121311.32,True
+PH-1808,Patrick Khare,50,Female,Stroke recovery,Self-pay,600020,Adyar,True,28806.14,True
+PH-1809,Champak Palan,80,Female,Lumbar back pain,Government,600006,Nungambakkam,True,134849.09,True
+PH-1810,Niharika Vala,30,Female,Heart failure,Government,600040,Anna Nagar,True,132785.07,True
+PH-1811,Nidhi Varma,54,Male,Stroke recovery,Corporate,600020,Adyar,True,28999.93,False
+PH-1812,Ekanta Kibe,63,Male,Heart failure,Corporate,600004,Mylapore,False,12015.67,True
+PH-1813,Advika Radhakrishnan,41,Male,Heart failure,Corporate,600113,Adyar,False,96310.98,True
+PH-1814,Anamika Kakar,47,Female,Post-op knee replacement,Self-pay,600017,T Nagar,False,66097.43,True
+PH-1815,Chaaya Kashyap,58,Male,Post-op hip,Corporate,600006,Nungambakkam,False,61746.92,True
+PH-1816,Udant Saran,35,Female,Asthma,Corporate,600017,T Nagar,False,138463.51,True
+PH-1817,Jagrati Pandya,55,Female,Stroke recovery,Self-pay,600017,T Nagar,False,29765.89,True
+PH-1818,Lohit Viswanathan,50,Female,Diabetic neuropathy,Corporate,600119,Sholinganallur,True,137372.91,True
+PH-1819,Sai Sridhar,59,Male,COPD,Government,600116,Porur,False,134867.09,False
+PH-1820,Kevin Solanki,54,Male,COPD,Corporate,600017,T Nagar,False,35695.95,True
+PH-1821,Gautam Karnik,52,Female,Stroke recovery,Government,600004,Mylapore,True,67123.4,True
+PH-1822,Riya Hari,40,Female,Post-op knee replacement,Corporate,600006,Nungambakkam,True,59338.28,True
+PH-1823,Hemani Narang,33,Male,Asthma,Government,600040,Anna Nagar,True,37518.89,True
+PH-1824,Warhi Om,39,Female,Asthma,Government,600113,Adyar,False,25547.73,True
+PH-1825,Wahab Bhasin,35,Female,Heart failure,Corporate,600017,T Nagar,True,27358.8,True
+PH-1826,Veda Narayan,40,Female,Asthma,Government,600042,Velachery,False,103016.89,False
+PH-1827,Dalaja Kala,44,Male,Stroke recovery,Self-pay,600119,Sholinganallur,False,26582.49,True
+PH-1828,Aishani Barad,78,Female,Post-op knee replacement,Corporate,600085,Mylapore,True,105422.9,True
+PH-1829,Vedhika Ahluwalia,59,Female,Post-op knee replacement,Self-pay,600125,Porur,True,140729.16,False
+PH-1830,Devika Bava,85,Male,Hypertension,Government,600042,Velachery,False,56417.52,True
+PH-1831,Jagat Som,44,Female,Hypertension,Self-pay,600017,T Nagar,False,12928.37,True
+PH-1832,Bakhshi Edwin,58,Male,Oncology post-chemo,Corporate,600125,Porur,True,22551.08,True
+PH-1833,Reva Bala,50,Female,Asthma,Corporate,600020,Adyar,False,143233.68,True
+PH-1834,Diya Bail,48,Male,Diabetic neuropathy,Government,600034,Nungambakkam,True,137787.9,True
+PH-1835,Aishani Chadha,44,Female,Heart failure,None,600004,Mylapore,False,37615.7,True
+PH-1836,Yatan Jain,84,Male,Stroke recovery,Corporate,600034,Nungambakkam,True,67779.55,True
+PH-1837,Zehaan Master,52,Male,COPD,Self-pay,600119,Sholinganallur,False,60248.0,True
+PH-1838,Wishi Iyer,72,Male,Post-op knee replacement,Corporate,600125,Porur,False,67800.96,True
+PH-1839,Balveer Bahl,70,Female,Asthma,None,600116,Porur,False,73870.68,True
+PH-1840,Saumya Mohan,39,Male,Hypertension,Government,600018,T Nagar,True,29423.04,True
+PH-1841,Divya Randhawa,30,Female,Diabetic neuropathy,Government,600102,Anna Nagar,False,118860.79,True
+PH-1842,Pooja Buch,72,Female,Post-op hip,Self-pay,600004,Mylapore,True,92930.87,True
+PH-1843,Andrew Mani,47,Male,Hypertension,Corporate,600119,Sholinganallur,False,40248.37,True
+PH-1844,Hitesh Mand,38,Female,Heart failure,Government,600018,T Nagar,True,95745.18,True
+PH-1845,Pushti Amble,44,Male,Lumbar back pain,Self-pay,600018,T Nagar,False,138565.68,True
+PH-1846,Oscar Bhatt,73,Female,Diabetic neuropathy,Government,600113,Adyar,True,50683.19,True
+PH-1847,Rohan Maharaj,40,Male,Post-op hip,None,600119,Sholinganallur,False,33247.82,True
+PH-1848,Warjas Setty,53,Male,COPD,Government,600042,Velachery,False,140936.92,True
+PH-1849,Manya Nadig,71,Female,Lumbar back pain,Government,600113,Adyar,True,57941.86,True
+PH-1850,Chatura Gole,79,Female,Oncology post-chemo,Self-pay,600004,Mylapore,True,29123.93,True
+PH-1851,Ekaja Soni,60,Female,Diabetic neuropathy,None,600020,Adyar,True,78231.39,True
+PH-1852,Bimala Karan,83,Female,COPD,Corporate,600004,Mylapore,True,13231.09,True
+PH-1853,Fiyaz Char,42,Male,COPD,Corporate,600006,Nungambakkam,False,54916.52,True
+PH-1854,Aryan Sarin,63,Male,COPD,Government,600042,Velachery,False,67099.03,True
+PH-1855,Teerth Sinha,84,Male,Stroke recovery,Corporate,600004,Mylapore,True,115463.91,True
+PH-1856,Owen Sen,54,Male,Heart failure,Self-pay,600020,Adyar,True,84222.84,True
+PH-1857,Tristan Badal,45,Female,Post-op hip,Corporate,600018,T Nagar,True,20527.47,True
+PH-1858,Mekhala Subramanian,85,Female,Asthma,Government,600085,Mylapore,True,41930.71,False
+PH-1859,Falak Tata,51,Female,Lumbar back pain,Government,600017,T Nagar,False,109933.17,True
+PH-1860,Krisha Modi,75,Female,Diabetic neuropathy,Self-pay,600125,Porur,True,45681.26,True
+PH-1861,Nathaniel Brar,51,Male,Diabetic neuropathy,Self-pay,600020,Adyar,False,938.63,True
+PH-1862,Avi Mangal,70,Male,Heart failure,Corporate,600040,Anna Nagar,False,34813.43,True
+PH-1863,Chaman Sunder,82,Male,Hypertension,Self-pay,600042,Velachery,False,10386.39,True
+PH-1864,Urishilla Sandal,43,Female,Lumbar back pain,Corporate,600101,Anna Nagar,False,102299.24,True
+PH-1865,Turvi Ben,69,Female,Post-op hip,Corporate,600006,Nungambakkam,False,149265.06,True
+PH-1866,Imaran Modi,44,Female,Asthma,Government,600119,Sholinganallur,False,118324.15,True
+PH-1867,Guneet Biswas,53,Male,Hypertension,Corporate,600006,Nungambakkam,True,142455.47,True
+PH-1868,Kabir Banik,64,Male,Diabetic neuropathy,Self-pay,600020,Adyar,True,9437.34,True
+PH-1869,Zinal Tank,70,Female,Heart failure,None,600042,Velachery,True,56573.45,True
+PH-1870,Reyansh Chowdhury,61,Male,COPD,Government,600040,Anna Nagar,False,69477.91,True
+PH-1871,Bishakha Bawa,63,Male,Asthma,Corporate,600102,Anna Nagar,True,27099.78,True
+PH-1872,Nandini Mital,53,Female,Asthma,Government,600085,Mylapore,True,23213.24,True
+PH-1873,Indira Nagi,82,Female,Post-op hip,Corporate,600101,Anna Nagar,False,83069.96,True
+PH-1874,Wridesh Swaminathan,75,Female,Stroke recovery,Corporate,600113,Adyar,False,26332.35,True
+PH-1875,Dayita Purohit,76,Male,Heart failure,Corporate,600119,Sholinganallur,False,144993.03,True
+PH-1876,Gaurangi Bhavsar,66,Male,Post-op hip,Corporate,600101,Anna Nagar,False,143301.3,True
+PH-1877,Suhani Agrawal,70,Female,COPD,Self-pay,600125,Porur,False,21580.94,True
+PH-1878,Ojas Hayer,45,Male,Hypertension,Self-pay,600018,T Nagar,False,46209.21,True
+PH-1879,Pushti Patel,77,Female,COPD,Government,600116,Porur,True,58962.27,True
+PH-1880,Fariq Mander,46,Female,Heart failure,Government,600042,Velachery,False,17471.84,True
+PH-1881,Zilmil Mitra,58,Male,Diabetic neuropathy,Corporate,600115,Sholinganallur,True,36973.4,True
+PH-1882,Vaishnavi Bera,75,Female,Diabetic neuropathy,Self-pay,600115,Sholinganallur,False,83746.84,True
+PH-1883,Raagini Raj,78,Male,Diabetic neuropathy,Corporate,600042,Velachery,False,59569.75,True
+PH-1884,Yauvani Bandi,32,Female,Lumbar back pain,Corporate,600102,Anna Nagar,True,121624.93,True
+PH-1885,Kritika Manda,77,Female,Lumbar back pain,Corporate,600115,Sholinganallur,True,35519.38,True
+PH-1886,Aishani Setty,80,Male,COPD,Self-pay,600116,Porur,True,146698.48,False
+PH-1887,Samesh Gole,84,Female,Stroke recovery,Self-pay,600042,Velachery,True,52033.12,True
+PH-1888,Darika Sama,85,Male,Post-op knee replacement,None,600017,T Nagar,False,96436.75,True
+PH-1889,Joshua Anand,42,Female,Oncology post-chemo,Self-pay,600018,T Nagar,False,110238.32,True
+PH-1890,Samar Desai,30,Female,Asthma,Self-pay,600042,Velachery,True,103016.03,True
+PH-1891,Meghana Kurian,55,Male,Diabetic neuropathy,Self-pay,600119,Sholinganallur,False,17333.94,True
+PH-1892,Ekiya Prashad,59,Female,Asthma,None,600017,T Nagar,False,20945.26,False
+PH-1893,Anya Dugal,36,Male,Diabetic neuropathy,Corporate,600020,Adyar,True,92626.19,True
+PH-1894,Edhitha Bir,77,Female,COPD,Corporate,600101,Anna Nagar,True,93446.1,True
+PH-1895,Chatura Soni,54,Female,COPD,Corporate,600042,Velachery,True,99050.58,True
+PH-1896,Yash Bhatt,78,Female,Diabetic neuropathy,Self-pay,600115,Sholinganallur,True,42667.57,True
+PH-1897,Pahal Kapadia,66,Female,Diabetic neuropathy,None,600116,Porur,True,43006.94,True
+PH-1898,Parth Munshi,74,Female,Hypertension,Self-pay,600017,T Nagar,False,125946.91,True
+PH-1899,Mitali Ray,72,Female,Diabetic neuropathy,Self-pay,600020,Adyar,False,87518.83,True
+PH-1900,Pranit Thakur,39,Female,COPD,Corporate,600040,Anna Nagar,True,53852.41,True
+PH-1901,Banjeet Devan,38,Male,Post-op knee replacement,Government,600085,Mylapore,True,11242.35,True
+PH-1902,Forum Kapoor,33,Female,Stroke recovery,Corporate,600017,T Nagar,True,24293.08,True
+PH-1903,Jeevika Din,69,Male,Asthma,Corporate,600042,Velachery,False,144599.1,True
+PH-1904,Raghav Chhabra,44,Male,Diabetic neuropathy,None,600125,Porur,False,79657.08,True
+PH-1905,Ranveer Deol,40,Male,COPD,Corporate,600113,Adyar,False,129968.15,False
+PH-1906,Nihal Bhagat,53,Female,Asthma,Corporate,600040,Anna Nagar,False,115261.87,True
+PH-1907,Kalpit Narula,69,Male,Hypertension,Government,600115,Sholinganallur,True,101560.27,True
+PH-1908,Dayita Ram,45,Female,Asthma,Corporate,600085,Mylapore,False,20528.87,True
+PH-1909,Anay Garde,65,Male,Stroke recovery,Government,600006,Nungambakkam,False,77127.45,True
+PH-1910,Lohit Pai,80,Female,Lumbar back pain,Corporate,600040,Anna Nagar,True,67398.87,False
+PH-1911,Radha Batta,32,Male,Lumbar back pain,Government,600034,Nungambakkam,True,109014.46,True
+PH-1912,Gopal Choudhary,85,Male,Hypertension,Corporate,600085,Mylapore,False,69518.3,True
+PH-1913,Wridesh Sathe,33,Female,COPD,Government,600042,Velachery,True,145316.3,True
+PH-1914,Arunima Gera,61,Female,COPD,None,600006,Nungambakkam,False,26247.09,False
+PH-1915,Qushi Sibal,52,Female,Asthma,Corporate,600042,Velachery,True,64422.74,True
+PH-1916,Vansha Krishna,30,Female,COPD,Corporate,600006,Nungambakkam,False,120548.01,True
+PH-1917,Avni Talwar,58,Female,Post-op hip,Corporate,600042,Velachery,False,65521.33,True
+PH-1918,Pallavi Saxena,45,Male,Asthma,Government,600017,T Nagar,True,8637.13,True
+PH-1919,Jonathan Malhotra,51,Male,Stroke recovery,Government,600006,Nungambakkam,False,7586.63,True
+PH-1920,Pratyush Chadha,31,Female,Heart failure,Corporate,600115,Sholinganallur,True,115240.9,True
+PH-1921,Anamika Pingle,72,Male,Hypertension,Government,600113,Adyar,False,6344.54,True
+PH-1922,Sathvik Palla,82,Female,Post-op hip,Corporate,600102,Anna Nagar,False,79378.19,True
+PH-1923,Ojas Garde,67,Female,Stroke recovery,Self-pay,600119,Sholinganallur,False,57333.19,True
+PH-1924,Netra Tandon,36,Male,COPD,Government,600034,Nungambakkam,True,142881.95,True
+PH-1925,Harinakshi Goda,83,Male,Hypertension,Government,600115,Sholinganallur,True,31640.31,True
+PH-1926,Leela Lall,30,Male,Oncology post-chemo,None,600034,Nungambakkam,True,64618.05,True
+PH-1927,Nikita Sheth,59,Male,Stroke recovery,Corporate,600017,T Nagar,True,8238.37,True
+PH-1928,Pranav Bera,46,Male,Lumbar back pain,Self-pay,600017,T Nagar,False,119877.88,True
+PH-1929,Omaja Narasimhan,66,Female,Diabetic neuropathy,Self-pay,600042,Velachery,False,12525.12,True
+PH-1930,Rehaan Bose,70,Female,Lumbar back pain,Self-pay,600119,Sholinganallur,True,123052.28,True
+PH-1931,Chandran Anne,38,Male,Stroke recovery,None,600113,Adyar,True,132026.6,True
+PH-1932,Nikita Batra,62,Female,Asthma,Government,600004,Mylapore,False,80864.96,True
+PH-1933,David Kurian,60,Female,Asthma,Corporate,600040,Anna Nagar,False,124321.6,True
+PH-1934,Radhika Chad,68,Female,Stroke recovery,Government,600017,T Nagar,False,100197.56,True
+PH-1935,Nikita Yohannan,80,Male,Heart failure,Self-pay,600018,T Nagar,False,83953.34,True
+PH-1936,Sanya Virk,72,Female,Post-op knee replacement,Self-pay,600018,T Nagar,True,88326.25,True
+PH-1937,Ranveer Sankar,80,Female,Stroke recovery,Corporate,600042,Velachery,True,6603.18,True
+PH-1938,Vihaan Goyal,81,Male,Hypertension,Government,600042,Velachery,False,53106.39,True
+PH-1939,Samar Parekh,68,Female,Oncology post-chemo,Corporate,600115,Sholinganallur,False,56447.19,True
+PH-1940,Anjali Sunder,47,Female,Lumbar back pain,None,600042,Velachery,True,9713.99,True
+PH-1941,Tristan Ahuja,39,Male,Hypertension,Government,600040,Anna Nagar,False,36473.71,True
+PH-1942,Lavanya Deol,62,Male,Oncology post-chemo,Government,600125,Porur,True,79905.52,True
+PH-1943,Janaki Mand,46,Female,Asthma,None,600042,Velachery,True,148128.46,True
+PH-1944,Oviya Deshpande,34,Male,Oncology post-chemo,Government,600119,Sholinganallur,True,149806.62,True
+PH-1945,Reva Sheth,68,Male,COPD,Government,600020,Adyar,False,16194.07,True
+PH-1946,Raksha Goda,51,Male,COPD,Self-pay,600042,Velachery,True,38176.88,True
+PH-1947,Rayaan Sarin,31,Male,Hypertension,Corporate,600113,Adyar,False,41762.5,True
+PH-1948,Zayyan Salvi,36,Female,Hypertension,Corporate,600006,Nungambakkam,False,130956.29,True
+PH-1949,Aadi Deol,55,Male,Asthma,Corporate,600006,Nungambakkam,False,72635.94,True
+PH-1950,Waida Agate,66,Male,Lumbar back pain,Self-pay,600020,Adyar,True,136132.97,True
+PH-1951,Anvi Gill,36,Female,Stroke recovery,Government,600101,Anna Nagar,True,62054.92,True
+PH-1952,Devansh Sahni,55,Female,Oncology post-chemo,Self-pay,600020,Adyar,True,92470.22,True
+PH-1953,Megha Jaggi,49,Female,Heart failure,Self-pay,600042,Velachery,True,133878.48,True
+PH-1954,Ayushman Anne,50,Male,Stroke recovery,Corporate,600113,Adyar,True,20215.15,True
+PH-1955,Ucchal Madan,53,Male,Post-op hip,Self-pay,600017,T Nagar,False,6673.26,True
+PH-1956,Anjali Nagy,76,Male,COPD,Government,600020,Adyar,False,80672.62,True
+PH-1957,Bhavini Varghese,75,Male,Stroke recovery,Government,600116,Porur,True,38985.8,True
+PH-1958,Kamala Hayre,31,Female,Diabetic neuropathy,Government,600004,Mylapore,True,145691.21,True
+PH-1959,Januja Goda,54,Female,Lumbar back pain,Corporate,600034,Nungambakkam,False,64701.0,False
+PH-1960,Darika Kunda,40,Male,Oncology post-chemo,Corporate,600116,Porur,True,129776.76,True
+PH-1961,Adya Varghese,66,Female,Oncology post-chemo,Corporate,600115,Sholinganallur,False,144713.68,True
+PH-1962,Devika Bhargava,80,Female,Oncology post-chemo,Government,600042,Velachery,False,131382.85,True
+PH-1963,Geetika Kala,48,Male,Stroke recovery,Self-pay,600017,T Nagar,True,50100.31,True
+PH-1964,Panini Raghavan,73,Female,Diabetic neuropathy,None,600004,Mylapore,False,17762.14,True
+PH-1965,Mitali Hora,58,Female,Asthma,Corporate,600018,T Nagar,False,71092.26,True
+PH-1966,Arya Joshi,54,Male,Stroke recovery,Self-pay,600116,Porur,True,42139.59,True
+PH-1967,Unni Issac,62,Female,Lumbar back pain,Government,600020,Adyar,False,95912.68,False
+PH-1968,Mekhala Purohit,30,Male,Asthma,Self-pay,600040,Anna Nagar,False,147296.78,False
+PH-1969,Agastya Atwal,85,Male,Diabetic neuropathy,None,600115,Sholinganallur,False,132371.78,True
+PH-1970,Netra Sachdeva,81,Female,Asthma,None,600085,Mylapore,True,107741.75,True
+PH-1971,Joshua Kamdar,39,Male,Diabetic neuropathy,Self-pay,600034,Nungambakkam,True,79314.28,True
+PH-1972,Hamsini Biswas,74,Female,Lumbar back pain,Corporate,600042,Velachery,True,83116.14,True
+PH-1973,Amruta Mani,41,Female,Diabetic neuropathy,None,600018,T Nagar,True,83623.81,False
+PH-1974,Fariq Khosla,78,Female,Post-op knee replacement,None,600042,Velachery,True,141685.91,True
+PH-1975,Nandini Patla,59,Female,Diabetic neuropathy,Self-pay,600006,Nungambakkam,False,126826.49,True
+PH-1976,Nisha Chawla,75,Female,Oncology post-chemo,Corporate,600020,Adyar,False,92216.49,True
+PH-1977,Aarnav Dhar,55,Male,COPD,Government,600119,Sholinganallur,False,96759.74,False
+PH-1978,Edhitha Mangal,83,Female,Diabetic neuropathy,Corporate,600018,T Nagar,False,134660.89,True
+PH-1979,Yashica Walia,84,Male,Heart failure,Self-pay,600004,Mylapore,False,144347.43,True
+PH-1980,Logan Magar,32,Female,Heart failure,Corporate,600101,Anna Nagar,False,146829.13,True
+PH-1981,Yashvi Dave,51,Male,Oncology post-chemo,Corporate,600004,Mylapore,True,128675.77,True
+PH-1982,Finn More,60,Female,Lumbar back pain,Self-pay,600020,Adyar,False,126384.03,True
+PH-1983,Chandresh Kurian,72,Female,Oncology post-chemo,Corporate,600004,Mylapore,True,8023.08,True
+PH-1984,Meghana Shukla,69,Male,Asthma,Self-pay,600042,Velachery,False,82870.66,True
+PH-1985,Anita Dara,81,Female,COPD,Self-pay,600102,Anna Nagar,False,18499.93,True
+PH-1986,Jagat Pant,81,Female,Heart failure,None,600115,Sholinganallur,True,116461.68,True
+PH-1987,Bhanumati Mistry,67,Male,Asthma,None,600101,Anna Nagar,True,125961.85,True
+PH-1988,Tanmayi Gaba,35,Female,Oncology post-chemo,Government,600018,T Nagar,True,19830.18,True
+PH-1989,Veda Dugar,45,Male,Heart failure,Government,600042,Velachery,False,22642.18,True
+PH-1990,Manbir Ramakrishnan,40,Male,Diabetic neuropathy,Corporate,600113,Adyar,True,77202.59,False
+PH-1991,Abhimanyu Behl,40,Male,Stroke recovery,Government,600102,Anna Nagar,True,17545.95,False
+PH-1992,Advay Gera,34,Female,Asthma,Corporate,600017,T Nagar,True,17192.15,True
+PH-1993,Samesh Toor,85,Female,Post-op hip,Self-pay,600102,Anna Nagar,True,82161.15,True
+PH-1994,Chandresh Das,48,Male,COPD,Government,600034,Nungambakkam,False,43404.45,True
+PH-1995,Suhani Samra,62,Male,Asthma,Self-pay,600004,Mylapore,True,117455.76,True
+PH-1996,Henry Mahajan,67,Female,Stroke recovery,Corporate,600017,T Nagar,True,29783.36,True
+PH-1997,Yashoda Trivedi,41,Male,Hypertension,Self-pay,600101,Anna Nagar,False,41842.16,True
+PH-1998,Yachana Kohli,31,Male,Post-op hip,Government,600085,Mylapore,True,134533.02,True
+PH-1999,Mason Madan,71,Female,Hypertension,Corporate,600125,Porur,True,12981.26,True
+PH-2000,Yutika Anne,58,Female,Stroke recovery,None,600020,Adyar,True,122691.74,True
